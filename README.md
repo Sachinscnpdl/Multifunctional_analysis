@@ -28,6 +28,24 @@ These outputs are screened candidates and validation targets, not confirmed
 material discoveries. Phase stability, structure, and measured properties still
 require structure prediction, DFT verification, and synthesis.
 
+## Key Figures
+
+**Chemical-family enrichment across functional targets**
+
+![Chemical-family enrichment across functional targets](plotted_graphs_figures/chemistry_visuals/fig02_flower_petal_conditional_gradient.png)
+
+**Integrated multifunctional candidate map**
+
+![Integrated functionality polygon](plotted_graphs_figures/functional_screening_figures/integrated_functionality_polygon.png)
+
+**Polar-property screening landscape**
+
+![Polar property constellation](plotted_graphs_figures/functional_screening_figures/polar_property_constellation.png)
+
+**Piezoelectric-property screening landscape**
+
+![Piezo property landscape](plotted_graphs_figures/functional_screening_figures/piezo_property_landscape.png)
+
 ## Folder Layout
 
 - `model_training_files/` - training, prediction, feature-engineering, plotting,
