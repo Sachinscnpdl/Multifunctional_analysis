@@ -1,0 +1,12 @@
+feature,feature_group,missing_rate,available_n,n_unique,std,drop_constant,drop_high_missing
+log10_predicted_eps_electronic_avg,predicted_dielectric_prior,0.0,7332,6391,0.26426513269675583,False,False
+log10_predicted_eps_ionic_avg,predicted_dielectric_prior,0.0,7332,6389,0.58256424451007,False,False
+log10_predicted_eps_total_avg,predicted_dielectric_prior,0.0,7332,6391,0.2940921982040346,False,False
+predicted_dielectric_elec_frac,predicted_dielectric_prior,0.0,7332,6391,0.19942364311100907,False,False
+predicted_dielectric_ionic_frac,predicted_dielectric_prior,0.0,7332,6389,0.16974149057003174,False,False
+predicted_dielectric_ionic_to_elec,predicted_dielectric_prior,0.0,7332,6389,1.7977904075365043,False,False
+predicted_eps_electronic_avg,predicted_dielectric_prior,0.0,7332,6391,5.527716769415223,False,False
+predicted_eps_ionic_avg,predicted_dielectric_prior,0.0,7332,6389,9.44510849553225,False,False
+predicted_eps_total_avg,predicted_dielectric_prior,0.0,7332,6391,13.536702163481504,False,False
+predicted_eps_total_avg_component_sum,predicted_dielectric_prior,0.0,7332,6391,11.998640637964668,False,False
+predicted_eps_total_avg_direct,predicted_dielectric_prior,0.0,7332,6391,15.476153873131057,False,False

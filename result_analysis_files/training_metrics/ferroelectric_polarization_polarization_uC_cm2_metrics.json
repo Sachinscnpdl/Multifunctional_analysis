@@ -1,0 +1,273 @@
+{
+  "r2_original": 0.6148641070825756,
+  "r2_transformed": 0.35189661482446566,
+  "mae": 17.606253135745487,
+  "rmse": 25.424463335884706,
+  "tail_q80_n": 16,
+  "tail_q80_mae": 31.243205195218064,
+  "tail_q80_rmse": 41.22182482823206,
+  "tail_q80_bias": -28.520795123588947,
+  "tail_q90_n": 8,
+  "tail_q90_mae": 22.238922115410556,
+  "tail_q90_rmse": 31.481549434061954,
+  "tail_q90_bias": -18.51095793495019,
+  "tail_q95_n": 4,
+  "tail_q95_mae": 20.466214598835776,
+  "tail_q95_rmse": 25.23121627508986,
+  "tail_q95_bias": -20.466214598835776,
+  "target": "polarization_uC_cm2",
+  "prefix": "ferroelectric_polarization",
+  "n_after_cleaning": 386,
+  "n_train": 261,
+  "n_val": 47,
+  "n_test": 78,
+  "n_features_raw": 758,
+  "n_features_selected_before_reduction": 170,
+  "n_features_final_reduced": 170,
+  "reduction_method_used": "none",
+  "torch_models": 0,
+  "classical_models": [
+    "lgbm_l2",
+    "lgbm_huber",
+    "lgbm_q80",
+    "lgbm_q90",
+    "lgbm_q95",
+    "extra_trees",
+    "extra_trees_deep",
+    "hist_gbr",
+    "xgb_tail",
+    "catboost",
+    "polarization_driver_tail_lgbm_l1",
+    "polarization_driver_tail_lgbm_q90",
+    "polarization_driver_tail_xgb_huber",
+    "polarization_driver_tail_extra_trees",
+    "ordinal_regime_moe_polarization_uC_cm2"
+  ],
+  "ensemble_model_names": [
+    "catboost",
+    "extra_trees",
+    "extra_trees_deep",
+    "hist_gbr",
+    "lgbm_huber",
+    "lgbm_l2",
+    "ordinal_regime_moe_polarization_uC_cm2",
+    "polarization_driver_tail_extra_trees",
+    "polarization_driver_tail_lgbm_l1",
+    "polarization_driver_tail_xgb_huber",
+    "xgb_tail"
+  ],
+  "ensemble_weights": {
+    "ordinal_regime_moe_polarization_uC_cm2": 0.2229763070955409,
+    "polarization_driver_tail_lgbm_l1": 0.19820203048658364,
+    "lgbm_l2": 0.1946019137741522,
+    "polarization_driver_tail_extra_trees": 0.19247951090913348,
+    "hist_gbr": 0.19174023773458987
+  },
+  "residual_correction_used": false,
+  "piezo_hurdle_meta_features": {
+    "used": false
+  },
+  "piezo_tail_experts": {
+    "used": true,
+    "target": "polarization_uC_cm2",
+    "experts": [
+      "polarization_driver_tail_lgbm_l1",
+      "polarization_driver_tail_lgbm_q90",
+      "polarization_driver_tail_xgb_huber",
+      "polarization_driver_tail_extra_trees"
+    ],
+    "q75": 59.8,
+    "q85": 83.1,
+    "q92": 103.92000000000002,
+    "q97": 131.02
+  },
+  "three_stage_tail_moe": {
+    "used": false,
+    "reason": "removed_in_streamlined_pipeline"
+  },
+  "ordinal_regime_moe": {
+    "used": true,
+    "target": "polarization_uC_cm2",
+    "architecture": "ordinal_q75_q90_q95_gates_plus_regime_regressors_plus_isotonic_calibration",
+    "n": 261,
+    "thresholds": {
+      "q75": 59.8,
+      "q90": 95.0,
+      "q95": 121.1
+    },
+    "n_bulk": 196,
+    "n_high": 66,
+    "n_top": 27,
+    "n_extreme": 14,
+    "classifiers": [
+      "q75",
+      "q90"
+    ],
+    "regressors": [
+      "bulk",
+      "global",
+      "high",
+      "top"
+    ],
+    "isotonic_calibration": true
+  },
+  "symmetry_target_priors": {
+    "used": false
+  },
+  "interpretation_bias_priors": {
+    "used": true,
+    "target": "polarization_uC_cm2",
+    "n_features": 9,
+    "features": [
+      "interp_polarization_uC_cm2_element_enrichment_score",
+      "interp_polarization_uC_cm2_chemical_enrichment_score",
+      "interp_polarization_uC_cm2_pg_enrichment_score",
+      "interp_polarization_uC_cm2_cs_enrichment_score",
+      "interp_polarization_uC_cm2_symmetry_enrichment_score",
+      "interp_polarization_uC_cm2_chem_sym_product",
+      "interp_polarization_uC_cm2_element_sym_product",
+      "interp_polarization_uC_cm2_combined_high_magnitude_prior",
+      "interp_polarization_uC_cm2_polar_electronic_prior"
+    ],
+    "analysis_path": "mp_output/ml_results_formula_only/metrics/five_target_driver_analysis_summary.json",
+    "n_element_weights": 6,
+    "n_chemical_weights": 5,
+    "n_pg_weights": 2,
+    "n_cs_weights": 2
+  },
+  "interpretation_bias_weighting": {
+    "used": true,
+    "target": "polarization_uC_cm2",
+    "n_features": 9,
+    "features": [
+      "interp_polarization_uC_cm2_element_enrichment_score",
+      "interp_polarization_uC_cm2_chemical_enrichment_score",
+      "interp_polarization_uC_cm2_pg_enrichment_score",
+      "interp_polarization_uC_cm2_cs_enrichment_score",
+      "interp_polarization_uC_cm2_symmetry_enrichment_score",
+      "interp_polarization_uC_cm2_chem_sym_product",
+      "interp_polarization_uC_cm2_element_sym_product",
+      "interp_polarization_uC_cm2_combined_high_magnitude_prior",
+      "interp_polarization_uC_cm2_polar_electronic_prior"
+    ],
+    "analysis_path": "mp_output/ml_results_formula_only/metrics/five_target_driver_analysis_summary.json",
+    "n_element_weights": 6,
+    "n_chemical_weights": 5,
+    "n_pg_weights": 2,
+    "n_cs_weights": 2,
+    "weighting_used": true,
+    "strength": 0.75,
+    "min_multiplier": 0.7996310042881004,
+    "max_multiplier": 1.3993542575041757
+  },
+  "tail_gate_calibration": {
+    "used": false
+  },
+  "tail_ratio_calibration": {
+    "used": false
+  },
+  "monotone_original_calibration": {
+    "used": false
+  },
+  "model_pruning": {
+    "used": true,
+    "kept": [
+      "catboost",
+      "extra_trees",
+      "extra_trees_deep",
+      "hist_gbr",
+      "lgbm_huber",
+      "lgbm_l2",
+      "ordinal_regime_moe_polarization_uC_cm2",
+      "polarization_driver_tail_extra_trees",
+      "polarization_driver_tail_lgbm_l1",
+      "polarization_driver_tail_xgb_huber",
+      "xgb_tail"
+    ],
+    "validation": [
+      {
+        "name": "ordinal_regime_moe_polarization_uC_cm2",
+        "mae": 0.29797274805325846,
+        "r2": 0.48461524065756423
+      },
+      {
+        "name": "polarization_driver_tail_lgbm_l1",
+        "mae": 0.33521787245526224,
+        "r2": 0.41038567621901834
+      },
+      {
+        "name": "lgbm_l2",
+        "mae": 0.341419370896498,
+        "r2": 0.38560876963209245
+      },
+      {
+        "name": "polarization_driver_tail_extra_trees",
+        "mae": 0.3451840804364433,
+        "r2": 0.4458740286018802
+      },
+      {
+        "name": "hist_gbr",
+        "mae": 0.3465149713019245,
+        "r2": 0.42008950731070915
+      },
+      {
+        "name": "extra_trees_deep",
+        "mae": 0.34723797265904177,
+        "r2": 0.4613168059934466
+      },
+      {
+        "name": "polarization_driver_tail_xgb_huber",
+        "mae": 0.34899602329881585,
+        "r2": 0.38092251831278545
+      },
+      {
+        "name": "catboost",
+        "mae": 0.34951864927521703,
+        "r2": 0.40416220594134067
+      },
+      {
+        "name": "extra_trees",
+        "mae": 0.350095522593905,
+        "r2": 0.42296649101503003
+      },
+      {
+        "name": "xgb_tail",
+        "mae": 0.3520503874367166,
+        "r2": 0.3959838685865976
+      },
+      {
+        "name": "lgbm_huber",
+        "mae": 0.35726869467654065,
+        "r2": 0.33685523714176246
+      },
+      {
+        "name": "lgbm_q80",
+        "mae": 0.4533592619217319,
+        "r2": -0.0842136104535387
+      },
+      {
+        "name": "polarization_driver_tail_lgbm_q90",
+        "mae": 0.7583064652638845,
+        "r2": -1.476738325309538
+      },
+      {
+        "name": "lgbm_q90",
+        "mae": 0.817782478682352,
+        "r2": -1.794006219802076
+      },
+      {
+        "name": "lgbm_q95",
+        "mae": 0.8837888440619955,
+        "r2": -2.149456052173576
+      }
+    ]
+  },
+  "original_scale_ensemble_selection": {
+    "used": false
+  },
+  "target_transform": "log10(y+1)",
+  "compression_recommendation": {
+    "used": false,
+    "reason": "disabled_in_streamlined_pipeline"
+  }
+}

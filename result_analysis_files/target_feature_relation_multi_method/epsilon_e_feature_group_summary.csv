@@ -1,0 +1,2 @@
+feature_group,n_features,best_combined_score,median_abs_spearman,best_abs_spearman,selected_top30_count
+predicted_dielectric_prior,11,1.0,0.7123474294093975,0.9760874407285717,6

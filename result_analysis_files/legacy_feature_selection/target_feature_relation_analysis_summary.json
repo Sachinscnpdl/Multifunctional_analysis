@@ -1,0 +1,577 @@
+{
+  "analysis_description": "Multi-method target-feature relation analysis using Spearman, Pearson, mutual information, ExtraTrees regression importance, high-target classifier importance, missingness filtering, and correlation redundancy pruning.",
+  "input_files": {
+    "piezoelectric_formula_features": "piezoelectric_formula_features_best_of_both.csv",
+    "dielectric_predicted_features": "dielectric_predicted_features_best_of_both.csv",
+    "ferroelectric_predicted_priors": "ferroelectric_predicted_priors_for_piezo_best_of_both.csv",
+    "true_dielectric_database": "mp_dielectric_full_database.csv",
+    "true_piezoelectric_database": "mp_piezoelectric_full_database.csv",
+    "true_ferroelectric_database": "ferroelectrics_ext_crystal_functional.csv"
+  },
+  "important_note": "For dielectric and ferroelectric targets, uploaded feature files mainly contain predicted-prior features, so the relation analysis evaluates prior quality and target coupling. The rich formula-feature matrix is available for e_ij_max.",
+  "target_analyses": [
+    {
+      "target": "e_ij_max",
+      "target_label": "$e_{ij}^{\\max}$",
+      "out_prefix": "eij_max",
+      "n_rows_with_target": 3322,
+      "n_numeric_features": 368,
+      "n_usable_features": 325,
+      "n_constant_features": 43,
+      "n_high_missing_features_gt60pct": 4,
+      "n_redundant_features_in_rank_pool": 37,
+      "q90_target_threshold": 1.7875611211450595,
+      "model_info": {
+        "regression_r2_log_target": 0.35206017357534114,
+        "top_decile_auc": 0.8590297016944783
+      },
+      "top_15_features": [
+        {
+          "feature": "predicted_eps_ionic_avg",
+          "feature_group": "predicted_dielectric_prior",
+          "combined_score": 0.9292551333645425,
+          "spearman_rho": 0.5037757761785895,
+          "mutual_info": 0.1894687576749261,
+          "extra_trees_reg_importance": 0.03916458692905695,
+          "top_decile_classifier_importance": 0.03237242618847337,
+          "missing_rate": 0.0
+        },
+        {
+          "feature": "predicted_dielectric_ionic_frac",
+          "feature_group": "predicted_dielectric_prior",
+          "combined_score": 0.9183891591508051,
+          "spearman_rho": 0.41926805314526616,
+          "mutual_info": 0.16582425804996603,
+          "extra_trees_reg_importance": 0.04084046257644766,
+          "top_decile_classifier_importance": 0.04634076326895398,
+          "missing_rate": 0.0
+        },
+        {
+          "feature": "log10_predicted_eps_ionic_avg",
+          "feature_group": "predicted_dielectric_prior",
+          "combined_score": 0.8731478466818463,
+          "spearman_rho": 0.5037757761785895,
+          "mutual_info": 0.18677765699261517,
+          "extra_trees_reg_importance": 0.030699192333433923,
+          "top_decile_classifier_importance": 0.03223647881172166,
+          "missing_rate": 0.0
+        },
+        {
+          "feature": "predicted_dielectric_elec_frac",
+          "feature_group": "predicted_dielectric_prior",
+          "combined_score": 0.8134549963138196,
+          "spearman_rho": -0.4291219490728356,
+          "mutual_info": 0.15971608268816517,
+          "extra_trees_reg_importance": 0.03152110271302366,
+          "top_decile_classifier_importance": 0.035818360858000935,
+          "missing_rate": 0.0
+        },
+        {
+          "feature": "predicted_eps_total_avg_direct",
+          "feature_group": "predicted_dielectric_prior",
+          "combined_score": 0.8066216281204798,
+          "spearman_rho": 0.41001398725124344,
+          "mutual_info": 0.15346536870999294,
+          "extra_trees_reg_importance": 0.036963989063813436,
+          "top_decile_classifier_importance": 0.031058760067046647,
+          "missing_rate": 0.0
+        },
+        {
+          "feature": "log10_predicted_eps_total_avg",
+          "feature_group": "predicted_dielectric_prior",
+          "combined_score": 0.7809679146256219,
+          "spearman_rho": 0.38636759459295983,
+          "mutual_info": 0.11365596614127327,
+          "extra_trees_reg_importance": 0.03820619484856206,
+          "top_decile_classifier_importance": 0.038765140977682494,
+          "missing_rate": 0.0
+        },
+        {
+          "feature": "predicted_dielectric_ionic_to_elec",
+          "feature_group": "predicted_dielectric_prior",
+          "combined_score": 0.7799613242613388,
+          "spearman_rho": 0.4260614558133064,
+          "mutual_info": 0.14007271629960805,
+          "extra_trees_reg_importance": 0.03735157445945213,
+          "top_decile_classifier_importance": 0.02622034589947191,
+          "missing_rate": 0.0
+        },
+        {
+          "feature": "predicted_eps_total_avg",
+          "feature_group": "predicted_dielectric_prior",
+          "combined_score": 0.6836622200264192,
+          "spearman_rho": 0.38636759459295983,
+          "mutual_info": 0.10936115044618688,
+          "extra_trees_reg_importance": 0.03334560010408461,
+          "top_decile_classifier_importance": 0.02448643868037433,
+          "missing_rate": 0.0
+        },
+        {
+          "feature": "predicted_eps_total_avg_component_sum",
+          "feature_group": "predicted_dielectric_prior",
+          "combined_score": 0.6453034877004045,
+          "spearman_rho": 0.3604228265950649,
+          "mutual_info": 0.10649801991950092,
+          "extra_trees_reg_importance": 0.0288324681352783,
+          "top_decile_classifier_importance": 0.02647386010851771,
+          "missing_rate": 0.0
+        },
+        {
+          "feature": "MagpieData maximum NdUnfilled",
+          "feature_group": "magpie_element_statistics",
+          "combined_score": 0.34240119996586293,
+          "spearman_rho": 0.2370563211820592,
+          "mutual_info": 0.04517591132790244,
+          "extra_trees_reg_importance": 0.01198838594027384,
+          "top_decile_classifier_importance": 0.01607863641156147,
+          "missing_rate": 0.0
+        },
+        {
+          "feature": "has_d0_cation",
+          "feature_group": "polar_chemistry_descriptor",
+          "combined_score": 0.3377411270594058,
+          "spearman_rho": 0.2064562542671068,
+          "mutual_info": 0.03856744105886878,
+          "extra_trees_reg_importance": 0.013804636096503542,
+          "top_decile_classifier_importance": 0.01865807328582231,
+          "missing_rate": 0.0
+        },
+        {
+          "feature": "oxide_tm_interaction",
+          "feature_group": "chemistry_interaction",
+          "combined_score": 0.3176549386265096,
+          "spearman_rho": 0.25494548073515994,
+          "mutual_info": 0.06764196608151041,
+          "extra_trees_reg_importance": 0.009300411939882998,
+          "top_decile_classifier_importance": 0.004858972894682303,
+          "missing_rate": 0.0
+        },
+        {
+          "feature": "MagpieData maximum MeltingT",
+          "feature_group": "magpie_element_statistics",
+          "combined_score": 0.31368733196184884,
+          "spearman_rho": 0.16689884959175047,
+          "mutual_info": 0.09926767641952061,
+          "extra_trees_reg_importance": 0.006688079779920271,
+          "top_decile_classifier_importance": 0.010141446712106691,
+          "missing_rate": 0.0
+        },
+        {
+          "feature": "MagpieData range NdUnfilled",
+          "feature_group": "magpie_element_statistics",
+          "combined_score": 0.31357396768985496,
+          "spearman_rho": 0.2370563211820592,
+          "mutual_info": 0.043643995430586724,
+          "extra_trees_reg_importance": 0.009959756057459237,
+          "top_decile_classifier_importance": 0.012762570085890419,
+          "missing_rate": 0.0
+        },
+        {
+          "feature": "oxide_d0_interaction",
+          "feature_group": "chemistry_interaction",
+          "combined_score": 0.308273520938441,
+          "spearman_rho": 0.24692752676850357,
+          "mutual_info": 0.06417096861999294,
+          "extra_trees_reg_importance": 0.00824879441160732,
+          "top_decile_classifier_importance": 0.006346285367996054,
+          "missing_rate": 0.0
+        }
+      ],
+      "files": {
+        "relations": "eij_max_target_feature_relations.csv",
+        "selected": "eij_max_selected_top_features.csv",
+        "coverage": "eij_max_feature_coverage.csv",
+        "group_summary": "eij_max_feature_group_summary.csv",
+        "plot": "plots/eij_max_top_feature_relations.png"
+      }
+    },
+    {
+      "target": "eps_electronic_avg",
+      "target_label": "$\\epsilon_e$",
+      "out_prefix": "epsilon_e",
+      "n_rows_with_target": 7332,
+      "n_numeric_features": 11,
+      "n_usable_features": 11,
+      "n_constant_features": 0,
+      "n_high_missing_features_gt60pct": 0,
+      "n_redundant_features_in_rank_pool": 5,
+      "q90_target_threshold": 10.75033711032706,
+      "model_info": {
+        "regression_r2_log_target": 0.853008815741578,
+        "top_decile_auc": 0.9849528067560854
+      },
+      "top_15_features": [
+        {
+          "feature": "log10_predicted_eps_electronic_avg",
+          "feature_group": "predicted_dielectric_prior",
+          "combined_score": 1.0,
+          "spearman_rho": 0.9760874407285717,
+          "mutual_info": 1.9074341153809034,
+          "extra_trees_reg_importance": 0.31120594473693963,
+          "top_decile_classifier_importance": 0.26749298693048545,
+          "missing_rate": 0.0
+        },
+        {
+          "feature": "predicted_eps_electronic_avg",
+          "feature_group": "predicted_dielectric_prior",
+          "combined_score": 0.8485715584167768,
+          "spearman_rho": 0.9760874407285717,
+          "mutual_info": 1.9048438562574077,
+          "extra_trees_reg_importance": 0.2108507096325638,
+          "top_decile_classifier_importance": 0.18595247290813685,
+          "missing_rate": 0.0
+        },
+        {
+          "feature": "predicted_eps_total_avg_component_sum",
+          "feature_group": "predicted_dielectric_prior",
+          "combined_score": 0.4209521185319946,
+          "spearman_rho": 0.7862669403629404,
+          "mutual_info": 0.6712323157601032,
+          "extra_trees_reg_importance": 0.08777974177766065,
+          "top_decile_classifier_importance": 0.0986361072823966,
+          "missing_rate": 0.0
+        },
+        {
+          "feature": "log10_predicted_eps_total_avg",
+          "feature_group": "predicted_dielectric_prior",
+          "combined_score": 0.40580603317466,
+          "spearman_rho": 0.7514071858505885,
+          "mutual_info": 0.5734827454434743,
+          "extra_trees_reg_importance": 0.09469740170208499,
+          "top_decile_classifier_importance": 0.10695019618306428,
+          "missing_rate": 0.0
+        },
+        {
+          "feature": "predicted_eps_total_avg",
+          "feature_group": "predicted_dielectric_prior",
+          "combined_score": 0.36024924936655045,
+          "spearman_rho": 0.7514071858505885,
+          "mutual_info": 0.5624765403841092,
+          "extra_trees_reg_importance": 0.06848925712507711,
+          "top_decile_classifier_importance": 0.08004641809931741,
+          "missing_rate": 0.0
+        },
+        {
+          "feature": "predicted_eps_total_avg_direct",
+          "feature_group": "predicted_dielectric_prior",
+          "combined_score": 0.3193656287018454,
+          "spearman_rho": 0.7123474294093975,
+          "mutual_info": 0.48231446055397953,
+          "extra_trees_reg_importance": 0.0640048029444008,
+          "top_decile_classifier_importance": 0.0673055244648838,
+          "missing_rate": 0.0
+        },
+        {
+          "feature": "predicted_dielectric_elec_frac",
+          "feature_group": "predicted_dielectric_prior",
+          "combined_score": 0.08122989932448103,
+          "spearman_rho": 0.23723123621598266,
+          "mutual_info": 0.22874239499080318,
+          "extra_trees_reg_importance": 0.04583493345683748,
+          "top_decile_classifier_importance": 0.06599682183703241,
+          "missing_rate": 0.0
+        },
+        {
+          "feature": "predicted_dielectric_ionic_frac",
+          "feature_group": "predicted_dielectric_prior",
+          "combined_score": 0.07014610544791683,
+          "spearman_rho": -0.20512511920963844,
+          "mutual_info": 0.2822292710011194,
+          "extra_trees_reg_importance": 0.048563251505653805,
+          "top_decile_classifier_importance": 0.055233853123205404,
+          "missing_rate": 0.0
+        },
+        {
+          "feature": "predicted_eps_ionic_avg",
+          "feature_group": "predicted_dielectric_prior",
+          "combined_score": 0.055528214450137586,
+          "spearman_rho": 0.3387501261394737,
+          "mutual_info": 0.18178212609246636,
+          "extra_trees_reg_importance": 0.0209584636210388,
+          "top_decile_classifier_importance": 0.01974230220638932,
+          "missing_rate": 0.0
+        },
+        {
+          "feature": "log10_predicted_eps_ionic_avg",
+          "feature_group": "predicted_dielectric_prior",
+          "combined_score": 0.0531472942257637,
+          "spearman_rho": 0.3387501261394737,
+          "mutual_info": 0.18972417738890002,
+          "extra_trees_reg_importance": 0.017530882117329245,
+          "top_decile_classifier_importance": 0.018979773866738513,
+          "missing_rate": 0.0
+        },
+        {
+          "feature": "predicted_dielectric_ionic_to_elec",
+          "feature_group": "predicted_dielectric_prior",
+          "combined_score": 0.0366999551389918,
+          "spearman_rho": -0.22359948274023897,
+          "mutual_info": 0.23014931978699948,
+          "extra_trees_reg_importance": 0.03008461138041379,
+          "top_decile_classifier_importance": 0.03366354309834982,
+          "missing_rate": 0.0
+        }
+      ],
+      "files": {
+        "relations": "epsilon_e_target_feature_relations.csv",
+        "selected": "epsilon_e_selected_top_features.csv",
+        "coverage": "epsilon_e_feature_coverage.csv",
+        "group_summary": "epsilon_e_feature_group_summary.csv",
+        "plot": "plots/epsilon_e_top_feature_relations.png"
+      }
+    },
+    {
+      "target": "eps_ionic_avg",
+      "target_label": "$\\epsilon_i$",
+      "out_prefix": "epsilon_i",
+      "n_rows_with_target": 7332,
+      "n_numeric_features": 11,
+      "n_usable_features": 11,
+      "n_constant_features": 0,
+      "n_high_missing_features_gt60pct": 0,
+      "n_redundant_features_in_rank_pool": 6,
+      "q90_target_threshold": 23.0126783906667,
+      "model_info": {
+        "regression_r2_log_target": 0.7906318626994745,
+        "top_decile_auc": 0.9662361318099022
+      },
+      "top_15_features": [
+        {
+          "feature": "predicted_eps_ionic_avg",
+          "feature_group": "predicted_dielectric_prior",
+          "combined_score": 0.9327213002221055,
+          "spearman_rho": 0.9192831695635807,
+          "mutual_info": 1.2568630422809006,
+          "extra_trees_reg_importance": 0.14125894137345862,
+          "top_decile_classifier_importance": 0.11824923326137592,
+          "missing_rate": 0.0
+        },
+        {
+          "feature": "log10_predicted_eps_ionic_avg",
+          "feature_group": "predicted_dielectric_prior",
+          "combined_score": 0.7939519525396352,
+          "spearman_rho": 0.9192831695635807,
+          "mutual_info": 1.2723886153179604,
+          "extra_trees_reg_importance": 0.10532675122649317,
+          "top_decile_classifier_importance": 0.07230550090753214,
+          "missing_rate": 0.0
+        },
+        {
+          "feature": "predicted_dielectric_ionic_frac",
+          "feature_group": "predicted_dielectric_prior",
+          "combined_score": 0.7362277875551264,
+          "spearman_rho": 0.6972650300840657,
+          "mutual_info": 0.5727308249774845,
+          "extra_trees_reg_importance": 0.15925620146452915,
+          "top_decile_classifier_importance": 0.13690885024874033,
+          "missing_rate": 0.0
+        },
+        {
+          "feature": "predicted_eps_total_avg_direct",
+          "feature_group": "predicted_dielectric_prior",
+          "combined_score": 0.7337235844533129,
+          "spearman_rho": 0.7959661598261387,
+          "mutual_info": 0.8179838995813808,
+          "extra_trees_reg_importance": 0.11039949008556062,
+          "top_decile_classifier_importance": 0.12634760802577324,
+          "missing_rate": 0.0
+        },
+        {
+          "feature": "log10_predicted_eps_total_avg",
+          "feature_group": "predicted_dielectric_prior",
+          "combined_score": 0.7041149701851495,
+          "spearman_rho": 0.7605139939441109,
+          "mutual_info": 0.7302411839997713,
+          "extra_trees_reg_importance": 0.11153325507810055,
+          "top_decile_classifier_importance": 0.12939000883839336,
+          "missing_rate": 0.0
+        },
+        {
+          "feature": "predicted_eps_total_avg",
+          "feature_group": "predicted_dielectric_prior",
+          "combined_score": 0.652441692657787,
+          "spearman_rho": 0.7605139939441109,
+          "mutual_info": 0.7206236516353535,
+          "extra_trees_reg_importance": 0.09137307001821557,
+          "top_decile_classifier_importance": 0.12141800605709217,
+          "missing_rate": 0.0
+        },
+        {
+          "feature": "predicted_eps_total_avg_component_sum",
+          "feature_group": "predicted_dielectric_prior",
+          "combined_score": 0.5418754669046081,
+          "spearman_rho": 0.7181878302741287,
+          "mutual_info": 0.6196685087465044,
+          "extra_trees_reg_importance": 0.07568673619937526,
+          "top_decile_classifier_importance": 0.098189479562142,
+          "missing_rate": 0.0
+        },
+        {
+          "feature": "predicted_dielectric_elec_frac",
+          "feature_group": "predicted_dielectric_prior",
+          "combined_score": 0.5160868250142783,
+          "spearman_rho": -0.7017981349031605,
+          "mutual_info": 0.5180576607718486,
+          "extra_trees_reg_importance": 0.09338390515779937,
+          "top_decile_classifier_importance": 0.08239334819917082,
+          "missing_rate": 0.0
+        },
+        {
+          "feature": "predicted_dielectric_ionic_to_elec",
+          "feature_group": "predicted_dielectric_prior",
+          "combined_score": 0.4504479336898417,
+          "spearman_rho": 0.7031800917107273,
+          "mutual_info": 0.5369733583781713,
+          "extra_trees_reg_importance": 0.06942883684206702,
+          "top_decile_classifier_importance": 0.06606692113452026,
+          "missing_rate": 0.0
+        },
+        {
+          "feature": "log10_predicted_eps_electronic_avg",
+          "feature_group": "predicted_dielectric_prior",
+          "combined_score": 0.025286900352469572,
+          "spearman_rho": 0.30605578530717337,
+          "mutual_info": 0.1485781059591229,
+          "extra_trees_reg_importance": 0.023110320128885774,
+          "top_decile_classifier_importance": 0.0295451508120281,
+          "missing_rate": 0.0
+        },
+        {
+          "feature": "predicted_eps_electronic_avg",
+          "feature_group": "predicted_dielectric_prior",
+          "combined_score": 0.0,
+          "spearman_rho": 0.30605578530717337,
+          "mutual_info": 0.14505470460583236,
+          "extra_trees_reg_importance": 0.019242492425515033,
+          "top_decile_classifier_importance": 0.01918589295323169,
+          "missing_rate": 0.0
+        }
+      ],
+      "files": {
+        "relations": "epsilon_i_target_feature_relations.csv",
+        "selected": "epsilon_i_selected_top_features.csv",
+        "coverage": "epsilon_i_feature_coverage.csv",
+        "group_summary": "epsilon_i_feature_group_summary.csv",
+        "plot": "plots/epsilon_i_top_feature_relations.png"
+      }
+    },
+    {
+      "target": "polarization_uC_cm2",
+      "target_label": "$P$",
+      "out_prefix": "polarization",
+      "n_rows_with_target": 386,
+      "n_numeric_features": 3,
+      "n_usable_features": 3,
+      "n_constant_features": 0,
+      "n_high_missing_features_gt60pct": 0,
+      "n_redundant_features_in_rank_pool": 1,
+      "q90_target_threshold": 98.44999999999999,
+      "model_info": {
+        "regression_r2_log_target": 0.7168515413627919,
+        "top_decile_auc": 0.9988505747126437
+      },
+      "top_15_features": [
+        {
+          "feature": "predicted_ferro_log10_polarization_plus1",
+          "feature_group": "predicted_ferroelectric_prior",
+          "combined_score": 0.9674532452332525,
+          "spearman_rho": 0.8938604067557284,
+          "mutual_info": 1.1742031694840653,
+          "extra_trees_reg_importance": 0.5312751825011729,
+          "top_decile_classifier_importance": 0.4265319242205346,
+          "missing_rate": 0.0
+        },
+        {
+          "feature": "predicted_ferro_polarization_uC_cm2",
+          "feature_group": "predicted_ferroelectric_prior",
+          "combined_score": 0.942523112009714,
+          "spearman_rho": 0.8938604067557284,
+          "mutual_info": 1.135812154932228,
+          "extra_trees_reg_importance": 0.4344630219486424,
+          "top_decile_classifier_importance": 0.49398557315298436,
+          "missing_rate": 0.0
+        },
+        {
+          "feature": "predicted_ferro_polar_bandgap_eV",
+          "feature_group": "predicted_ferroelectric_prior",
+          "combined_score": 0.0,
+          "spearman_rho": 0.11811679361878942,
+          "mutual_info": 0.08105619828153188,
+          "extra_trees_reg_importance": 0.034261795550184763,
+          "top_decile_classifier_importance": 0.07948250262648092,
+          "missing_rate": 0.0
+        }
+      ],
+      "files": {
+        "relations": "polarization_target_feature_relations.csv",
+        "selected": "polarization_selected_top_features.csv",
+        "coverage": "polarization_feature_coverage.csv",
+        "group_summary": "polarization_feature_group_summary.csv",
+        "plot": "plots/polarization_top_feature_relations.png"
+      }
+    },
+    {
+      "target": "polar_bandgap_eV",
+      "target_label": "$E_g^p$",
+      "out_prefix": "polar_bandgap",
+      "n_rows_with_target": 517,
+      "n_numeric_features": 3,
+      "n_usable_features": 3,
+      "n_constant_features": 0,
+      "n_high_missing_features_gt60pct": 0,
+      "n_redundant_features_in_rank_pool": 1,
+      "q90_target_threshold": 4.9,
+      "model_info": {
+        "regression_r2_log_target": 0.8129789195315957,
+        "top_decile_auc": 0.9556650246305418
+      },
+      "top_15_features": [
+        {
+          "feature": "predicted_ferro_polar_bandgap_eV",
+          "feature_group": "predicted_ferroelectric_prior",
+          "combined_score": 1.0,
+          "spearman_rho": 0.9547036365043233,
+          "mutual_info": 1.5381276081327138,
+          "extra_trees_reg_importance": 0.8800095223456608,
+          "top_decile_classifier_importance": 0.7895849367264446,
+          "missing_rate": 0.0
+        },
+        {
+          "feature": "predicted_ferro_log10_polarization_plus1",
+          "feature_group": "predicted_ferroelectric_prior",
+          "combined_score": 0.006306586213686363,
+          "spearman_rho": 0.12568814130850123,
+          "mutual_info": 0.06549369754846612,
+          "extra_trees_reg_importance": 0.05921555130769789,
+          "top_decile_classifier_importance": 0.10865242559097639,
+          "missing_rate": 0.0
+        },
+        {
+          "feature": "predicted_ferro_polarization_uC_cm2",
+          "feature_group": "predicted_ferroelectric_prior",
+          "combined_score": 0.0004749593363154039,
+          "spearman_rho": 0.12568814130850123,
+          "mutual_info": 0.03970144717043089,
+          "extra_trees_reg_importance": 0.060774926346641396,
+          "top_decile_classifier_importance": 0.10176263768257914,
+          "missing_rate": 0.0
+        }
+      ],
+      "files": {
+        "relations": "polar_bandgap_target_feature_relations.csv",
+        "selected": "polar_bandgap_selected_top_features.csv",
+        "coverage": "polar_bandgap_feature_coverage.csv",
+        "group_summary": "polar_bandgap_feature_group_summary.csv",
+        "plot": "plots/polar_bandgap_top_feature_relations.png"
+      }
+    }
+  ],
+  "recommendations": [
+    "For e_ij_max, keep predicted dielectric priors, especially predicted_eps_ionic_avg, log10_predicted_eps_ionic_avg, ionic fraction, and ionic/electronic ratio.",
+    "For e_ij_max, retain compact domain descriptors: oxide_tm_interaction, oxide_d0_interaction, d0/lone-pair/heavy-polarizable fractions, covalent-radius spread, electronegativity spread, and selected unfilled-d descriptors.",
+    "Remove constant features and prune one representative from each highly correlated feature family with |rho| > 0.985.",
+    "Use log1p-transformed targets for e_ij_max and eps_i because they have strong high-end skew and extreme outliers.",
+    "Use sparse ferroelectric priors with missingness-aware handling or a separate branch; they should not be treated as dense features for all piezoelectric rows.",
+    "For publication and model reporting, evaluate performance both with and without top-1% e_ij_max outliers."
+  ]
+}

@@ -1,0 +1,4 @@
+feature,feature_group,missing_rate,available_n,n_unique,std,drop_constant,drop_high_missing
+predicted_ferro_log10_polarization_plus1,predicted_ferroelectric_prior,0.0,517,517,0.3928810761482403,False,False
+predicted_ferro_polar_bandgap_eV,predicted_ferroelectric_prior,0.0,517,510,1.4382791526942114,False,False
+predicted_ferro_polarization_uC_cm2,predicted_ferroelectric_prior,0.0,517,517,31.831414508747542,False,False

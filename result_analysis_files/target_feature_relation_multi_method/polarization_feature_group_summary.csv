@@ -1,0 +1,2 @@
+feature_group,n_features,best_combined_score,median_abs_spearman,best_abs_spearman,selected_top30_count
+predicted_ferroelectric_prior,3,0.9674532452332525,0.8938604067557284,0.8938604067557284,2

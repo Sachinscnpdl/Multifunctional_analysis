@@ -1,0 +1,281 @@
+feature
+cs_prior_hexagonal
+formula_mass_amu
+10-norm
+7-norm
+atomic_fraction_entropy
+proxy_frac_l3
+P
+3-norm
+5-norm
+proxy_frac_entropy
+formula_total_atoms
+total_atoms_formula
+stoich_l2_norm
+proxy_total_atoms_formula
+total_atoms
+formula_volume_proxy_A3
+proxy_frac_l2
+2-norm
+magpieex_cation_anion_balance
+magpieex_anion_fraction
+magpieex_cation_fraction
+magpieex_anion_mean_valence_proxy
+magpieex_charge_neutrality_residual
+max_frac
+transition metal fraction
+min_atomic_fraction
+min_frac
+is_chalcogenide
+proxy_max_fraction
+proxy_min_fraction
+MagpieData mode NsValence
+Ni
+max_atomic_fraction
+transition_frac
+MagpieData maximum NsValence
+proxy_transition_metal_fraction
+proxy_group_mean
+MagpieData avg_dev Column
+pnictogen_frac
+MagpieData mean Column
+is_ternary
+magpieex_anion_mean_group
+max_en
+MagpieData mean NpValence
+proxy_electronegativity_max
+has_chalcogen
+MagpieData maximum Column
+driver_high_polarization_score
+MagpieData maximum MendeleevNumber
+magpieex_anion_mean_atomic_number
+MagpieData maximum Electronegativity
+proxy_group_max
+has_light_wide_gap_chemistry
+magpieex_cation_anion_ratio_group
+MagpieData mode GSmagmom
+MagpieData range NsUnfilled
+avg p valence electrons
+magpieex_anion_mean_en
+has_transition
+magpieex_cation_anion_delta_period
+MagpieData mean GSmagmom
+proxy_period_std
+MagpieData maximum NsUnfilled
+MagpieData range NpValence
+MagpieData mode NpValence
+proxy_atomic_volume_proxy_min
+proxy_Z_min
+proxy_covalent_radius_pm_min
+MagpieData minimum GSvolume_pa
+proxy_atomic_radius_pm_min
+MagpieData minimum MeltingT
+MagpieData minimum CovalentRadius
+is_pnictide
+MagpieData maximum NpValence
+MagpieData avg_dev GSbandgap
+MagpieData avg_dev GSmagmom
+avg s valence electrons
+magpieex_abs_cation_anion_delta_period
+MagpieData mean NsValence
+MagpieData minimum Number
+MagpieData mean GSbandgap
+proxy_atomic_weight_min
+lanthanide_frac
+magpieex_anion_mean_ionic_radius
+magpieex_anion_mean_period
+magpieex_anion_mean_polarizability_proxy
+MagpieData mode NdValence
+MagpieData avg_dev Row
+weighted_mean_en
+MagpieData maximum SpaceGroupNumber
+has_pnictogen
+MagpieData avg_dev SpaceGroupNumber
+magpieex_cation_anion_ratio_period
+MagpieData mean Electronegativity
+proxy_n_elements
+proxy_electronegativity_mean
+MagpieData avg_dev NpUnfilled
+proxy_group_std
+MagpieData minimum AtomicWeight
+0-norm
+MagpieData minimum SpaceGroupNumber
+magpieex_anion_mean_atomic_mass
+MagpieData avg_dev NsValence
+MagpieData avg_dev NdUnfilled
+avg ionic char
+magpieex_n_anion_elements
+proxy_electronegativity_std
+MagpieData mean SpaceGroupNumber
+MagpieData mode Number
+MagpieData mode Column
+MagpieData maximum NdValence
+MagpieData mode Row
+frac d valence electrons
+magpieex_n_cation_elements
+MagpieData mode SpaceGroupNumber
+MagpieData mode MeltingT
+has_oxide
+MagpieData avg_dev NpValence
+MagpieData mode NValence
+weighted_mean_ionic_radius
+MagpieData mean MeltingT
+MagpieData range NsValence
+nelements
+is_oxide
+magpieex_bond_ionicity_pauling
+MagpieData mode NpUnfilled
+MagpieData avg_dev Electronegativity
+MagpieData mode Electronegativity
+proxy_p_block_fraction
+MagpieData avg_dev NsUnfilled
+proxy_covalent_radius_pm_mean
+magpieex_abs_cation_anion_delta_group
+proxy_period_mean
+magpieex_cation_anion_delta_group
+MagpieData mode CovalentRadius
+max_abs_oxidation_state
+MagpieData mode MendeleevNumber
+MagpieData mode AtomicWeight
+magpieex_cation_anion_ratio_ionic_radius
+has_lanthanide
+magpieex_cation_anion_delta_en
+MagpieData mean Row
+MagpieData minimum NsValence
+band center
+magpieex_abs_cation_anion_delta_en
+As
+compound possible
+is_quaternary_or_more
+MagpieData minimum NUnfilled
+cs_prior_monoclinic
+MagpieData mode NUnfilled
+ionic_character_proxy
+MagpieData maximum NpUnfilled
+proxy_charge_transfer_tendency
+MagpieData range NdValence
+driver_ionic_softness_score
+std_ionic_radius
+MagpieData range NpUnfilled
+magpieex_cation_anion_ratio_polarizability_proxy
+magpieex_cation_mean_group
+MagpieData range SpaceGroupNumber
+MagpieData minimum NValence
+MagpieData mean NsUnfilled
+avg d valence electrons
+MagpieData mean NdUnfilled
+proxy_covalent_radius_pm_max
+n_unique_elements
+MagpieData range NfValence
+proxy_covalent_radius_pm_std
+MagpieData mean MendeleevNumber
+MagpieData mean NdValence
+light_wide_gap_fraction
+MagpieData mode NdUnfilled
+MagpieData avg_dev CovalentRadius
+proxy_period_min
+mean_ionic_radius
+std_en
+MagpieData avg_dev NdValence
+MagpieData mode GSvolume_pa
+MagpieData minimum Column
+magpieex_cation_anion_delta_ionic_radius
+MagpieData range Column
+proxy_electronegativity_range
+range_en
+frac p valence electrons
+proxy_atomic_radius_pm_mean
+MagpieData mean CovalentRadius
+O
+MagpieData minimum Row
+proxy_period_max
+driver_high_polar_bandgap_score
+radius_ratio_min_max
+proxy_group_min
+proxy_packing_radius_cube_mean
+MagpieData maximum MeltingT
+MagpieData maximum NdUnfilled
+LUMO_energy
+has_heavy_polarizable
+proxy_avg_en_over_radius
+MagpieData maximum GSbandgap
+MagpieData avg_dev NfUnfilled
+cs_prior_orthorhombic
+MagpieData mean NpUnfilled
+proxy_Z_mean
+proxy_radius_cv
+MagpieData range MeltingT
+magpieex_cation_mean_period
+MagpieData range GSmagmom
+MagpieData mean AtomicWeight
+cs_prior_tetragonal
+max ionic char
+magpieex_abs_cation_anion_delta_ionic_radius
+MagpieData range NUnfilled
+MagpieData maximum NValence
+Mn
+proxy_atomic_weight_mean
+MagpieData mean Number
+MagpieData mean NfUnfilled
+magpieex_cation_anion_delta_valence_proxy
+magpieex_abs_cation_anion_delta_valence_proxy
+MagpieData mean GSvolume_pa
+MagpieData range NfUnfilled
+proxy_en_mismatch
+proxy_atomic_radius_pm_std
+cs_prior_cubic
+MagpieData mode NsUnfilled
+MagpieData minimum MendeleevNumber
+proxy_group_range
+cv_ionic_radius
+magpieex_oxide_d0_cation_bond_polarity
+MagpieData avg_dev MendeleevNumber
+range_ionic_radius
+MagpieData avg_dev MeltingT
+min_en
+MagpieData range CovalentRadius
+has_group14
+has_alkali
+proxy_atomic_weight_range
+Zn
+MagpieData range GSbandgap
+He
+proxy_covalent_radius_pm_range
+magpieex_cation_mean_en
+cs_prior_triclinic
+cs_prior_trigonal
+MagpieData range Electronegativity
+HOMO_energy
+magpieex_cation_mean_atomic_mass
+magpieex_cation_anion_ratio_atomic_number
+MagpieData range Row
+MagpieData range AtomicWeight
+MagpieData avg_dev AtomicWeight
+has_sulfide
+MagpieData avg_dev Number
+alkali_frac
+range_abs_oxidation_state
+proxy_Z_max
+MagpieData maximum Row
+magpieex_cation_anion_delta_atomic_mass
+MagpieData maximum GSmagmom
+proxy_electronegativity_min
+mean_abs_oxidation_state
+MagpieData avg_dev NfValence
+MagpieData maximum NfUnfilled
+proxy_atomic_radius_pm_max
+MagpieData minimum GSmagmom
+has_lone_pair_cation
+MagpieData range NdUnfilled
+magpieex_charge_transfer_asymmetry
+fluoride_light_widegap_interaction
+magpieex_cation_anion_ratio_en
+oxide_fraction
+magpieex_d0_cation_fraction
+has_fluoride
+W
+MagpieData maximum NUnfilled
+MagpieData maximum GSvolume_pa
+oxide_d0_interaction
+proxy_alkali_alkaline_fraction
+std_abs_oxidation_state

@@ -1,0 +1,5 @@
+Figure 1. Periodic-table atlas of multi-property high-response chemistry.
+Each element cell contains five horizontally aligned property slots for electronic dielectric response, ionic dielectric response, piezoelectric response, polarization, and polar-phase band gap. Filled coloured markers indicate property-specific enrichment above 1x, with marker size scaling qualitatively with enrichment magnitude. The legend repeats the same left-to-right property order. The cell border colour marks the dominant enriched property, and border thickness increases with the number of concurrently enriched properties.
+
+Figure 2. Chemical-family flower-petal enrichment atlas.
+Chemical families are arranged as curved petals and target properties as concentric rings. Petals with exactly one property above 1x use only that property colour. Petals with multiple properties above 1x use a smooth weighted gradient of only those enriched-property colours, with stronger enhancements occupying a larger fraction of the gradient. Families without enrichment above 1x are shown in neutral grey. The numerical value inside each marker gives the enrichment factor directly.

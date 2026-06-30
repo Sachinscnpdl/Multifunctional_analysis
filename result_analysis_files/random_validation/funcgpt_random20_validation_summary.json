@@ -1,0 +1,44 @@
+{
+  "n": 20,
+  "crystal_system_accuracy": 0.55,
+  "point_group_accuracy": 0.25,
+  "min_crystal_probability_sum": 0.9999999999999998,
+  "max_crystal_probability_sum": 1.0000000000000002,
+  "min_point_group_probability_sum": 0.9999999999999991,
+  "max_point_group_probability_sum": 1.0000000000000007,
+  "all_primary_predictions_finite": true,
+  "regression": {
+    "eps_electronic_avg": {
+      "n": 20,
+      "mae": 1.073870237383391,
+      "median_abs_error": 0.35223022068284315,
+      "bias": -0.3045523527500074,
+      "true_median": 4.156744385913047,
+      "pred_median": 4.70409096350256
+    },
+    "eps_ionic_avg": {
+      "n": 20,
+      "mae": 14.080274982100608,
+      "median_abs_error": 5.566939230170665,
+      "bias": -14.080274982100608,
+      "true_median": 6.072969708319994,
+      "pred_median": 0.5129764683174499
+    },
+    "eps_total_avg": {
+      "n": 20,
+      "mae": 13.456503459304717,
+      "median_abs_error": 4.183377858092605,
+      "bias": -13.420984064030133,
+      "true_median": 10.553237598333181,
+      "pred_median": 7.282195814379348
+    },
+    "e_ij_max": {
+      "n": 10,
+      "mae": 0.48884105494124325,
+      "median_abs_error": 0.2757701508295567,
+      "bias": -0.4115353106270482,
+      "true_median": 0.5803062220999106,
+      "pred_median": 0.2767344518439054
+    }
+  }
+}

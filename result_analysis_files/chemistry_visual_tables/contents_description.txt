@@ -1,0 +1,21 @@
+Package contents
+
+- generate_highdpi_png_figures.py
+  Clean reproducible Python script used to generate both final high-DPI PNG figures and supporting CSV tables.
+
+- target_influence_analysis_summary.json
+  Source analysis data used by the plotting script.
+
+- figures/fig01_periodic_table_enlarged_legend.png
+  High-DPI periodic-table atlas with horizontally aligned property markers and legend.
+
+- figures/fig02_flower_petal_conditional_gradient.png
+  High-DPI flower-petal atlas. One enriched property gives a single-colour petal; multiple enriched properties produce a weighted multicolour gradient.
+
+- tables/
+  CSV tables extracted from the source JSON and used by the plotting workflow.
+
+- figure_captions.txt
+  Short manuscript-ready captions.
+
+Only PNG figure files are generated.

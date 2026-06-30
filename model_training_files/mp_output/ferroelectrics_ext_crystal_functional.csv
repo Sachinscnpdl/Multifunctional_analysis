@@ -1,0 +1,518 @@
+Identifier,Formula,Theoretical,Polar_SG,Nonpolar_SG,Nonpolar_SG_pseudo,Energy_diff,Polarization,F_score,CL_score,MAD_pseudo,MAD_relax,Polar_bandgap,Nonpolar_bandgap
+mp-27017,LiSnPO4,Yes,Pna2_1,Pnma,Pnma,307.0 eV/atom,0.5 µC/cm²,N/A,0.13,0.855 Å,0.918 Å,3.4 eV,2.7 eV
+mp-1198841,NbBi4BrO8,No,Pna2_1,Pbcn,Pbcn,-0.0 eV/atom,N/A,N/A,0.63,0.054 Å,0.047 Å,1.5 eV,1.5 eV
+mp-625801,Sr(H8O5)2,Yes,Cc,C2/c,C12/c1,-0.0 eV/atom,N/A,N/A,0.41,0.078 Å,0.071 Å,4.0 eV,3.9 eV
+mp-6748,Cs2Ti(Si2O5)3,No,Cc,C2/c,C12/c1,4.0 eV/atom,3.1 µC/cm²,N/A,0.83,0.551 Å,0.558 Å,3.5 eV,3.4 eV
+mp-13979,Ca2Nb2O7,No,P2_1,P2_1/c,P12_1/c1,15.0 eV/atom,22.6 µC/cm²,0.72,N/A,0.486 Å,0.496 Å,3.0 eV,2.6 eV
+mp-1226055,CsW3Br7,Yes,P31c,P-31c,P-31c,-0.0 eV/atom,N/A,N/A,0.86,0.178 Å,0.178 Å,2.7 eV,2.8 eV
+mp-1228113,Ba5P3O12F,Yes,P6_3,P6_3/m,P6_3/m,-0.0 eV/atom,N/A,N/A,0.65,0.207 Å,0.208 Å,5.1 eV,5.0 eV
+mp-1220062,P3Pb5BrO12,Yes,P6_3,P6_3/m,P6_3/m,-0.0 eV/atom,N/A,N/A,0.56,0.071 Å,0.066 Å,3.2 eV,3.2 eV
+mp-569854,Ga3Bi5Cl12,No,R3c,R-3c,R-3cH,-0.0 eV/atom,N/A,N/A,0.99,0.043 Å,0.043 Å,1.8 eV,1.8 eV
+mp-560578,RbTeNO3F4,No,P1,P-1,P-1,0.0 eV/atom,N/A,N/A,0.95,0.201 Å,0.201 Å,3.4 eV,3.4 eV
+mp-27384,AgIO3,No,Pca2_1,Pbca,Pbca,2.0 eV/atom,19.1 µC/cm²,0.75,0.91,0.655 Å,0.655 Å,2.5 eV,2.4 eV
+mp-16956,Na3Sc2(PO4)3,No,Cc,C2/c,C12/c1,4.0 eV/atom,7.4 µC/cm²,N/A,0.76,0.47 Å,0.471 Å,4.7 eV,4.6 eV
+mp-558930,Zn(PO3)2,No,Cc,C2/c,C12/c1,28.0 eV/atom,26.4 µC/cm²,0.67,0.79,0.751 Å,1.287 Å,4.7 eV,4.4 eV
+mp-23064,Bi2MoO6,No,Pca2_1,Pbca,Pbca,46.0 eV/atom,9.2 µC/cm²,0.75,0.84,0.396 Å,0.407 Å,2.1 eV,0.8 eV
+mp-556797,K2Si3SnO9,Yes,R3,R32,R32H,15.0 eV/atom,1.3 µC/cm²,N/A,0.87,0.527 Å,0.558 Å,3.9 eV,3.6 eV
+mp-556719,K2Ti(SiO3)3,Yes,R3,R32,R32H,13.0 eV/atom,1.8 µC/cm²,N/A,0.82,0.522 Å,0.553 Å,3.4 eV,3.3 eV
+mp-975103,RbMgPO4,No,Pna2_1,Pnma,Pnma,7.0 eV/atom,1.0 µC/cm²,N/A,0.76,0.558 Å,0.555 Å,4.5 eV,4.1 eV
+mp-672289,Ge3N4,No,P31c,P-62c,P-62c,158.0 eV/atom,0.2 µC/cm²,N/A,0.45,0.623 Å,0.629 Å,2.1 eV,1.9 eV
+mp-556697,CaTa2Bi2O9,No,Cmc2_1,Cmce,Cmce,33.0 eV/atom,40.9 µC/cm²,0.7,0.57,0.485 Å,0.485 Å,2.9 eV,2.5 eV
+mp-1226195,Cs3H(SeO4)2,Yes,Cc,C2/c,C12/c1,1.0 eV/atom,3.2 µC/cm²,N/A,0.86,0.224 Å,0.223 Å,3.5 eV,3.8 eV
+mp-1224049,K3H(SeO4)2,Yes,Cc,C2/c,C12/c1,1.0 eV/atom,3.3 µC/cm²,N/A,0.89,0.173 Å,0.173 Å,3.3 eV,3.5 eV
+mp-1192933,CsAlSiO4,No,Pna2_1,Pnma,Pnma,0.0 eV/atom,N/A,N/A,0.82,0.203 Å,0.204 Å,4.5 eV,4.4 eV
+mp-755663,Ta2Pb2O7,Yes,Cmc2_1,Cmcm,Cmcm,6.0 eV/atom,40.6 µC/cm²,0.8,0.28,0.251 Å,0.353 Å,2.8 eV,2.9 eV
+mp-570370,SnPSe3,No,Pc,P2_1/c,P12_1/c1,8.0 eV/atom,24.7 µC/cm²,0.75,0.89,0.379 Å,0.395 Å,1.4 eV,1.3 eV
+mp-13923,SnPS3,No,Pc,P2_1/c,P12_1/c1,11.0 eV/atom,32.0 µC/cm²,0.76,0.93,0.402 Å,0.43 Å,2.2 eV,1.7 eV
+mp-1228775,Ba3WO6,Yes,P1,P-1,P-1,-7.0 eV/atom,N/A,N/A,0.49,0.38 Å,0.438 Å,3.2 eV,3.2 eV
+mp-1224505,K6InP3,Yes,P1,P-1,P-1,1.0 eV/atom,4.7 µC/cm²,N/A,0.86,0.5 Å,0.505 Å,0.7 eV,0.7 eV
+mp-542613,GeS2,No,Fdd2,Fddd,Fddd,502.0 eV/atom,0.8 µC/cm²,N/A,0.96,0.953 Å,0.968 Å,2.3 eV,0.2 eV
+mp-20546,Ba2In2O5,No,Ima2,Imma,Imma,62.0 eV/atom,26.9 µC/cm²,0.55,0.47,0.496 Å,0.512 Å,1.1 eV,0.6 eV
+mp-756316,Li3SbS4,Yes,Pmn2_1,Pmmn,Pmmn,100.0 eV/atom,56.6 µC/cm²,0.48,0.57,0.434 Å,0.435 Å,2.1 eV,0.5 eV
+mp-755436,Na3VO4,Yes,Pmn2_1,Pmmn,Pmmn,178.0 eV/atom,69.0 µC/cm²,0.22,0.13,0.655 Å,0.657 Å,4.0 eV,2.2 eV
+mp-752676,TiBi2O5,Yes,Cmc2_1,Cmcm,Cmcm,24.0 eV/atom,35.1 µC/cm²,0.72,0.14,0.531 Å,0.537 Å,2.6 eV,2.4 eV
+mp-5854,LiGaO2,No,Pna2_1,Pnma,Pnma,57.0 eV/atom,86.8 µC/cm²,0.73,0.61,0.448 Å,0.449 Å,3.2 eV,2.8 eV
+mp-560699,VBiPbO5,No,P1,P-1,P-1,-0.0 eV/atom,N/A,N/A,0.67,0.154 Å,0.153 Å,2.9 eV,3.0 eV
+mp-1229128,Ag3PO4,Yes,R3c,P-43n,P-43n,1.0 eV/atom,6.2 µC/cm²,N/A,0.89,0.25 Å,0.25 Å,0.4 eV,0.2 eV
+mp-1020712,ZnSiN2,No,Pna2_1,Pnma,Pnma,367.0 eV/atom,141.8 µC/cm²,N/A,0.17,0.453 Å,0.454 Å,3.2 eV,1.9 eV
+mp-18938,Tl2MoO4,No,C2,C2/m,C12/m1,7.0 eV/atom,5.7 µC/cm²,N/A,0.88,0.586 Å,0.581 Å,3.5 eV,3.4 eV
+mp-1228828,AsHPbO4,Yes,Pc,P2/c,P12/c1,5.0 eV/atom,4.6 µC/cm²,N/A,0.8,0.204 Å,0.207 Å,3.1 eV,3.2 eV
+mp-1220034,PHPbO4,Yes,Pc,P2/c,P12/c1,1.0 eV/atom,2.4 µC/cm²,N/A,0.83,0.08 Å,0.085 Å,3.9 eV,3.5 eV
+mp-697111,H2O,No,Cmc2_1,Cmcm,Cmcm,96.0 eV/atom,25.8 µC/cm²,0.41,0.54,0.385 Å,0.378 Å,5.5 eV,5.3 eV
+mp-28295,CsIO3,No,Pmn2_1,P4/nmm,Pmmn,167.0 eV/atom,73.4 µC/cm²,0.27,0.89,0.415 Å,0.416 Å,3.1 eV,0.5 eV
+mp-1540546,RbPbF3,Yes,R3c,R-3c,R-3cH,6.0 eV/atom,4.7 µC/cm²,N/A,N/A,0.361 Å,0.361 Å,1.7 eV,3.3 eV
+mp-1101327,SrTaNO2,Yes,Pmc2_1,Pmma,Pmma,4.0 eV/atom,42.0 µC/cm²,0.81,0.4,0.318 Å,0.318 Å,1.2 eV,0.7 eV
+mp-625150,ScHO2,Yes,Cmc2_1,Cmcm,Cmcm,40.0 eV/atom,22.1 µC/cm²,0.62,0.31,0.335 Å,0.336 Å,4.4 eV,4.4 eV
+mp-1218382,Sr4Bi2O,Yes,I4mm,I4/mmm,I4/mmm,1.0 eV/atom,4.8 µC/cm²,N/A,0.82,0.169 Å,0.174 Å,0.9 eV,0.9 eV
+mp-31053,Ag2S,No,P2_1,P2_1/m,P12_1/m1,-2.0 eV/atom,N/A,N/A,0.25,0.482 Å,0.478 Å,1.4 eV,1.1 eV
+mp-1068340,CsGeBr3,No,R3m,Pm-3m,R-3mH,14.0 eV/atom,20.0 µC/cm²,0.71,0.49,0.192 Å,0.238 Å,2.2 eV,2.1 eV
+mp-804,GaN,No,P6_3mc,P6_3/mmc,P6_3/mmc,234.0 eV/atom,130.7 µC/cm²,N/A,0.34,0.348 Å,0.348 Å,1.7 eV,1.2 eV
+mp-570935,LiI,No,P6_3mc,P6_3/mmc,P6_3/mmc,34.0 eV/atom,21.9 µC/cm²,0.64,0.76,0.615 Å,0.615 Å,4.4 eV,3.8 eV
+mp-1066781,BrCl,No,Cmc2_1,Cmcm,Cmcm,-0.0 eV/atom,N/A,N/A,0.86,0.063 Å,0.058 Å,1.8 eV,1.8 eV
+mp-1039,MgTe,No,P6_3mc,P6_3/mmc,P6_3/mmc,80.0 eV/atom,42.7 µC/cm²,0.52,0.5,0.602 Å,0.602 Å,2.4 eV,0.6 eV
+mp-938,GeTe,No,R3m,R-3m,F-43m,23.0 eV/atom,66.7 µC/cm²,0.81,0.22,0.182 Å,0.194 Å,0.8 eV,0.4 eV
+mp-1207844,Y3TlF10,Yes,P6_3mc,P6_322,P6_3/mmc,125.0 eV/atom,55.7 µC/cm²,0.38,0.39,0.92 Å,1.546 Å,5.8 eV,5.7 eV
+mp-771185,K2Ge2O5,Yes,Cc,C2/c,C12/c1,16.0 eV/atom,5.4 µC/cm²,N/A,0.89,0.984 Å,0.988 Å,2.9 eV,2.8 eV
+mp-29825,K2Si2O5,No,Cc,C2/c,C12/c1,50.0 eV/atom,24.2 µC/cm²,0.58,0.94,0.713 Å,0.975 Å,4.3 eV,4.0 eV
+mp-556117,Ga3Pb5F19,No,I4cm,I4/mcm,I4/mcm,31.0 eV/atom,16.6 µC/cm²,0.64,0.79,0.767 Å,0.782 Å,4.8 eV,4.6 eV
+mp-1201177,CaB4(H10N)2,Yes,Aea2,Cmce,Cmce,375.0 eV/atom,22.3 µC/cm²,N/A,0.85,0.942 Å,1.297 Å,5.6 eV,1.5 eV
+mp-555095,Ba5Re3NO18,Yes,P6_3cm,P6_3/m,P6_3/mcm,48.0 eV/atom,23.3 µC/cm²,0.59,0.81,0.873 Å,0.92 Å,2.3 eV,2.5 eV
+mp-540995,Rb5Nb3OF18,No,I4cm,I4/mcm,I4/mcm,14.0 eV/atom,11.2 µC/cm²,0.68,0.86,0.718 Å,0.726 Å,4.0 eV,3.0 eV
+mp-4779,Li2B4O7,No,I4_1cd,I4_1/acd,I4_1/acd,341.0 eV/atom,42.2 µC/cm²,N/A,0.78,0.83 Å,0.891 Å,5.7 eV,3.0 eV
+mp-17864,BaNa(B3O5)3,No,R3c,R-3c,R-3cH,8.0 eV/atom,11.7 µC/cm²,0.71,0.77,0.556 Å,0.56 Å,5.5 eV,5.4 eV
+mp-758337,Ca2P6O17,Yes,P2_1,P2_1/c,P12_1/c1,-0.0 eV/atom,N/A,N/A,0.77,0.192 Å,0.193 Å,5.4 eV,5.4 eV
+mp-18460,K2Si6GeO15,No,Cc,C2/c,C12/c1,317.0 eV/atom,57.8 µC/cm²,N/A,0.77,0.827 Å,2.328 Å,4.4 eV,2.1 eV
+mp-645375,ZnBi6P2O15,No,C2,C2/m,C12/m1,24.0 eV/atom,35.1 µC/cm²,0.71,0.52,0.631 Å,0.632 Å,2.9 eV,2.6 eV
+mp-1181782,CuReO4,No,I4_1cd,I4_1/acd,I4_1/acd,56.0 eV/atom,10.6 µC/cm²,0.52,0.59,0.697 Å,0.771 Å,1.5 eV,0.7 eV
+mp-560016,NaNb2PO8,No,P2_1,P2_12_12_1,P2_12_121,-0.0 eV/atom,N/A,N/A,0.37,0.144 Å,0.145 Å,2.0 eV,2.0 eV
+mp-1199892,RbGeB3O7,No,Pna2_1,Pnma,Pnma,30.0 eV/atom,1.3 µC/cm²,N/A,0.92,0.748 Å,0.827 Å,4.6 eV,4.3 eV
+mp-2414,SO3,No,Pna2_1,Pnma,Pnma,344.0 eV/atom,1.5 µC/cm²,N/A,0.87,0.999 Å,1.12 Å,5.1 eV,0.9 eV
+mp-1223690,KAgSnSe3,Yes,P4cc,P4/mcc,P4/mcc,3.0 eV/atom,2.4 µC/cm²,N/A,0.96,0.55 Å,0.545 Å,1.3 eV,1.3 eV
+mp-1223442,KSnAuSe3,Yes,P4cc,P4/mcc,P4/mcc,2.0 eV/atom,2.5 µC/cm²,N/A,0.95,0.523 Å,0.528 Å,1.4 eV,1.4 eV
+mp-1214601,Ba5Re3IO15,Yes,P6_3cm,P6_322,P6_3/mcm,347.0 eV/atom,23.7 µC/cm²,N/A,0.8,0.79 Å,0.849 Å,2.0 eV,0.03 eV
+mp-1020106,LiB(SO4)2,No,Pc,P2_1/c,P12_1/c1,21.0 eV/atom,46.6 µC/cm²,0.79,0.84,0.824 Å,1.435 Å,6.4 eV,6.3 eV
+mp-557836,Na5B2P3O13,No,P2_1,P2_1/m,P12_1/m1,58.0 eV/atom,42.7 µC/cm²,0.6,0.88,0.927 Å,1.613 Å,5.1 eV,4.7 eV
+mp-27229,Sb6S2O15,No,Ccc2,Cccm,Cccm,55.0 eV/atom,3.4 µC/cm²,0.66,0.87,0.873 Å,0.876 Å,3.2 eV,2.1 eV
+mp-676313,RbMo3Br7,Yes,Cc,C2/c,C12/c1,-0.0 eV/atom,N/A,N/A,0.77,0.344 Å,0.34 Å,2.3 eV,2.4 eV
+mp-27313,NbSeF9,No,R3,R32,R32H,186.0 eV/atom,0.1 µC/cm²,N/A,0.92,0.748 Å,1.095 Å,5.0 eV,2.0 eV
+mp-1194867,CaB3HO6,No,Pna2_1,Pnma,Pnma,327.0 eV/atom,29.9 µC/cm²,N/A,0.88,0.665 Å,0.743 Å,5.8 eV,4.7 eV
+mp-1178731,YB6(HO4)3,Yes,R3c,R-3c,R-3cH,277.0 eV/atom,44.5 µC/cm²,N/A,0.92,0.809 Å,0.862 Å,6.2 eV,5.3 eV
+mp-644827,TePCl9,No,Ima2,Imma,Imma,19.0 eV/atom,8.6 µC/cm²,N/A,0.92,0.631 Å,0.719 Å,1.8 eV,1.6 eV
+mp-1218554,Sr7Y6OF30,Yes,R3,R-3,R-3H,25.0 eV/atom,10.3 µC/cm²,0.64,0.24,0.631 Å,0.652 Å,5.0 eV,4.2 eV
+mp-1201143,AsClOF8,No,Pna2_1,Pnma,Pnma,21.0 eV/atom,7.6 µC/cm²,N/A,0.83,0.584 Å,0.599 Å,2.9 eV,2.3 eV
+mp-1196950,TePb3Cl4O3,No,Pna2_1,Pnma,Pnma,45.0 eV/atom,32.8 µC/cm²,0.63,0.93,0.743 Å,1.029 Å,3.3 eV,3.2 eV
+mp-662547,PSeCl9,No,Ima2,Imma,Imma,14.0 eV/atom,13.0 µC/cm²,0.69,0.93,0.81 Å,1.084 Å,2.2 eV,1.8 eV
+mp-560407,KNbSi2O7,No,P4bm,P4/mbm,P4/mbm,14.0 eV/atom,22.5 µC/cm²,0.72,0.66,0.256 Å,0.256 Å,3.4 eV,2.8 eV
+mp-41472,Ca5P3HO13,Yes,P6_3,P6_3/m,P6_3/m,111.0 eV/atom,9.9 µC/cm²,N/A,0.56,0.466 Å,0.466 Å,5.2 eV,1.1 eV
+mp-23544,Bi4Br2O5,No,P2_1,P2_1/m,P12_1/m1,16.0 eV/atom,24.6 µC/cm²,0.71,0.61,0.516 Å,0.538 Å,2.5 eV,2.6 eV
+mp-1207478,Zr(ClO4)4,Yes,Cc,C2/c,C12/c1,-2.0 eV/atom,N/A,N/A,0.44,0.217 Å,0.213 Å,4.5 eV,4.6 eV
+mp-650960,Hf(ClO4)4,No,Cc,C2/c,C12/c1,-2.0 eV/atom,N/A,N/A,0.62,0.192 Å,0.188 Å,5.2 eV,5.3 eV
+mp-1228599,Al3BC3,Yes,P6_3cm,P6_3/mmc,P6_3/mcm,5.0 eV/atom,2.5 µC/cm²,N/A,0.68,0.231 Å,0.243 Å,1.8 eV,1.8 eV
+mp-1227203,Ca5As3ClO12,Yes,P6_3,P6_3/m,P6_3/m,-2.0 eV/atom,N/A,N/A,0.67,0.415 Å,0.411 Å,3.5 eV,3.3 eV
+mp-1200920,CaC2(NO)2,No,R3c,R-3c,R-3cH,18.0 eV/atom,5.9 µC/cm²,N/A,0.35,0.659 Å,0.674 Å,3.8 eV,4.0 eV
+mp-560632,NaGaSiO4,No,P6_3,P6_322,P6_322,580.0 eV/atom,7.9 µC/cm²,N/A,0.67,0.684 Å,0.825 Å,3.8 eV,1.4 eV
+mp-1221271,Na3Be3Pb2F13,Yes,P2_1,P2_1/m,P12_1/m1,-1.0 eV/atom,N/A,N/A,0.69,0.244 Å,0.234 Å,5.3 eV,5.3 eV
+mp-1214215,Ca11AlSb9,Yes,Iba2,Ibam,Ibam,103.0 eV/atom,17.6 µC/cm²,0.36,0.84,0.9 Å,0.977 Å,0.9 eV,0.5 eV
+mp-1218894,Sr10P6O25,Yes,P3,P-6,P-6,-0.0 eV/atom,N/A,N/A,0.42,0.28 Å,0.279 Å,2.6 eV,2.6 eV
+mp-690977,NaP3(PbO3)4,Yes,P6_3,P6_322,P6_322,51.0 eV/atom,2.0 µC/cm²,N/A,0.54,0.706 Å,0.956 Å,3.3 eV,3.4 eV
+mp-17685,Li3GaGeO5,No,Pna2_1,Pnma,Pnma,63.0 eV/atom,9.4 µC/cm²,0.69,0.71,0.455 Å,0.457 Å,3.3 eV,2.8 eV
+mp-1223607,KAs3(PbO3)4,Yes,P6_3,C222_1,P6_322,239.0 eV/atom,47.8 µC/cm²,N/A,0.78,0.905 Å,1.689 Å,3.5 eV,1.4 eV
+mp-1220871,NaAs3(PbO3)4,Yes,P6_3,P6_322,P6_322,43.0 eV/atom,3.2 µC/cm²,N/A,0.65,0.82 Å,1.283 Å,3.4 eV,3.5 eV
+mp-1029652,Y3Si6N11,Yes,P4bm,P4/mbm,P4/mbm,340.0 eV/atom,11.2 µC/cm²,N/A,0.34,0.56 Å,0.636 Å,3.1 eV,0.8 eV
+mp-1020023,Li3AlSiO5,No,Pna2_1,Pnma,Pnma,94.0 eV/atom,9.6 µC/cm²,0.59,0.7,0.457 Å,0.458 Å,4.7 eV,4.5 eV
+mp-560167,KV3Cd4O12,No,Cc,C2/c,C12/c1,2.0 eV/atom,6.8 µC/cm²,N/A,0.8,0.432 Å,0.432 Å,2.4 eV,2.4 eV
+mp-16996,Li3GaSiO5,No,Pna2_1,Pnma,Pnma,104.0 eV/atom,9.8 µC/cm²,0.54,0.74,0.413 Å,0.417 Å,3.6 eV,3.2 eV
+mp-1221016,NaV3(PbO3)4,Yes,P6_3,P6_322,P6_322,41.0 eV/atom,4.2 µC/cm²,N/A,0.51,0.843 Å,1.304 Å,2.9 eV,3.2 eV
+mp-1198625,H7N2F,No,Pca2_1,Pbcn,Pbcn,12.0 eV/atom,5.1 µC/cm²,N/A,0.9,0.409 Å,0.406 Å,4.9 eV,5.2 eV
+mp-1118943,Cs3Re2N5,Yes,I4_1,I4_1/a,I4_1/a,-1.0 eV/atom,N/A,N/A,0.01,0.265 Å,0.264 Å,0.3 eV,0.3 eV
+mp-6765,Li3AlGeO5,No,Pna2_1,Pnma,Pnma,58.0 eV/atom,9.3 µC/cm²,0.72,0.76,0.462 Å,0.463 Å,4.0 eV,3.5 eV
+mp-569512,SbICl8,No,P4_1,P4_122,P4_122,40.0 eV/atom,0.5 µC/cm²,N/A,0.97,0.703 Å,0.714 Å,1.6 eV,1.5 eV
+mp-559053,NaY(SeO3)2,No,Pna2_1,Pnma,Pnma,9.0 eV/atom,7.0 µC/cm²,N/A,0.93,0.505 Å,0.519 Å,4.2 eV,4.1 eV
+mp-1219122,RbV3Cd4O12,Yes,Cc,C2/c,C12/c1,2.0 eV/atom,5.1 µC/cm²,N/A,0.85,0.251 Å,0.256 Å,2.3 eV,2.3 eV
+mp-1203906,Cs5Na(W2N5)2,No,I4_1,I4_1/a,I4_1/a,-0.0 eV/atom,N/A,N/A,0.16,0.394 Å,0.391 Å,1.8 eV,1.8 eV
+mp-1223401,KNb4AsO13,Yes,Cmc2_1,Cmcm,Cmcm,4.0 eV/atom,1.5 µC/cm²,N/A,0.6,0.628 Å,0.633 Å,2.4 eV,2.4 eV
+mp-766341,NaSb5O13,Yes,Ama2,Cmcm,Cmcm,-0.0 eV/atom,N/A,N/A,0.53,0.165 Å,0.157 Å,0.8 eV,0.8 eV
+mp-1218587,Sr4Te3(ClO2)4,Yes,C2,C2/m,C12/m1,0.0 eV/atom,N/A,N/A,0.92,0.285 Å,0.283 Å,3.3 eV,3.3 eV
+mp-757115,KSb5O13,Yes,Ama2,Cmcm,Cmcm,-1.0 eV/atom,N/A,N/A,0.52,0.192 Å,0.182 Å,0.8 eV,0.8 eV
+mp-558215,Bi10(MoO8)3,No,C2,C2/m,C12/m1,70.0 eV/atom,10.6 µC/cm²,0.47,0.76,0.782 Å,1.293 Å,2.7 eV,1.4 eV
+mp-14280,Ga2Sn2S5,No,Pna2_1,Pccn,Pccn,109.0 eV/atom,21.4 µC/cm²,0.35,0.46,0.858 Å,1.957 Å,1.7 eV,1.3 eV
+mp-1226414,Cs3H(SF6)2,Yes,Pba2,Pbam,Pbam,-0.0 eV/atom,N/A,N/A,0.92,0.07 Å,0.069 Å,4.5 eV,4.4 eV
+mp-1198721,Rb2Mo3SeO12,No,P6_3,C222_1,P6_322,32.0 eV/atom,68.4 µC/cm²,0.78,0.79,0.511 Å,0.944 Å,2.5 eV,2.3 eV
+mp-555076,KNaSnF6,No,Pna2_1,Pnma,Pnma,14.0 eV/atom,0.4 µC/cm²,N/A,0.94,0.6 Å,0.613 Å,5.2 eV,5.0 eV
+mp-554787,RbMoIO6,No,Pna2_1,Pnma,Pnma,88.0 eV/atom,55.6 µC/cm²,0.52,0.94,0.523 Å,0.718 Å,2.6 eV,1.6 eV
+mp-29703,BaSi7N10,No,Pc,P2/c,P12/c1,225.0 eV/atom,89.8 µC/cm²,N/A,0.64,0.478 Å,0.842 Å,3.9 eV,3.8 eV
+mp-17885,Ba2Ge2Te5,No,Pna2_1,Pnma,Pnma,7.0 eV/atom,11.5 µC/cm²,0.71,0.92,0.876 Å,1.373 Å,0.8 eV,0.4 eV
+mp-773066,KTa2PO8,Yes,R3,R32,R32H,1.0 eV/atom,4.5 µC/cm²,N/A,0.6,0.411 Å,0.412 Å,3.0 eV,3.1 eV
+mp-28680,KGaBr4,No,R3c,R-3c,R-3cH,256.0 eV/atom,30.8 µC/cm²,N/A,0.95,0.944 Å,1.267 Å,3.6 eV,1.5 eV
+mp-23480,Bi2WO6,No,Pca2_1,Pbca,Pbca,9.0 eV/atom,53.4 µC/cm²,0.82,0.68,0.363 Å,0.364 Å,1.9 eV,1.5 eV
+mp-1224229,K10Zn4Sn4S17,Yes,R3m,P-43m,P-43m,-0.0 eV/atom,N/A,N/A,0.29,0.496 Å,0.502 Å,2.5 eV,1.9 eV
+mp-1220763,Nb3Al(PO4)6,Yes,R3,R-3,R-3H,171.0 eV/atom,88.3 µC/cm²,0.29,0.22,0.982 Å,1.138 Å,2.8 eV,2.1 eV
+mp-1216943,TiNb(PO4)3,Yes,R3c,R-3c,R-3cH,172.0 eV/atom,87.0 µC/cm²,0.29,0.21,0.977 Å,1.142 Å,2.8 eV,1.9 eV
+mp-974650,Re2S2O13,No,Pba2,Pbam,Pbam,78.0 eV/atom,7.3 µC/cm²,N/A,0.81,0.852 Å,1.087 Å,2.4 eV,3.4 eV
+mp-707304,Be4Si2H2O9,No,Cmc2_1,Cmcm,Cmcm,242.0 eV/atom,66.6 µC/cm²,N/A,0.89,0.551 Å,0.556 Å,5.8 eV,4.7 eV
+mp-1244815,TaTi(PO4)3,Yes,R3c,R-3c,R-3cH,185.0 eV/atom,86.5 µC/cm²,0.24,0.43,0.974 Å,1.129 Å,2.8 eV,1.9 eV
+mp-1239394,TiSb(PO4)3,Yes,R3c,R-3c,R-3cH,129.0 eV/atom,83.2 µC/cm²,0.44,0.1,0.957 Å,1.014 Å,2.2 eV,2.1 eV
+mp-775198,Ti3P6WO24,Yes,R3,R32,R32H,156.0 eV/atom,87.8 µC/cm²,0.35,0.27,0.998 Å,1.095 Å,2.5 eV,2.0 eV
+mp-1228614,Ba2Ag8S7,Yes,Pmn2_1,Pmmn,Pmmn,3.0 eV/atom,1.7 µC/cm²,N/A,0.85,0.298 Å,0.302 Å,1.0 eV,0.8 eV
+mp-775149,Ti(SO4)2,Yes,R3,R-3,R-3H,51.0 eV/atom,83.1 µC/cm²,0.86,0.58,0.979 Å,1.19 Å,2.2 eV,2.6 eV
+mp-769152,Sc(ClO4)3,Yes,R3c,R-3c,R-3cH,-28.0 eV/atom,N/A,N/A,0.74,0.625 Å,0.86 Å,4.1 eV,4.1 eV
+mp-505321,CsNb(CuTe2)2,No,Pna2_1,Pnma,Pnma,130.0 eV/atom,1.0 µC/cm²,N/A,0.89,0.796 Å,1.163 Å,1.0 eV,0.3 eV
+mp-24610,LiP(HO2)2,No,Pna2_1,P4_2/ncm,Pccn,542.0 eV/atom,42.4 µC/cm²,N/A,0.9,0.739 Å,0.852 Å,5.6 eV,2.0 eV
+mp-23334,Bi2TeO5,No,Aem2,Cmme,Cmme,123.0 eV/atom,59.6 µC/cm²,0.4,0.72,0.812 Å,0.957 Å,2.5 eV,1.3 eV
+mp-767165,K2LiVS4,Yes,Cc,C2/c,C12/c1,-0.0 eV/atom,N/A,N/A,0.6,0.215 Å,0.214 Å,1.5 eV,1.5 eV
+mp-626256,H3NO4,No,Pna2_1,Pnma,Pnma,64.0 eV/atom,1.0 µC/cm²,N/A,0.73,0.423 Å,0.42 Å,3.7 eV,3.5 eV
+mp-29839,Bi2SeO5,No,Aem2,Cmme,Cmme,66.0 eV/atom,2.6 µC/cm²,N/A,0.81,0.749 Å,0.85 Å,2.9 eV,2.6 eV
+mp-1225967,CsPSe6,Yes,Pc,P2/c,P12/c1,-0.0 eV/atom,N/A,N/A,0.99,0.193 Å,0.19 Å,1.6 eV,1.5 eV
+mp-639714,TlVTeO5,No,Pna2_1,Pnna,Pnna,176.0 eV/atom,61.4 µC/cm²,0.2,0.87,0.726 Å,1.302 Å,2.4 eV,0.7 eV
+mp-28244,TlBO2,No,P4_1,P4_122,P4_122,6.0 eV/atom,8.4 µC/cm²,N/A,0.79,0.472 Å,0.472 Å,3.1 eV,2.9 eV
+mp-1208048,TlVSeO5,Yes,Pna2_1,Pnna,Pnna,287.0 eV/atom,56.8 µC/cm²,N/A,0.79,0.838 Å,1.023 Å,2.4 eV,0.3 eV
+mp-1207671,YAgS2,Yes,P2_1,P2_12_12_1,P2_12_121,-0.0 eV/atom,N/A,N/A,0.5,0.1 Å,0.096 Å,1.8 eV,1.8 eV
+mp-1223560,KH2(IO3)3,Yes,P1,P-1,P-1,4.0 eV/atom,6.7 µC/cm²,N/A,0.88,0.271 Å,0.269 Å,3.2 eV,3.3 eV
+mp-9710,Sr2Si5N8,No,Pmn2_1,Pmmn,Pmmn,258.0 eV/atom,76.4 µC/cm²,N/A,0.89,0.563 Å,0.773 Å,3.2 eV,2.3 eV
+mp-753546,Li8TiS6,Yes,P6_3cm,P6_3/mcm,P6_3/mcm,78.0 eV/atom,5.8 µC/cm²,N/A,0.09,0.687 Å,0.689 Å,2.3 eV,0.9 eV
+mp-560570,Rb2NaAl6F21,No,C2,C2/m,C12/m1,0.0 eV/atom,N/A,N/A,0.92,0.26 Å,0.26 Å,7.0 eV,7.0 eV
+mp-17905,Cs2Hg6S7,No,P4_2nm,P4_2/mnm,P4_2/mnm,71.0 eV/atom,3.3 µC/cm²,N/A,0.93,0.803 Å,0.81 Å,0.6 eV,0.02 eV
+mp-625378,NaH9O5,Yes,C2,C2/m,C12/m1,8.0 eV/atom,6.3 µC/cm²,N/A,0.48,0.325 Å,0.325 Å,4.7 eV,4.6 eV
+mp-9711,Ba2Si5N8,No,Pmn2_1,Pmmn,Pmmn,247.0 eV/atom,73.2 µC/cm²,N/A,0.82,0.532 Å,0.701 Å,2.9 eV,2.2 eV
+mp-5116,K6Ge2O7,No,Pc,P2_1/c,P12_1/c1,-0.0 eV/atom,N/A,N/A,0.95,0.077 Å,0.077 Å,3.1 eV,3.1 eV
+mp-28922,Ca2Si5N8,No,Cc,C2/c,C12/c1,267.0 eV/atom,87.9 µC/cm²,N/A,0.79,0.512 Å,0.67 Å,3.4 eV,2.2 eV
+mp-18115,K2Sn2Hg3S8,No,Aea2,Cmce,Cmce,29.0 eV/atom,45.7 µC/cm²,0.72,0.8,0.736 Å,1.036 Å,1.4 eV,1.7 eV
+mp-1192393,Sr14(SnAs4)3,No,R3,R32,R32H,59.0 eV/atom,20.0 µC/cm²,0.54,0.86,0.72 Å,0.726 Å,0.9 eV,0.7 eV
+mp-6057,TlSnPS4,No,Pna2_1,Pnma,Pnma,8.0 eV/atom,15.1 µC/cm²,0.72,0.98,0.331 Å,0.331 Å,1.8 eV,1.9 eV
+mp-541291,Na3MoN3,No,Cc,C2/c,C12/c1,13.0 eV/atom,7.5 µC/cm²,N/A,0.7,0.616 Å,0.674 Å,1.4 eV,1.2 eV
+mp-16839,Na3WN3,No,Cc,C2/c,C12/c1,15.0 eV/atom,9.5 µC/cm²,N/A,0.76,0.665 Å,0.701 Å,1.8 eV,1.5 eV
+mp-1209324,RbBePO4,Yes,Pna2_1,Pnma,Pnma,7.0 eV/atom,1.2 µC/cm²,N/A,0.87,0.361 Å,0.375 Å,5.3 eV,4.9 eV
+mp-9113,CsBeAsO4,No,Pna2_1,Pnma,Pnma,23.0 eV/atom,1.4 µC/cm²,N/A,0.95,0.543 Å,0.552 Å,3.9 eV,3.5 eV
+mp-7324,KBePO4,No,Pna2_1,Pnma,Pnma,21.0 eV/atom,2.2 µC/cm²,N/A,0.85,0.507 Å,0.51 Å,5.3 eV,4.7 eV
+mp-559759,CaAlBO4,No,Ccc2,Cccm,Cccm,1.0 eV/atom,6.7 µC/cm²,N/A,0.74,0.251 Å,0.251 Å,4.7 eV,4.5 eV
+mp-557855,CaGaBO4,No,Ccc2,Cccm,Cccm,3.0 eV/atom,9.5 µC/cm²,N/A,0.8,0.239 Å,0.241 Å,4.0 eV,3.7 eV
+mp-27573,NaSb3F10,No,P6_3,P6_3/m,P6_3/m,103.0 eV/atom,50.4 µC/cm²,0.45,0.96,0.658 Å,0.963 Å,5.0 eV,4.0 eV
+mp-18168,TlZnPO4,No,P2_1,P2_1/m,P12_1/m1,11.0 eV/atom,1.5 µC/cm²,N/A,0.96,0.599 Å,0.627 Å,3.8 eV,3.6 eV
+mp-28471,Li3AsS3,No,Pna2_1,Pnma,Pnma,32.0 eV/atom,8.3 µC/cm²,N/A,0.61,0.813 Å,0.876 Å,2.3 eV,2.3 eV
+mp-24390,CaPHO4,No,P1,P-1,P-1,4.0 eV/atom,7.8 µC/cm²,N/A,0.76,0.569 Å,0.901 Å,5.7 eV,5.6 eV
+mp-644097,BaAlH5,No,Pna2_1,Pnma,Pnma,7.0 eV/atom,8.3 µC/cm²,N/A,0.77,0.518 Å,0.534 Å,2.8 eV,2.6 eV
+mp-558807,ZnAgPS4,No,Pna2_1,Pnma,Pnma,269.0 eV/atom,32.4 µC/cm²,N/A,0.81,0.547 Å,0.545 Å,2.2 eV,0.4 eV
+mp-23614,SrNb2Bi2O9,No,Cmc2_1,Cmcm,Cmcm,15.0 eV/atom,57.7 µC/cm²,0.81,N/A,0.576 Å,0.577 Å,2.7 eV,1.7 eV
+mp-18463,RbZnPO4,No,P2_1,P2_1/m,P12_1/m1,16.0 eV/atom,0.4 µC/cm²,N/A,0.97,0.63 Å,0.679 Å,3.7 eV,3.6 eV
+mp-1218099,Ta6TiTl2O18,Yes,C2,C2/m,C12/m1,-1.0 eV/atom,N/A,N/A,0.2,0.21 Å,0.21 Å,3.0 eV,3.0 eV
+mp-556516,Tl2S,No,R3,R-3,R-3H,-0.0 eV/atom,N/A,N/A,0.72,0.283 Å,0.287 Å,0.9 eV,0.7 eV
+mp-1216944,TiNb6Tl2O18,Yes,C2,C2/m,C12/m1,-0.0 eV/atom,N/A,N/A,0.08,0.213 Å,0.212 Å,2.6 eV,2.6 eV
+mp-555903,Al(IO3)3,No,P6_3,P6_322,P6_322,381.0 eV/atom,24.3 µC/cm²,N/A,0.93,0.65 Å,0.7 Å,3.3 eV,0.06 eV
+mp-11670,BaYSi4N7,Yes,P6_3mc,C222_1,P6_3/mmc,655.0 eV/atom,138.2 µC/cm²,N/A,0.78,0.923 Å,1.924 Å,2.7 eV,0.7 eV
+mp-643683,Ba5(Ga3H)2,No,P3c1,P-3c1,P-3c1,-0.0 eV/atom,N/A,N/A,0.87,0.233 Å,0.232 Å,0.4 eV,0.4 eV
+mp-561104,Ga(IO3)3,No,P6_3,P6_322,P6_322,377.0 eV/atom,22.9 µC/cm²,N/A,0.94,0.659 Å,0.669 Å,3.3 eV,0.05 eV
+mp-23400,In(IO3)3,No,P6_3,P6_322,P6_322,355.0 eV/atom,17.8 µC/cm²,N/A,0.93,0.683 Å,0.749 Å,3.4 eV,0.05 eV
+mp-1227524,BaTi(IO3)6,Yes,R3,R-3,R-3H,9.0 eV/atom,10.4 µC/cm²,0.7,0.85,0.969 Å,0.978 Å,2.7 eV,2.6 eV
+mp-6289,Ba2Ti(GeO4)2,No,P4bm,P4/mbm,P4/mbm,237.0 eV/atom,12.7 µC/cm²,N/A,0.6,0.718 Å,0.719 Å,3.7 eV,1.1 eV
+mp-6507,Na2Zn2Si2O7,No,Ama2,Cmcm,Cmcm,252.0 eV/atom,24.1 µC/cm²,N/A,0.93,0.791 Å,0.809 Å,3.3 eV,2.0 eV
+mp-6081,Ba2Ti(SiO4)2,No,P4bm,P4/mbm,P4/mbm,309.0 eV/atom,7.5 µC/cm²,N/A,0.72,0.663 Å,0.664 Å,3.8 eV,1.6 eV
+mp-31408,Al4(B2O5)3,No,R3,R32,R32H,272.0 eV/atom,45.4 µC/cm²,N/A,0.89,0.923 Å,1.473 Å,6.1 eV,3.3 eV
+mp-556781,Y3CuGeS7,No,P6_3,C222_1,P6_322,392.0 eV/atom,16.7 µC/cm²,N/A,0.63,0.952 Å,0.983 Å,1.9 eV,0.8 eV
+mp-9747,B4PbO7,No,Pmn2_1,Pmmn,Pmmn,74.0 eV/atom,20.9 µC/cm²,0.75,0.92,0.577 Å,0.593 Å,4.6 eV,3.3 eV
+mp-558085,KNaGeO3,No,Pna2_1,Pnma,Pnma,53.0 eV/atom,39.7 µC/cm²,0.62,0.97,0.399 Å,0.4 Å,3.0 eV,3.0 eV
+mp-1218879,Sr2Al2SiO7,Yes,P2_1,P2_1/m,P12_1/m1,84.0 eV/atom,9.3 µC/cm²,N/A,0.59,0.82 Å,1.152 Å,4.2 eV,4.0 eV
+mp-8258,BaAl4S7,No,Pmn2_1,Pmmn,Pmmn,79.0 eV/atom,45.2 µC/cm²,0.53,0.85,0.532 Å,0.531 Å,3.2 eV,2.4 eV
+mp-561173,Y3CuSiS7,No,P6_3,P2_1/m,P6_3/m,248.0 eV/atom,52.6 µC/cm²,N/A,0.69,0.91 Å,0.936 Å,1.7 eV,1.1 eV
+mp-27755,KAlCl4,No,P2_1,P2_1/c,P12_1/c1,-0.0 eV/atom,N/A,N/A,0.93,0.079 Å,0.079 Å,5.3 eV,5.3 eV
+mp-568638,Y3CuSiSe7,No,P6_3,P6_3/m,P6_3/m,300.0 eV/atom,38.1 µC/cm²,N/A,0.63,0.829 Å,0.894 Å,1.6 eV,0.8 eV
+mp-4309,BaGa4S7,No,Pmn2_1,Pmmn,Pmmn,100.0 eV/atom,43.9 µC/cm²,0.45,0.85,0.391 Å,0.397 Å,2.6 eV,1.7 eV
+mp-29904,SbXe2F9,No,Cc,C2/c,C12/c1,6.0 eV/atom,1.7 µC/cm²,N/A,0.97,0.469 Å,0.469 Å,2.0 eV,1.9 eV
+mp-12797,BaBe2Si2O7,No,Pmn2_1,Pmmn,Pmmn,248.0 eV/atom,95.0 µC/cm²,N/A,0.9,0.42 Å,0.451 Å,5.6 eV,4.6 eV
+mp-1191266,BiIO4,No,Pca2_1,Pbcm,Pbcm,59.0 eV/atom,77.7 µC/cm²,0.7,0.84,0.604 Å,0.621 Å,2.4 eV,1.8 eV
+mp-675101,Ca5NbN5,Yes,Cm,C2/m,C12/m1,29.0 eV/atom,39.3 µC/cm²,0.71,0.07,0.897 Å,1.627 Å,0.7 eV,0.7 eV
+mp-570838,CdHg4(AsI2)2,No,P2_1,P2_1/m,P12_1/m1,21.0 eV/atom,6.2 µC/cm²,N/A,0.94,0.845 Å,0.851 Å,0.5 eV,0.4 eV
+mp-555218,Ba4Br6O,No,P6_3mc,P6_3/mmc,P6_3/mmc,94.0 eV/atom,3.8 µC/cm²,N/A,0.91,0.861 Å,0.874 Å,4.2 eV,2.9 eV
+mp-23063,Ba4Cl6O,No,P6_3mc,P6_3/mmc,P6_3/mmc,85.0 eV/atom,3.5 µC/cm²,N/A,0.9,0.861 Å,0.861 Å,4.4 eV,3.3 eV
+mp-1224198,K4Ba2SnBi4,Yes,Cm,C2/m,C12/m1,14.0 eV/atom,16.8 µC/cm²,0.7,0.56,0.781 Å,1.436 Å,0.1 eV,0.3 eV
+mp-1224114,K4Ba2SnP4,Yes,Cc,C2/c,C12/c1,111.0 eV/atom,7.1 µC/cm²,N/A,0.76,0.882 Å,0.932 Å,0.8 eV,0.1 eV
+mp-1214910,Al2CdBr8,Yes,Pc,P2/c,P12/c1,151.0 eV/atom,32.4 µC/cm²,0.22,0.9,0.895 Å,1.985 Å,2.9 eV,3.0 eV
+mp-1192126,Zn2TeMoO7,No,P2_1,P2_1/m,P12_1/m1,214.0 eV/atom,54.0 µC/cm²,N/A,0.77,0.809 Å,1.08 Å,3.5 eV,1.0 eV
+mp-1024047,Na6ZnSe4,Yes,P6_3mc,P6_3/mmc,P6_3/mmc,50.0 eV/atom,3.6 µC/cm²,N/A,0.81,0.785 Å,0.786 Å,1.7 eV,1.1 eV
+mp-10096,Na3Sr3GaP4,No,P6_3mc,P6_3/mmc,P6_3/mmc,48.0 eV/atom,1.2 µC/cm²,N/A,0.63,0.928 Å,0.928 Å,0.7 eV,0.2 eV
+mp-8389,Na6ZnS4,No,P6_3mc,P6_3/mmc,P6_3/mmc,59.0 eV/atom,3.9 µC/cm²,N/A,0.87,0.807 Å,0.807 Å,2.2 eV,1.7 eV
+mp-625151,H7ClO3,Yes,Cc,C2/c,C12/c1,149.0 eV/atom,79.7 µC/cm²,0.36,0.45,0.927 Å,1.753 Å,5.2 eV,4.7 eV
+mp-41095,Na3Sr3AlP4,Yes,P6_3mc,P6_3/mmc,P6_3/mmc,65.0 eV/atom,0.0 µC/cm²,N/A,0.67,0.917 Å,0.917 Å,1.1 eV,0.4 eV
+mp-3870,Sr2Nb2O7,No,Cmc2_1,Cmcm,Cmcm,9.0 eV/atom,38.9 µC/cm²,0.78,N/A,0.44 Å,0.475 Å,2.8 eV,2.1 eV
+mp-1224063,K4Ba2SnAs4,Yes,Cc,C2/c,C12/c1,99.0 eV/atom,12.3 µC/cm²,0.36,0.65,0.821 Å,0.83 Å,0.5 eV,0.3 eV
+mp-12171,K6MgO4,No,P6_3mc,P6_3/mmc,P6_3/mmc,99.0 eV/atom,5.6 µC/cm²,N/A,0.56,0.864 Å,0.869 Å,1.7 eV,1.1 eV
+mp-1213982,Cd(GaCl4)2,Yes,Pc,P2/c,P12/c1,180.0 eV/atom,36.2 µC/cm²,0.12,0.98,0.905 Å,1.368 Å,3.8 eV,3.0 eV
+mp-1190339,Na3Ca3AlSb4,No,P6_3mc,P6_3/mmc,P6_3/mmc,50.0 eV/atom,2.5 µC/cm²,N/A,0.86,0.769 Å,0.777 Å,0.5 eV,0.3 eV
+mp-1147626,K6ZnSe4,Yes,P6_3mc,P6_3/mmc,P6_3/mmc,52.0 eV/atom,2.3 µC/cm²,N/A,0.78,0.842 Å,0.843 Å,1.7 eV,1.1 eV
+mp-1147618,K6ZnS4,Yes,P6_3mc,P6_3/mmc,P6_3/mmc,55.0 eV/atom,2.8 µC/cm²,N/A,0.85,0.814 Å,0.815 Å,2.0 eV,1.3 eV
+mp-10097,Na3Sr3GaAs4,No,P6_3mc,P6_3/mmc,P6_3/mmc,48.0 eV/atom,1.8 µC/cm²,N/A,0.73,0.81 Å,0.816 Å,0.4 eV,0.07 eV
+mp-7664,Na6ZnO4,Yes,P6_3mc,P6_3/mmc,P6_3/mmc,99.0 eV/atom,5.6 µC/cm²,N/A,0.65,0.864 Å,0.868 Å,1.5 eV,1.3 eV
+mp-556049,Sr4Br6O,No,P6_3mc,P6_3/mmc,P6_3/mmc,128.0 eV/atom,5.2 µC/cm²,N/A,0.86,0.892 Å,0.892 Å,4.2 eV,2.7 eV
+mp-28361,Al2CdCl8,No,Pc,P2/c,P12/c1,201.0 eV/atom,36.3 µC/cm²,N/A,0.95,0.886 Å,1.67 Å,3.9 eV,3.1 eV
+mp-17698,K6CdTe4,No,P6_3mc,P6_3/mmc,P6_3/mmc,40.0 eV/atom,2.1 µC/cm²,N/A,0.98,0.915 Å,0.915 Å,1.7 eV,1.0 eV
+mp-17161,K6CdO4,No,P6_3mc,P6_3/mmc,P6_3/mmc,99.0 eV/atom,4.2 µC/cm²,N/A,0.86,0.859 Å,0.859 Å,1.6 eV,1.0 eV
+mp-15572,Na3Ca3AlAs4,No,P6_3mc,P6_3/mmc,P6_3/mmc,72.0 eV/atom,1.5 µC/cm²,N/A,0.8,0.927 Å,0.927 Å,0.9 eV,0.1 eV
+mp-1224100,K4Ba2SnSb4,Yes,Cc,C2/c,C12/c1,74.0 eV/atom,10.1 µC/cm²,0.45,0.63,0.853 Å,0.856 Å,0.4 eV,0.2 eV
+mp-1223894,K5BaTaP4,Yes,Cc,C2/c,C12/c1,239.0 eV/atom,9.6 µC/cm²,N/A,0.82,0.95 Å,0.947 Å,1.3 eV,0.09 eV
+mp-1209286,Rb6CdO4,Yes,P6_3mc,P6_3/mmc,P6_3/mmc,86.0 eV/atom,4.5 µC/cm²,N/A,0.65,0.815 Å,0.831 Å,1.3 eV,0.6 eV
+mp-1191333,Zn2MoSeO7,No,P2_1,P2_1/m,P12_1/m1,250.0 eV/atom,53.2 µC/cm²,N/A,0.75,0.801 Å,1.079 Å,3.7 eV,1.2 eV
+mp-1191206,K6HgSe4,No,P6_3mc,P6_3/mmc,P6_3/mmc,43.0 eV/atom,2.3 µC/cm²,N/A,0.96,0.849 Å,0.86 Å,1.4 eV,0.8 eV
+mp-1190842,Rb6HgS4,No,P6_3mc,P6_3/mmc,P6_3/mmc,50.0 eV/atom,2.6 µC/cm²,N/A,0.92,0.865 Å,0.873 Å,1.6 eV,1.0 eV
+mp-5114,K6HgS4,No,P6_3mc,P6_3/mmc,P6_3/mmc,50.0 eV/atom,2.9 µC/cm²,N/A,0.94,0.906 Å,0.913 Å,1.7 eV,1.2 eV
+mp-35799,Hf2Bi2O7,Yes,C2,I-4,I-4,-0.0 eV/atom,N/A,N/A,0.11,0.12 Å,0.119 Å,3.0 eV,2.8 eV
+mp-23326,Ca4Cl6O,No,P6_3mc,P6_3/mmc,P6_3/mmc,155.0 eV/atom,6.3 µC/cm²,N/A,0.89,0.84 Å,0.84 Å,5.2 eV,3.0 eV
+mp-23321,Sr4Cl6O,No,P6_3mc,P6_3/mmc,P6_3/mmc,125.0 eV/atom,4.8 µC/cm²,N/A,0.66,0.968 Å,0.973 Å,4.6 eV,3.1 eV
+mp-1223953,K5BaNbAs4,Yes,Cc,C2/c,C12/c1,199.0 eV/atom,3.1 µC/cm²,N/A,0.7,0.927 Å,0.948 Å,1.1 eV,0.09 eV
+mp-1221207,Na4Ca2SiP4,Yes,Cc,C2/c,C12/c1,106.0 eV/atom,7.3 µC/cm²,N/A,0.53,0.719 Å,0.746 Å,1.0 eV,0.2 eV
+mp-1221156,Na4Sr2TiAs4,Yes,Cc,C2/c,C12/c1,137.0 eV/atom,3.8 µC/cm²,N/A,0.52,0.92 Å,0.92 Å,1.2 eV,0.05 eV
+mp-1190450,NaNbSe2O7,No,Cmc2_1,Cmcm,Cmcm,3.0 eV/atom,14.0 µC/cm²,0.74,0.9,0.241 Å,0.242 Å,2.9 eV,2.4 eV
+mp-863678,KZn4(SbO4)3,No,R3,R32,R32H,464.0 eV/atom,18.6 µC/cm²,N/A,0.52,0.936 Å,0.955 Å,2.1 eV,0.7 eV
+mp-561681,CsSO3,No,P6_3mc,P6_322,P6_3/mmc,11.0 eV/atom,10.9 µC/cm²,0.7,0.94,0.796 Å,0.807 Å,5.1 eV,4.8 eV
+mp-27809,Ba(GeP)2,No,P4_2mc,P4_2/mmc,P4_2/mmc,239.0 eV/atom,0.3 µC/cm²,N/A,0.97,0.641 Å,0.674 Å,0.5 eV,0.01 eV
+mp-1219627,RbAs4(HO4)3,Yes,P1,P-1,P-1,0.0 eV/atom,N/A,N/A,0.55,0.22 Å,0.22 Å,2.7 eV,2.8 eV
+mp-1219573,SbH7F12,Yes,C2,C2/m,C12/m1,-0.0 eV/atom,N/A,N/A,0.81,0.142 Å,0.142 Å,5.0 eV,5.0 eV
+mp-554381,Ca2VBiO6,No,Cmc2_1,Cmcm,Cmcm,344.0 eV/atom,13.9 µC/cm²,N/A,0.42,0.84 Å,1.068 Å,3.1 eV,1.5 eV
+mp-28558,RbGeBr3,No,Pna2_1,Pnma,Pnma,24.0 eV/atom,11.2 µC/cm²,0.65,0.82,0.36 Å,0.36 Å,2.0 eV,1.2 eV
+mp-27277,PCl3O,Yes,Pna2_1,Pnma,Pnma,-0.0 eV/atom,N/A,N/A,0.97,0.119 Å,0.119 Å,4.7 eV,4.5 eV
+mp-1207861,VCd2BiO6,Yes,Cmc2_1,Cmcm,Cmcm,334.0 eV/atom,97.6 µC/cm²,N/A,0.78,0.747 Å,1.11 Å,2.2 eV,0.6 eV
+mp-556653,Cd2BiAsO6,No,Cmc2_1,Cmcm,Cmcm,205.0 eV/atom,73.2 µC/cm²,N/A,0.79,0.703 Å,0.71 Å,2.1 eV,1.7 eV
+mp-1105136,YTl(PSe3)2,No,P2_1,P2_1/m,P12_1/m1,194.0 eV/atom,13.5 µC/cm²,0.0,0.98,0.923 Å,1.262 Å,1.5 eV,0.9 eV
+mp-557070,Ca2BiAsO6,No,Cmc2_1,Cmcm,Cmcm,371.0 eV/atom,14.4 µC/cm²,N/A,0.38,0.79 Å,1.077 Å,3.3 eV,1.8 eV
+mp-1205304,TiI2O7,No,Cmc2_1,Cmcm,Cmcm,3.0 eV/atom,12.9 µC/cm²,0.73,0.64,0.122 Å,0.127 Å,2.6 eV,2.3 eV
+mp-761037,Hg(ClO3)2,Yes,P2_1,P2_1/m,P12_1/m1,13.0 eV/atom,1.2 µC/cm²,N/A,0.86,0.789 Å,0.798 Å,2.6 eV,2.4 eV
+mp-696946,BaSn2(HO2)2,No,P2_1,P2_1/m,P12_1/m1,-0.0 eV/atom,N/A,N/A,0.23,0.245 Å,0.243 Å,2.2 eV,2.2 eV
+mp-558102,KLiSi2O5,No,P2_1,P2_1/m,P12_1/m1,161.0 eV/atom,69.5 µC/cm²,0.28,0.95,0.721 Å,0.814 Å,4.7 eV,4.3 eV
+mp-29033,P3BrCl14,No,I4,I4/m,I4/m,-0.0 eV/atom,N/A,N/A,0.96,0.046 Å,0.046 Å,1.6 eV,1.6 eV
+mp-23407,Hg(IO3)2,No,P2_1,P2_1/m,P12_1/m1,195.0 eV/atom,36.6 µC/cm²,0.06,0.92,0.833 Å,0.983 Å,2.7 eV,0.4 eV
+mp-1216797,TiTl2(TeO4)3,Yes,C2,C2/m,C12/m1,-0.0 eV/atom,N/A,N/A,0.37,0.258 Å,0.257 Å,1.6 eV,1.6 eV
+mp-1214020,Ca4YB3O10,Yes,Cm,C2/m,C12/m1,147.0 eV/atom,28.1 µC/cm²,0.22,0.8,0.78 Å,1.127 Å,4.4 eV,2.8 eV
+mp-1209465,Rb2Mo(OF2)2,Yes,Ama2,Cmcm,Cmcm,519.0 eV/atom,22.4 µC/cm²,N/A,0.58,0.882 Å,0.98 Å,3.5 eV,1.9 eV
+mp-1106089,Ba2InGaO5,No,Ima2,Imma,Imma,-0.0 eV/atom,N/A,N/A,0.49,0.101 Å,0.1 Å,1.6 eV,1.4 eV
+mp-1105202,Ba2InBiSe5,No,Cmc2_1,Cmcm,Cmcm,101.0 eV/atom,30.2 µC/cm²,0.4,0.98,0.84 Å,0.98 Å,1.1 eV,0.03 eV
+mp-864638,Ba2InBiS5,No,Cmc2_1,Cmcm,Cmcm,114.0 eV/atom,28.0 µC/cm²,0.35,0.98,0.722 Å,0.873 Å,1.7 eV,0.2 eV
+mp-685991,Li5SiP3,Yes,Cc,C2/c,C12/c1,40.0 eV/atom,31.8 µC/cm²,0.65,0.43,0.467 Å,0.599 Å,1.3 eV,0.05 eV
+mp-557441,KAu(IO3)4,No,P1,P-1,P-1,23.0 eV/atom,66.3 µC/cm²,1.0,0.92,0.844 Å,1.382 Å,2.1 eV,1.6 eV
+mp-4117,Li2Si2O5,No,Ccc2,Cccm,Cccm,158.0 eV/atom,84.1 µC/cm²,0.34,0.73,0.468 Å,0.471 Å,5.4 eV,5.1 eV
+mp-23376,GaSeBr7,No,Pc,P2/c,P12/c1,193.0 eV/atom,26.4 µC/cm²,0.04,0.95,0.995 Å,1.813 Å,2.2 eV,1.1 eV
+mp-1223905,K2Ti(TeO4)3,Yes,C2,C2/m,C12/m1,-0.0 eV/atom,N/A,N/A,0.33,0.241 Å,0.24 Å,1.5 eV,1.5 eV
+mp-1219784,Rb2Ti(WO4)3,Yes,C2,C2/m,C12/m1,-0.0 eV/atom,N/A,N/A,0.06,0.264 Å,0.261 Å,2.7 eV,2.8 eV
+mp-1219606,RbSbMoO6,Yes,Ima2,Imma,Imma,13.0 eV/atom,28.5 µC/cm²,0.74,0.46,0.247 Å,0.261 Å,2.5 eV,2.4 eV
+mp-1223039,KTaWO6,Yes,Ima2,Imma,Imma,2.0 eV/atom,1.3 µC/cm²,N/A,0.06,0.225 Å,0.226 Å,3.2 eV,3.3 eV
+mp-675779,Li2Mo3S4,Yes,P1,P-1,P-1,8.0 eV/atom,14.4 µC/cm²,0.72,0.45,0.711 Å,0.738 Å,1.3 eV,1.4 eV
+mp-556489,Ta2SnO6,No,Cc,C2/c,C12/c1,-0.0 eV/atom,N/A,N/A,0.56,0.077 Å,0.074 Å,2.4 eV,2.4 eV
+mp-510293,Pb3SeO5,No,Cmc2_1,Cmcm,Cmcm,210.0 eV/atom,18.8 µC/cm²,N/A,0.98,0.622 Å,0.744 Å,2.5 eV,0.01 eV
+mp-14168,K2GeF6,No,P6_3mc,P6_3/mmc,P6_3/mmc,510.0 eV/atom,58.1 µC/cm²,N/A,0.92,0.757 Å,0.757 Å,5.9 eV,1.2 eV
+mp-1224602,H9Au(ClO)4,Yes,P1,P-1,P-1,1.0 eV/atom,5.1 µC/cm²,N/A,0.55,0.473 Å,0.471 Å,1.5 eV,1.5 eV
+mp-1223396,KNbWO6,Yes,Ima2,Imma,Imma,5.0 eV/atom,25.5 µC/cm²,0.76,0.14,0.329 Å,0.339 Å,3.1 eV,2.9 eV
+mp-1217830,TaTlWO6,Yes,Ima2,Imma,Imma,4.0 eV/atom,14.1 µC/cm²,0.73,0.08,0.288 Å,0.293 Å,3.2 eV,3.2 eV
+mp-1216623,TlSbWO6,Yes,Ima2,Imma,Imma,2.0 eV/atom,11.2 µC/cm²,0.73,0.12,0.226 Å,0.229 Å,2.7 eV,2.7 eV
+mp-28918,Sb2WO6,Yes,P2_1,P2_1/c,P12_1/c1,-0.0 eV/atom,N/A,N/A,0.7,0.113 Å,0.103 Å,1.2 eV,1.1 eV
+mp-13703,Al4CO4,No,Cmc2_1,Cmce,Cmce,274.0 eV/atom,103.7 µC/cm²,N/A,0.68,0.857 Å,1.496 Å,3.8 eV,1.8 eV
+mp-1223347,KSbWO6,Yes,Ima2,Imma,Imma,1.0 eV/atom,9.2 µC/cm²,N/A,0.1,0.227 Å,0.23 Å,2.7 eV,2.7 eV
+mp-1220473,NbTlTeO6,Yes,Ima2,Imma,Imma,7.0 eV/atom,25.2 µC/cm²,0.75,0.35,0.295 Å,0.299 Å,2.2 eV,2.1 eV
+mp-1189339,Ba2InSbSe5,No,Cmc2_1,Cmcm,Cmcm,94.0 eV/atom,21.5 µC/cm²,0.41,0.98,0.802 Å,0.96 Å,0.8 eV,0.03 eV
+mp-9212,NaAlO2,No,Pna2_1,Pnma,Pnma,148.0 eV/atom,77.9 µC/cm²,0.36,0.72,0.511 Å,0.513 Å,3.8 eV,3.3 eV
+mp-9066,NaLi2AsO4,No,Pmn2_1,Pmmn,Pmmn,162.0 eV/atom,81.0 µC/cm²,0.31,0.93,0.434 Å,0.434 Å,3.9 eV,2.4 eV
+mp-557856,BCl(OF2)2,No,Cc,C2/c,C12/c1,822.0 eV/atom,47.4 µC/cm²,N/A,0.85,0.772 Å,0.936 Å,2.0 eV,0.5 eV
+mp-557414,BaSi6N8O,No,Imm2,Immm,Immm,405.0 eV/atom,129.6 µC/cm²,N/A,0.7,0.479 Å,0.541 Å,4.3 eV,2.2 eV
+mp-3677,MgSiN2,No,Pna2_1,Pnma,Pnma,255.0 eV/atom,129.8 µC/cm²,N/A,0.51,0.419 Å,0.42 Å,4.0 eV,2.7 eV
+mp-34292,Tl9SbTe6,Yes,I4,I4/m,I4/m,1.0 eV/atom,7.6 µC/cm²,N/A,0.71,0.199 Å,0.217 Å,0.6 eV,0.7 eV
+mp-30159,AuBrF6,No,P2_1,P2_1/m,P12_1/m1,-1.0 eV/atom,N/A,N/A,0.9,0.443 Å,0.444 Å,2.0 eV,2.0 eV
+mp-2979,ZnGeN2,No,Pna2_1,Pnma,Pnma,284.0 eV/atom,131.9 µC/cm²,N/A,0.16,0.439 Å,0.44 Å,1.7 eV,0.9 eV
+mp-28007,BaHgS2,No,Pmc2_1,Pbam,Pbam,85.0 eV/atom,6.9 µC/cm²,N/A,0.99,0.603 Å,0.807 Å,1.3 eV,0.2 eV
+mp-27367,SeOF2,No,Pca2_1,Pbcm,Pbcm,160.0 eV/atom,85.7 µC/cm²,0.33,0.92,0.704 Å,0.707 Å,4.1 eV,2.2 eV
+mp-22869,ClO3,No,Cc,C2/c,C12/c1,153.0 eV/atom,43.0 µC/cm²,0.24,0.7,0.513 Å,0.677 Å,1.2 eV,0.2 eV
+mp-15573,Tl3AsO4,No,P6_3,P2_1/m,P6_3/m,136.0 eV/atom,43.9 µC/cm²,0.31,0.87,0.547 Å,0.547 Å,2.6 eV,2.0 eV
+mp-1245535,CdGeN2,Yes,Pna2_1,Pnma,Pnma,312.0 eV/atom,118.4 µC/cm²,N/A,0.04,0.529 Å,0.53 Å,0.9 eV,0.05 eV
+mp-1210797,Li2MgGeO4,Yes,Pmn2_1,Pmmn,Pmmn,65.0 eV/atom,86.6 µC/cm²,0.7,0.51,0.459 Å,0.458 Å,3.8 eV,2.9 eV
+mp-1210002,NaNbS6,Yes,Cc,C2/c,C12/c1,195.0 eV/atom,15.4 µC/cm²,0.0,0.67,0.766 Å,1.265 Å,1.7 eV,0.1 eV
+mp-11738,Na3PS3O,No,Cmc2_1,Cmcm,Cmcm,512.0 eV/atom,45.7 µC/cm²,N/A,0.96,0.819 Å,0.819 Å,2.8 eV,0.5 eV
+mp-1106310,Cu2SiHgS4,No,Pmn2_1,Pmmn,Pmmn,216.0 eV/atom,64.4 µC/cm²,N/A,0.98,0.573 Å,0.574 Å,0.4 eV,0.2 eV
+mp-7688,Li2CdGeO4,No,Pmn2_1,Pmmn,Pmmn,126.0 eV/atom,82.3 µC/cm²,0.45,0.83,0.498 Å,0.499 Å,2.5 eV,1.3 eV
+mp-6955,KGeNO,No,Pca2_1,Pbcm,Pbcm,230.0 eV/atom,67.3 µC/cm²,N/A,0.66,0.479 Å,0.557 Å,2.7 eV,1.6 eV
+mp-6449,CdCu2SiS4,No,Pmn2_1,Pmmn,Pmmn,232.0 eV/atom,64.4 µC/cm²,N/A,0.97,0.606 Å,0.615 Å,1.0 eV,0.6 eV
+mp-6015,LiSiNO,No,Pca2_1,Pbcm,Pbcm,174.0 eV/atom,110.3 µC/cm²,0.35,0.6,0.381 Å,0.385 Å,5.3 eV,4.5 eV
+mp-542136,Na3PSO3,Yes,R3c,R-3c,R-3cH,184.0 eV/atom,41.4 µC/cm²,0.12,0.98,0.431 Å,0.435 Å,3.9 eV,2.2 eV
+mp-3647,LiGaS2,No,Pna2_1,Pnma,Pnma,134.0 eV/atom,59.8 µC/cm²,0.36,0.71,0.453 Å,0.456 Å,3.0 eV,1.6 eV
+mp-1210804,Li2ZnGeS4,Yes,Pmn2_1,Pmmn,Pmmn,155.0 eV/atom,61.6 µC/cm²,0.28,0.7,0.484 Å,0.477 Å,2.2 eV,0.6 eV
+mp-1189451,BeCN2,Yes,Pna2_1,Pnma,Pnma,-123.0 eV/atom,N/A,N/A,0.05,0.432 Å,0.438 Å,5.5 eV,2.2 eV
+mp-1188784,Li2CdSnS4,No,Pmn2_1,Pmmn,Pmmn,96.0 eV/atom,55.4 µC/cm²,0.49,0.72,0.482 Å,0.488 Å,1.9 eV,0.8 eV
+mp-1016108,TiZnN2,Yes,Pna2_1,Pnma,Pnma,65.0 eV/atom,121.1 µC/cm²,0.8,0.04,0.405 Å,0.405 Å,2.4 eV,0.7 eV
+mp-9197,Li3AsO4,No,Pmn2_1,Pmmn,Pmmn,122.0 eV/atom,89.6 µC/cm²,0.49,0.85,0.433 Å,0.432 Å,4.2 eV,2.6 eV
+mp-7798,MgGeN2,No,Pna2_1,Pnma,Pnma,187.0 eV/atom,123.1 µC/cm²,0.33,0.46,0.394 Å,0.393 Å,2.6 eV,1.5 eV
+mp-753401,Sc2TiO5,Yes,Cmc2_1,Cmcm,Cmcm,88.0 eV/atom,35.3 µC/cm²,0.47,0.06,0.642 Å,0.642 Å,3.1 eV,2.1 eV
+mp-675801,KNbCl6,Yes,P2_1,C222_1,C222_1,-1.0 eV/atom,N/A,N/A,0.65,0.331 Å,0.325 Å,2.2 eV,2.2 eV
+mp-6356,Cd2GaAgS4,No,Pmn2_1,Pmmn,Pmmn,145.0 eV/atom,55.1 µC/cm²,0.3,0.26,0.561 Å,0.556 Å,1.0 eV,0.4 eV
+mp-558063,KCu(BiS2)2,No,Cmc2_1,Cmcm,Cmcm,2.0 eV/atom,14.3 µC/cm²,0.74,0.81,0.425 Å,0.424 Å,0.9 eV,0.5 eV
+mp-28261,Na4SnO3,No,Cc,C2/c,C12/c1,210.0 eV/atom,44.7 µC/cm²,N/A,0.64,0.925 Å,0.976 Å,2.0 eV,1.1 eV
+mp-27935,AlICl6,No,P2_1,P2_1/m,P12_1/m1,204.0 eV/atom,5.1 µC/cm²,N/A,0.98,0.965 Å,1.437 Å,2.3 eV,0.3 eV
+mp-19219,Li3VO4,No,Pmn2_1,Pmmn,Pmmn,71.0 eV/atom,86.6 µC/cm²,0.68,0.46,0.413 Å,0.408 Å,4.1 eV,2.2 eV
+mp-1246430,Zn3MoN4,Yes,Pmn2_1,Pmmn,Pmmn,203.0 eV/atom,130.5 µC/cm²,N/A,0.0,0.414 Å,0.413 Å,2.1 eV,1.1 eV
+mp-1019550,BeGeN2,Yes,Pna2_1,Pnma,Pnma,269.0 eV/atom,152.7 µC/cm²,N/A,0.13,0.361 Å,0.363 Å,3.4 eV,2.4 eV
+mp-7913,BeSiN2,No,Pna2_1,Pnma,Pnma,300.0 eV/atom,161.7 µC/cm²,N/A,0.26,0.32 Å,0.32 Å,5.2 eV,3.4 eV
+mp-756044,Na3AsO4,Yes,Pmn2_1,Pmmn,Pmmn,215.0 eV/atom,71.7 µC/cm²,N/A,0.41,0.695 Å,0.696 Å,3.2 eV,1.5 eV
+mp-7117,LiAlSe2,No,Pna2_1,Pnma,Pnma,113.0 eV/atom,54.1 µC/cm²,0.42,0.87,0.471 Å,0.497 Å,3.0 eV,1.7 eV
+mp-5709,Tl3PO4,No,P6_3,P6_3/m,P6_3/m,264.0 eV/atom,47.4 µC/cm²,N/A,0.82,0.569 Å,0.569 Å,2.6 eV,2.2 eV
+mp-569450,LiB6C,No,Amm2,Cmmm,Cmmm,12.0 eV/atom,8.3 µC/cm²,N/A,0.56,0.404 Å,0.404 Å,1.4 eV,1.6 eV
+mp-3338,NaGaO2,No,Pna2_1,Pnma,Pnma,103.0 eV/atom,73.3 µC/cm²,0.52,0.77,0.52 Å,0.521 Å,2.9 eV,2.3 eV
+mp-28096,SCl,No,Fdd2,Fddd,Fddd,208.0 eV/atom,0.2 µC/cm²,N/A,0.98,0.76 Å,0.795 Å,2.9 eV,1.4 eV
+mp-28027,AsF3,No,Pna2_1,Pnma,Pnma,4.0 eV/atom,69.0 µC/cm²,0.89,0.96,0.401 Å,0.594 Å,5.4 eV,5.3 eV
+mp-13725,Li3PO4,No,Pmn2_1,Pmmn,Pmmn,255.0 eV/atom,95.9 µC/cm²,N/A,0.74,0.501 Å,0.488 Å,5.8 eV,4.2 eV
+mp-1189383,Li2CdGeS4,No,Pmn2_1,Pmmn,Pmmn,152.0 eV/atom,58.3 µC/cm²,0.28,0.86,0.586 Å,0.584 Å,2.3 eV,0.7 eV
+mp-1189171,Zn2NCl,No,Pna2_1,Pnma,Pnma,-4.0 eV/atom,N/A,N/A,0.85,0.549 Å,0.541 Å,2.0 eV,2.2 eV
+mp-1188392,LiInS2,No,Pna2_1,Pnma,Pnma,81.0 eV/atom,54.6 µC/cm²,0.55,0.87,0.442 Å,0.444 Å,2.2 eV,1.5 eV
+mp-11582,LiGaSe2,No,Pna2_1,Pnma,Pnma,137.0 eV/atom,53.9 µC/cm²,0.33,0.86,0.48 Å,0.485 Å,2.1 eV,0.8 eV
+mp-1106183,LiAlS2,Yes,Pna2_1,Pnma,Pnma,110.0 eV/atom,60.3 µC/cm²,0.45,0.72,0.442 Å,0.446 Å,4.1 eV,2.2 eV
+mp-1029932,LiVN2,Yes,Pna2_1,Pnma,Pnma,34.0 eV/atom,124.8 µC/cm²,0.92,0.02,0.447 Å,0.452 Å,1.3 eV,0.5 eV
+mp-1029633,CaSnN2,Yes,Pna2_1,Pnma,Pnma,61.0 eV/atom,88.1 µC/cm²,0.72,0.0,0.579 Å,0.58 Å,1.4 eV,0.7 eV
+mp-567278,Sr(Si3N4)2,No,Imm2,Immm,Immm,353.0 eV/atom,134.5 µC/cm²,N/A,0.72,0.532 Å,0.535 Å,3.3 eV,2.8 eV
+mp-1104686,Cs4Au6S5,No,P31m,P-62m,P-62m,336.0 eV/atom,24.0 µC/cm²,N/A,1.0,0.853 Å,0.896 Å,2.5 eV,0.05 eV
+mp-567771,Ba(Si3N4)2,No,Imm2,Immm,Immm,390.0 eV/atom,131.4 µC/cm²,N/A,0.65,0.5 Å,0.503 Å,3.3 eV,2.7 eV
+mp-30532,Tl2ZnI4,No,P2_1,P2_1/m,P12_1/m1,7.0 eV/atom,7.7 µC/cm²,N/A,0.96,0.527 Å,0.527 Å,3.0 eV,2.9 eV
+mp-30294,Sr2SnS4,No,Ama2,Cmcm,Cmcm,77.0 eV/atom,58.0 µC/cm²,0.57,0.75,0.81 Å,1.077 Å,2.8 eV,1.6 eV
+mp-1220802,NaHSeO4,Yes,P1,P-1,P-1,9.0 eV/atom,14.9 µC/cm²,0.72,0.77,0.317 Å,0.319 Å,3.4 eV,3.5 eV
+mp-12177,Te2O5,No,P2_1,P2_1/m,P12_1/m1,252.0 eV/atom,97.1 µC/cm²,N/A,0.55,0.81 Å,1.03 Å,1.7 eV,1.1 eV
+mp-557632,K2LiBO3,No,C2,C2/m,C12/m1,76.0 eV/atom,1.1 µC/cm²,N/A,0.97,0.996 Å,0.996 Å,3.6 eV,2.9 eV
+mp-28111,K3NO3,No,I4cm,I4/mcm,I4/mcm,563.0 eV/atom,1.5 µC/cm²,N/A,0.67,0.61 Å,0.61 Å,0.2 eV,0.07 eV
+mp-1540000,BaGaH5,Yes,Pmn2_1,Pmmn,Pmmn,73.0 eV/atom,29.8 µC/cm²,N/A,N/A,0.444 Å,0.445 Å,3.1 eV,1.9 eV
+mp-1103709,Rb2Cd(IBr)2,No,Ama2,Cmcm,Cmcm,65.0 eV/atom,20.4 µC/cm²,0.52,0.89,0.962 Å,1.289 Å,3.2 eV,2.9 eV
+mp-1103527,BaBClF4,No,Pmn2_1,Pmmn,Pmmn,205.0 eV/atom,26.7 µC/cm²,N/A,0.96,0.546 Å,0.543 Å,6.0 eV,5.1 eV
+mp-867334,KYGeS4,No,P2_1,P2_1/m,P12_1/m1,14.0 eV/atom,11.0 µC/cm²,0.69,0.9,0.481 Å,0.483 Å,2.4 eV,2.1 eV
+mp-561446,BaCa(GaO2)4,No,Imm2,Immm,Immm,104.0 eV/atom,85.5 µC/cm²,0.55,0.52,0.543 Å,0.589 Å,3.4 eV,2.6 eV
+mp-21892,Al2PbO4,No,Ama2,Cmcm,Cmcm,122.0 eV/atom,96.8 µC/cm²,0.51,0.73,0.552 Å,0.559 Å,4.0 eV,3.2 eV
+mp-867328,KYSiS4,No,P2_1,P2_1/m,P12_1/m1,11.0 eV/atom,10.1 µC/cm²,0.7,0.92,0.407 Å,0.41 Å,2.8 eV,2.5 eV
+mp-38487,Li7BiO6,Yes,P1,P-1,P-1,5.0 eV/atom,15.1 µC/cm²,0.73,0.38,0.59 Å,0.91 Å,1.9 eV,1.8 eV
+mp-20496,Ga2PbO4,No,Ama2,Cmcm,Cmcm,165.0 eV/atom,99.3 µC/cm²,0.35,0.77,0.604 Å,0.668 Å,3.5 eV,3.2 eV
+mp-1218418,Sr3Se2(ClO3)2,Yes,C2,C2/m,C12/m1,-0.0 eV/atom,N/A,N/A,0.89,0.097 Å,0.089 Å,4.3 eV,4.3 eV
+mp-1019509,B2S2O9,No,C2,C2/m,C12/m1,146.0 eV/atom,2.3 µC/cm²,N/A,0.91,0.677 Å,0.687 Å,6.7 eV,5.7 eV
+mp-867340,K2BaCdSb2,No,Pmc2_1,Pmma,Pmma,52.0 eV/atom,9.0 µC/cm²,N/A,0.91,0.83 Å,0.829 Å,0.2 eV,0.1 eV
+mp-756156,Rb2ZrO3,Yes,Cmc2_1,Cmcm,Cmcm,0.0 eV/atom,N/A,N/A,0.37,0.265 Å,0.263 Å,3.5 eV,3.5 eV
+mp-556866,Ag2HgSI2,No,Cmc2_1,Cmcm,Cmcm,17.0 eV/atom,11.7 µC/cm²,0.68,0.54,0.554 Å,0.553 Å,1.2 eV,1.3 eV
+mp-29515,PH2F3,No,Cmc2_1,Cmcm,Cmcm,0.0 eV/atom,N/A,N/A,0.97,0.312 Å,0.316 Å,6.5 eV,6.5 eV
+mp-18953,NaV(OF)2,No,P2_1,P2_1/m,P12_1/m1,-0.0 eV/atom,N/A,N/A,0.69,0.085 Å,0.084 Å,2.4 eV,2.3 eV
+mp-1219595,RbHgSbTe3,Yes,Cmc2_1,Cmcm,Cmcm,3.0 eV/atom,14.6 µC/cm²,0.74,0.92,0.22 Å,0.218 Å,0.6 eV,0.3 eV
+mp-1212662,GaClO,Yes,Pca2_1,Pbcm,Pbcm,113.0 eV/atom,50.0 µC/cm²,0.41,0.77,0.491 Å,0.498 Å,2.7 eV,2.2 eV
+mp-1180208,NF2,Yes,P1,P-1,P-1,1.0 eV/atom,0.0 µC/cm²,N/A,0.66,0.055 Å,0.055 Å,1.9 eV,1.9 eV
+mp-1029378,Mg2SbN3,Yes,Cmc2_1,Cmcm,Cmcm,52.0 eV/atom,103.1 µC/cm²,0.8,0.0,0.429 Å,0.433 Å,1.4 eV,1.1 eV
+mp-9900,Ag2GeS3,No,Cmc2_1,Cmcm,Cmcm,127.0 eV/atom,49.3 µC/cm²,0.36,0.92,0.745 Å,0.743 Å,0.5 eV,0.7 eV
+mp-867336,K2SrCdSb2,No,Pmc2_1,Pmma,Pmma,57.0 eV/atom,10.3 µC/cm²,0.52,0.93,0.818 Å,0.818 Å,0.3 eV,0.2 eV
+mp-5707,CsAsF4,No,P2_1,P2_1/m,P12_1/m1,52.0 eV/atom,21.6 µC/cm²,0.57,0.95,0.533 Å,0.536 Å,4.7 eV,3.6 eV
+mp-570506,ZrI2,No,Pmn2_1,Pnma,Pnma,-0.0 eV/atom,N/A,N/A,0.69,0.376 Å,0.377 Å,0.3 eV,0.3 eV
+mp-5012,Li2SiO3,No,Cmc2_1,Cmcm,Cmcm,103.0 eV/atom,77.9 µC/cm²,0.53,0.66,0.364 Å,0.366 Å,5.1 eV,5.0 eV
+mp-4533,Na2SiO3,No,Cmc2_1,Cmcm,Cmcm,48.0 eV/atom,2.0 µC/cm²,N/A,0.88,0.555 Å,0.555 Å,3.9 eV,3.5 eV
+mp-1213763,ClF5,Yes,Cmc2_1,Cmcm,Cmcm,62.0 eV/atom,31.2 µC/cm²,0.56,0.88,0.334 Å,0.39 Å,3.1 eV,1.5 eV
+mp-28264,RbH3O2,No,Cmc2_1,Cmcm,Cmcm,150.0 eV/atom,28.1 µC/cm²,0.21,0.83,0.358 Å,0.358 Å,4.3 eV,4.0 eV
+mp-15349,Li2GeO3,No,Cmc2_1,Cmcm,Cmcm,54.0 eV/atom,75.8 µC/cm²,0.71,0.79,0.469 Å,0.47 Å,3.6 eV,3.3 eV
+mp-1029422,NbZn2N3,Yes,Cmc2_1,Cmcm,Cmcm,95.0 eV/atom,115.8 µC/cm²,0.67,0.0,0.464 Å,0.466 Å,1.9 eV,1.2 eV
+mp-1029404,KGe2N3,Yes,Cmc2_1,Cmcm,Cmcm,357.0 eV/atom,109.0 µC/cm²,N/A,0.23,0.487 Å,0.492 Å,1.6 eV,1.1 eV
+mp-3933,Mg2PN3,No,Cmc2_1,Cmcm,Cmcm,193.0 eV/atom,91.5 µC/cm²,0.22,0.87,0.415 Å,0.417 Å,3.5 eV,2.2 eV
+mp-3881,BaZnF4,No,Cmc2_1,Cmcm,Cmcm,22.0 eV/atom,12.2 µC/cm²,0.66,0.84,0.54 Å,0.542 Å,4.7 eV,4.3 eV
+mp-27987,BrF5,No,Cmc2_1,Cmcm,Cmcm,31.0 eV/atom,25.3 µC/cm²,0.66,0.82,0.357 Å,0.36 Å,3.5 eV,2.2 eV
+mp-1226202,Cs2CaP2O7,Yes,Cm,C2/m,C12/m1,1.0 eV/atom,1.0 µC/cm²,N/A,0.89,0.264 Å,0.265 Å,4.9 eV,4.9 eV
+mp-1029442,Mg2TaN3,Yes,Cmc2_1,Cmcm,Cmcm,-20.0 eV/atom,N/A,N/A,0.04,0.434 Å,0.435 Å,2.9 eV,1.9 eV
+mp-1020059,LiGe2N3,No,Cmc2_1,Cmcm,Cmcm,226.0 eV/atom,126.1 µC/cm²,N/A,0.61,0.388 Å,0.391 Å,2.8 eV,1.7 eV
+mp-8973,NaSi2N3,No,Cmc2_1,Cmcm,Cmcm,351.0 eV/atom,121.9 µC/cm²,N/A,0.71,0.467 Å,0.469 Å,4.2 eV,3.0 eV
+mp-753798,Rb2SnO3,Yes,Cmc2_1,Cmcm,Cmcm,1.0 eV/atom,6.3 µC/cm²,N/A,0.75,0.267 Å,0.268 Å,2.1 eV,2.1 eV
+mp-643009,SrMgH4,No,Cmc2_1,Cmcm,Cmcm,26.0 eV/atom,18.2 µC/cm²,0.66,0.91,0.626 Å,0.626 Å,2.9 eV,2.3 eV
+mp-5853,LiSi2N3,No,Cmc2_1,Cmcm,Cmcm,266.0 eV/atom,134.2 µC/cm²,N/A,0.71,0.464 Å,0.467 Å,5.1 eV,3.3 eV
+mp-1539101,TeSeO4,Yes,Ima2,Imma,Imma,234.0 eV/atom,33.5 µC/cm²,N/A,N/A,0.589 Å,0.661 Å,3.2 eV,1.4 eV
+mp-14433,NaGe2N3,No,Cmc2_1,Cmcm,Cmcm,269.0 eV/atom,112.5 µC/cm²,N/A,0.48,0.559 Å,0.563 Å,2.3 eV,1.2 eV
+mp-1029418,KSi2N3,Yes,Cmc2_1,Cmcm,Cmcm,362.0 eV/atom,118.9 µC/cm²,N/A,0.75,0.463 Å,0.465 Å,3.7 eV,2.0 eV
+mp-1029387,TaZn2N3,Yes,Cmc2_1,Cmcm,Cmcm,105.0 eV/atom,118.9 µC/cm²,0.63,0.01,0.481 Å,0.482 Å,2.4 eV,1.4 eV
+mp-1029368,Mg2VN3,Yes,Cmc2_1,Cmcm,Cmcm,41.0 eV/atom,99.5 µC/cm²,0.83,0.02,0.362 Å,0.363 Å,1.8 eV,0.6 eV
+mp-1029262,VZn2N3,Yes,Cmc2_1,Cmcm,Cmcm,145.0 eV/atom,120.9 µC/cm²,0.49,0.0,0.46 Å,0.46 Å,1.3 eV,1.0 eV
+mp-1020019,Li2PNO2,No,Cmc2_1,Cmcm,Cmcm,211.0 eV/atom,104.8 µC/cm²,N/A,0.84,0.43 Å,0.424 Å,5.6 eV,4.9 eV
+mp-1226730,CdH6(NCl)2,Yes,C2,C2/m,C12/m1,-2.0 eV/atom,N/A,N/A,0.95,0.407 Å,0.408 Å,3.5 eV,3.5 eV
+mp-34579,Na3HfF7,Yes,Cm,C2/m,C12/m1,90.0 eV/atom,26.0 µC/cm²,0.44,0.75,0.746 Å,0.757 Å,5.6 eV,4.4 eV
+mp-550925,NaScAs2O7,No,C2,C2/m,C12/m1,494.0 eV/atom,125.3 µC/cm²,N/A,0.88,0.972 Å,0.975 Å,3.5 eV,0.6 eV
+mp-553374,Cs4Sb2O5,No,Cm,C2/m,C12/m1,4.0 eV/atom,4.2 µC/cm²,N/A,0.93,0.382 Å,0.391 Å,2.6 eV,2.4 eV
+mp-552663,LiScAs2O7,No,C2,C2/m,C12/m1,511.0 eV/atom,130.8 µC/cm²,N/A,0.88,0.924 Å,1.07 Å,3.5 eV,0.6 eV
+mp-1227442,Be2BH3O5,Yes,P1,P-1,P-1,294.0 eV/atom,61.3 µC/cm²,N/A,0.89,0.505 Å,0.506 Å,5.6 eV,3.7 eV
+mp-755478,CdBiO3,Yes,R3,R-3,R-3H,29.0 eV/atom,35.9 µC/cm²,0.7,0.35,0.14 Å,0.146 Å,0.8 eV,0.02 eV
+mp-7449,Cs2Se3,No,Cmc2_1,Cmce,Cmce,127.0 eV/atom,19.9 µC/cm²,0.32,0.93,0.568 Å,0.586 Å,0.8 eV,0.04 eV
+mp-552185,AgNO3,No,R3c,R-3c,R-3cH,-5.0 eV/atom,N/A,N/A,0.92,0.415 Å,0.411 Å,1.9 eV,1.8 eV
+mp-505634,Cs2Te3,No,Cmc2_1,Cmce,Cmce,31.0 eV/atom,28.5 µC/cm²,0.67,0.99,0.443 Å,0.445 Å,0.5 eV,0.2 eV
+mp-1079666,Ba2CdAs2,No,Cmc2_1,Cmcm,Cmcm,97.0 eV/atom,14.6 µC/cm²,0.38,0.97,0.883 Å,0.892 Å,0.4 eV,0.02 eV
+mp-998611,RbSnCl3,Yes,R3c,R-3c,R-3cH,7.0 eV/atom,5.7 µC/cm²,N/A,0.34,0.423 Å,0.425 Å,2.3 eV,1.5 eV
+mp-539,Ga2S3,No,Cc,C2/c,C12/c1,25.0 eV/atom,60.9 µC/cm²,0.78,0.66,0.46 Å,0.856 Å,2.0 eV,2.1 eV
+mp-1095180,Ca2CdAs2,No,Cmc2_1,Cmcm,Cmcm,68.0 eV/atom,15.5 µC/cm²,0.49,0.96,0.661 Å,0.664 Å,0.9 eV,0.2 eV
+mp-1079600,Cs2S3,No,Cmc2_1,Cmce,Cmce,332.0 eV/atom,8.2 µC/cm²,N/A,0.97,0.676 Å,0.682 Å,1.4 eV,0.02 eV
+mp-998555,InSnBr3,Yes,R3c,R-3c,R-3cH,20.0 eV/atom,4.9 µC/cm²,N/A,0.09,0.631 Å,0.632 Å,1.8 eV,1.4 eV
+mp-867203,Sr2CdAs2,No,Cmc2_1,Cmcm,Cmcm,79.0 eV/atom,11.7 µC/cm²,0.44,0.93,0.724 Å,0.732 Å,1.1 eV,0.009 eV
+mp-7447,Rb2Se3,No,Cmc2_1,Cmce,Cmce,93.0 eV/atom,20.7 µC/cm²,0.46,0.97,0.621 Å,0.662 Å,0.7 eV,0.05 eV
+mp-546285,NbI3O,No,C2,C2/m,C12/m1,-0.0 eV/atom,N/A,N/A,0.92,0.219 Å,0.207 Å,0.8 eV,0.6 eV
+mp-4497,Si2N2O,No,Cmc2_1,Cmcm,Cmcm,339.0 eV/atom,132.2 µC/cm²,N/A,0.61,0.51 Å,0.532 Å,4.9 eV,3.9 eV
+mp-11674,Al2Se3,No,Cc,C2/c,C12/c1,17.0 eV/atom,54.7 µC/cm²,0.8,0.83,0.526 Å,0.93 Å,2.2 eV,2.1 eV
+mp-7670,K2Se3,No,Cmc2_1,Cmce,Cmce,68.0 eV/atom,40.1 µC/cm²,0.56,0.93,0.509 Å,0.509 Å,0.7 eV,0.1 eV
+mp-3666,LiTaO3,No,R3c,R-3c,R-3cH,13.0 eV/atom,57.8 µC/cm²,0.82,0.66,0.45 Å,0.448 Å,3.8 eV,3.2 eV
+mp-28369,GeH3Cl,No,Cmc2_1,Cmcm,Cmcm,209.0 eV/atom,61.4 µC/cm²,N/A,0.91,0.823 Å,0.836 Å,4.8 eV,2.6 eV
+mp-13868,PdF4,No,Fdd2,Fddd,Fddd,204.0 eV/atom,22.5 µC/cm²,N/A,0.91,0.407 Å,0.977 Å,0.8 eV,0.1 eV
+mp-1078908,Ca2CdP2,No,Cmc2_1,Cmcm,Cmcm,81.0 eV/atom,14.7 µC/cm²,0.44,0.86,0.663 Å,0.667 Å,1.3 eV,0.4 eV
+mp-1223469,KLiZn3O4,Yes,Cm,P-1,C12/m1,152.0 eV/atom,58.2 µC/cm²,0.29,0.75,0.974 Å,1.262 Å,1.5 eV,1.8 eV
+mp-625054,AlHO2,Yes,Cmc2_1,Cmcm,Cmcm,31.0 eV/atom,24.1 µC/cm²,0.66,0.46,0.275 Å,0.274 Å,5.3 eV,5.5 eV
+mp-555874,LiAsS2,No,Cc,Imma,C12/c1,133.0 eV/atom,81.9 µC/cm²,0.42,0.81,0.38 Å,0.382 Å,1.4 eV,0.04 eV
+mp-550070,NbBr2O,No,C2,C2/m,C12/m1,5.0 eV/atom,23.4 µC/cm²,0.76,0.74,0.207 Å,0.207 Å,0.9 eV,0.7 eV
+mp-549720,NbI2O,No,C2,C2/m,C12/m1,1.0 eV/atom,17.5 µC/cm²,0.75,0.87,0.145 Å,0.145 Å,0.8 eV,0.7 eV
+mp-27529,PI3,No,P6_3,P6_3/m,P6_3/m,343.0 eV/atom,1.0 µC/cm²,N/A,0.94,0.591 Å,0.591 Å,2.4 eV,0.1 eV
+mp-28099,SBr,No,Aea2,Cmce,Cmce,214.0 eV/atom,2.1 µC/cm²,N/A,0.87,0.698 Å,0.906 Å,2.3 eV,0.7 eV
+mp-23297,BrF3,No,Cmc2_1,Cmcm,Cmcm,142.0 eV/atom,30.7 µC/cm²,0.25,0.87,0.576 Å,0.593 Å,2.3 eV,1.9 eV
+mp-696736,RbBe2F5,No,P1,P-1,P-1,113.0 eV/atom,31.3 µC/cm²,0.36,0.87,0.472 Å,0.493 Å,7.3 eV,7.0 eV
+mp-1880,SbF3,No,Ama2,Cccm,Cccm,145.0 eV/atom,4.4 µC/cm²,N/A,0.98,0.543 Å,0.572 Å,4.5 eV,0.9 eV
+mp-1025567,NbCl2O,Yes,C2,C2/m,C12/m1,5.0 eV/atom,26.9 µC/cm²,0.76,0.81,0.17 Å,0.171 Å,0.9 eV,0.7 eV
+mp-551826,NbTlBr4O,No,C2,C2/m,C12/m1,13.0 eV/atom,17.8 µC/cm²,0.71,0.88,0.232 Å,0.232 Å,1.3 eV,1.2 eV
+mp-1228030,Ba4Bi2O,Yes,I4mm,I4/mmm,I4/mmm,6.0 eV/atom,9.1 µC/cm²,N/A,0.97,0.358 Å,0.374 Å,0.6 eV,0.6 eV
+mp-545359,KNa2CuO2,No,I4mm,I4/mmm,I4/mmm,8.0 eV/atom,22.8 µC/cm²,0.74,0.61,0.457 Å,0.454 Å,1.6 eV,1.4 eV
+mp-23292,HgBr2,No,Cmc2_1,Cmce,Cmce,3.0 eV/atom,0.3 µC/cm²,N/A,0.77,0.586 Å,0.59 Å,2.8 eV,2.5 eV
+mp-28873,CsBrO3,No,R3m,Pm-3m,R-3mH,674.0 eV/atom,105.2 µC/cm²,N/A,0.7,0.494 Å,0.494 Å,4.3 eV,0.0 eV
+mp-22988,CsGeCl3,No,R3m,Pm-3m,R-3mH,24.0 eV/atom,22.5 µC/cm²,0.68,0.55,0.281 Å,0.283 Å,2.8 eV,2.3 eV
+mp-28872,RbBrO3,No,R3m,Pm-3m,R-3mH,552.0 eV/atom,114.6 µC/cm²,N/A,0.85,0.45 Å,0.45 Å,4.2 eV,0.2 eV
+mp-22958,KBrO3,No,R3m,Pm-3m,R-3mH,478.0 eV/atom,127.0 µC/cm²,N/A,0.86,0.437 Å,0.432 Å,4.1 eV,0.3 eV
+mp-28377,CsGeI3,No,R3m,Pm-3m,R-3mH,23.0 eV/atom,17.6 µC/cm²,0.67,0.77,0.274 Å,0.282 Å,2.2 eV,0.7 eV
+mp-980057,SrAlGeH,No,P3m1,P-6m2,P-6m2,63.0 eV/atom,40.0 µC/cm²,0.58,0.96,0.523 Å,0.525 Å,0.7 eV,0.05 eV
+mp-1014244,ZrZnN2,Yes,P3m1,P-6m2,P-6m2,540.0 eV/atom,192.6 µC/cm²,N/A,0.02,0.667 Å,0.67 Å,2.0 eV,0.1 eV
+mp-979137,SrGaSiH,Yes,P3m1,P-6m2,P-6m2,51.0 eV/atom,39.6 µC/cm²,0.62,0.73,0.454 Å,0.471 Å,0.4 eV,0.09 eV
+mp-2542,BeO,No,P6_3mc,P6_3/mmc,P6_3/mmc,123.0 eV/atom,121.5 µC/cm²,0.57,0.63,0.3 Å,0.301 Å,7.5 eV,5.9 eV
+mp-1014251,HfZnN2,Yes,P3m1,P-6m2,P-6m2,625.0 eV/atom,202.5 µC/cm²,N/A,0.02,0.695 Å,0.695 Å,2.3 eV,0.1 eV
+mp-672,CdS,No,P6_3mc,P6_3/mmc,P6_3/mmc,91.0 eV/atom,51.2 µC/cm²,0.5,0.57,0.504 Å,0.504 Å,1.1 eV,1.1 eV
+mp-984519,NaAsSe2,No,Pc,P2/c,P12/c1,99.0 eV/atom,N/A,N/A,0.86,0.506 Å,0.742 Å,1.2 eV,0.0 eV
+mp-1078724,LiAsSe2,No,Cc,Imma,C12/c1,103.0 eV/atom,N/A,N/A,0.8,0.335 Å,0.339 Å,0.8 eV,0.0 eV
+mp-22981,TlIO3,No,R3m,Pm-3m,R-3mH,256.0 eV/atom,N/A,N/A,0.98,0.449 Å,0.45 Å,3.1 eV,0.0 eV
+mp-744832,V3HPb5O13,Yes,P6_3,P2_1/m,P6_3/m,138.0 eV/atom,N/A,N/A,0.63,0.481 Å,0.486 Å,2.9 eV,0.0 eV
+mp-560376,RbV2I3O13,No,Ima2,Imma,Imma,144.0 eV/atom,N/A,N/A,0.92,0.647 Å,0.647 Å,1.8 eV,0.0 eV
+mp-27465,S8O,No,Pca2_1,Pbcm,Pbcm,601.0 eV/atom,N/A,N/A,0.94,0.919 Å,1.232 Å,2.4 eV,0.0 eV
+mp-541520,KV3(SeO6)2,No,P6_3,C222_1,P6_322,428.0 eV/atom,N/A,N/A,0.88,0.841 Å,1.294 Å,2.3 eV,0.0 eV
+mp-542117,Cd3Se3O10,No,P2_1,P2_1/m,P12_1/m1,203.0 eV/atom,N/A,N/A,0.88,0.877 Å,0.927 Å,3.1 eV,0.0 eV
+mp-1197203,CdAg2GeS4,No,Pna2_1,Pnma,Pnma,183.0 eV/atom,N/A,N/A,0.89,0.767 Å,0.777 Å,0.8 eV,0.0 eV
+mp-18073,K7TaAs4,No,Pmn2_1,Pmmn,Pmmn,193.0 eV/atom,N/A,N/A,0.71,0.962 Å,0.964 Å,1.0 eV,0.0 eV
+mp-863374,BiTeO4,Yes,Cc,C2/c,C12/c1,276.0 eV/atom,N/A,N/A,0.8,0.805 Å,0.858 Å,2.2 eV,0.0 eV
+mp-628643,CuAsPbS3,No,Pmn2_1,Pnnm,Pnnm,175.0 eV/atom,N/A,N/A,0.82,0.729 Å,0.732 Å,0.8 eV,0.0 eV
+mp-1221153,Na4Sr2SiP4,Yes,Cc,C2/c,C12/c1,92.0 eV/atom,N/A,N/A,0.49,0.943 Å,0.982 Å,1.0 eV,0.0 eV
+mp-1220774,Na5SrTaP4,Yes,Cc,C2/c,C12/c1,203.0 eV/atom,N/A,N/A,0.44,0.99 Å,1.095 Å,1.4 eV,0.0 eV
+mp-1191811,BaZnTe2O7,No,Ama2,Cmcm,Cmcm,150.0 eV/atom,N/A,N/A,0.84,0.779 Å,0.776 Å,1.7 eV,0.0 eV
+mp-1220783,Na5SrNbP4,Yes,Cc,C2/c,C12/c1,188.0 eV/atom,N/A,N/A,0.58,0.977 Å,1.044 Å,1.3 eV,0.0 eV
+mp-755492,NaCuP2O7,Yes,Cc,C2/c,C12/c1,492.0 eV/atom,N/A,N/A,0.5,0.889 Å,1.0 Å,0.8 eV,0.0 eV
+mp-1221206,Na4Ca2SiAs4,Yes,Cc,C2/c,C12/c1,96.0 eV/atom,N/A,N/A,0.62,0.746 Å,0.746 Å,0.6 eV,0.0 eV
+mp-557728,KCu4AsS4,No,P2_1,P2_1/m,P12_1/m1,174.0 eV/atom,N/A,N/A,0.88,0.751 Å,1.014 Å,1.3 eV,0.0 eV
+mp-13666,Ti(PS3)2,No,Fdd2,Fddd,Fddd,501.0 eV/atom,N/A,N/A,0.8,0.882 Å,0.95 Å,1.5 eV,0.0 eV
+mp-38322,Mg(IO3)2,No,P2_1,P2_12_12,P2_12_12,223.0 eV/atom,N/A,N/A,0.67,0.469 Å,0.615 Å,3.5 eV,0.0 eV
+mp-23360,Zn(IO3)2,No,P2_1,P2_12_12,P2_12_12,198.0 eV/atom,N/A,N/A,0.87,0.462 Å,0.595 Å,3.2 eV,0.0 eV
+mp-14444,Hf(PS3)2,No,Fdd2,Fddd,Fddd,546.0 eV/atom,N/A,N/A,0.94,0.913 Å,1.009 Å,2.3 eV,0.0 eV
+mp-571288,KTa(AgSe2)2,No,Ama2,Cmcm,Cmcm,387.0 eV/atom,N/A,N/A,0.79,0.884 Å,1.26 Å,1.8 eV,0.0 eV
+mp-3934,Cu3PS4,No,Pmn2_1,Pmmn,Pmmn,256.0 eV/atom,N/A,N/A,0.75,0.525 Å,0.525 Å,1.4 eV,0.0 eV
+mp-1106233,KNb(CuS2)2,No,Ama2,Cmcm,Cmcm,245.0 eV/atom,N/A,N/A,0.84,0.769 Å,1.165 Å,1.8 eV,0.0 eV
+mp-6376,KV(CuS2)2,No,Ama2,Cmcm,Cmcm,532.0 eV/atom,N/A,N/A,0.81,0.746 Å,1.193 Å,1.2 eV,0.0 eV
+mp-6013,KTa(CuSe2)2,No,Ama2,Cmcm,Cmcm,486.0 eV/atom,N/A,N/A,0.88,0.819 Å,1.255 Å,1.7 eV,0.0 eV
+mp-567177,KNb(AgSe2)2,No,Ama2,Cmcm,Cmcm,369.0 eV/atom,N/A,N/A,0.78,0.923 Å,1.408 Å,1.6 eV,0.0 eV
+mp-12364,BaCu2SnSe4,No,Ama2,Cmcm,Cmcm,241.0 eV/atom,N/A,N/A,0.95,0.905 Å,0.903 Å,0.5 eV,0.0 eV
+mp-11925,RbTa(CuSe2)2,No,Ama2,Cmcm,Cmcm,244.0 eV/atom,N/A,N/A,0.87,0.79 Å,1.192 Å,1.8 eV,0.0 eV
+mp-554994,Ta2Tl3Cu3S8,No,C2,C2/m,C12/m1,231.0 eV/atom,N/A,N/A,0.93,0.858 Å,1.227 Å,1.9 eV,0.0 eV
+mp-12459,Ag3PS4,No,Pmn2_1,Pmmn,Pmmn,266.0 eV/atom,N/A,N/A,0.95,0.741 Å,0.751 Å,1.0 eV,0.0 eV
+mp-1188827,MgCu2SiSe4,No,Pmn2_1,Pmmn,Pmmn,202.0 eV/atom,N/A,N/A,0.88,0.564 Å,0.568 Å,0.8 eV,0.0 eV
+mp-1029469,ZnSnN2,Yes,Pna2_1,Pnma,Pnma,166.0 eV/atom,N/A,N/A,0.01,0.379 Å,0.379 Å,0.1 eV,0.0 eV
+mp-6599,KNb(CuSe2)2,No,Ama2,Cmcm,Cmcm,484.0 eV/atom,N/A,N/A,0.88,0.819 Å,1.24 Å,1.5 eV,0.0 eV
+mp-15998,RbV(CuS2)2,No,Ama2,Cmcm,Cmcm,543.0 eV/atom,N/A,N/A,0.87,0.757 Å,1.102 Å,1.2 eV,0.0 eV
+mp-27821,Ag3P11,No,Cm,C2/m,C12/m1,161.0 eV/atom,N/A,N/A,0.82,0.636 Å,0.63 Å,1.1 eV,0.0 eV
+mp-1271278,Zn3SbN3,Yes,Cm,Immm,C12/m1,428.0 eV/atom,N/A,N/A,N/A,0.785 Å,0.785 Å,1.4 eV,0.0 eV
+mp-2452,P2O5,No,Fdd2,I4_1/amd,Fddd,"1,481.0 eV/atom",N/A,N/A,0.65,0.682 Å,0.684 Å,5.2 eV,0.0 eV
+mp-1103730,Na4Mg(GeSe3)2,No,C2,C2/m,C12/m1,406.0 eV/atom,N/A,N/A,0.77,0.975 Å,1.06 Å,1.9 eV,0.0 eV
+mp-1103351,Na4Mg(SiSe3)2,No,C2,C2/m,C12/m1,510.0 eV/atom,N/A,N/A,0.7,0.966 Å,1.014 Å,2.8 eV,0.0 eV
+mp-3228,HgSO4,No,Pmn2_1,Pmmn,Pmmn,414.0 eV/atom,N/A,N/A,0.93,0.657 Å,0.673 Å,1.4 eV,0.0 eV
+mp-29163,Ag2TeS3,No,Cc,C2/c,C12/c1,66.0 eV/atom,N/A,N/A,0.75,0.689 Å,0.795 Å,1.3 eV,0.0 eV
+mp-10796,HgSeO4,No,Pmn2_1,Pmmn,Pmmn,254.0 eV/atom,N/A,N/A,0.94,0.603 Å,0.61 Å,0.9 eV,0.0 eV
+mp-1101755,GePtS,No,Pca2_1,Pbcm,Pbcm,488.0 eV/atom,N/A,N/A,0.96,0.824 Å,0.936 Å,1.0 eV,0.0 eV
+mp-6215,AgHgAsS3,No,Cc,C2/c,C12/c1,121.0 eV/atom,N/A,N/A,0.85,0.677 Å,0.783 Å,1.2 eV,0.0 eV
+mp-1225880,CsTaSe3,Yes,P6_3mc,P6_3/mmc,P6_3/mmc,9.0 eV/atom,N/A,N/A,0.77,0.214 Å,0.215 Å,0.1 eV,0.0 eV
+mp-1225870,CsTaS3,Yes,P6_3mc,P6_3/mmc,P6_3/mmc,20.0 eV/atom,N/A,N/A,0.79,0.223 Å,0.223 Å,0.5 eV,0.0 eV
+mp-27253,Au2O3,No,Fdd2,Fddd,Fddd,560.0 eV/atom,N/A,N/A,0.71,0.691 Å,0.693 Å,0.9 eV,0.0 eV
+mp-36262,BrO2F,Yes,Cc,C2/c,C12/c1,701.0 eV/atom,N/A,N/A,0.85,0.714 Å,0.904 Å,2.9 eV,0.0 eV
+mp-1220452,NbCu3(SeS)2,Yes,Cmm2,Cmmm,Cmmm,675.0 eV/atom,N/A,N/A,0.3,0.846 Å,0.849 Å,1.6 eV,0.0 eV
+mp-1175,SrS3,No,Aea2,Cmce,Cmce,379.0 eV/atom,N/A,N/A,0.94,0.646 Å,0.833 Å,1.3 eV,0.0 eV
+mp-1080747,ScAlCO,No,P6_3mc,Cmcm,P6_3/mmc,345.0 eV/atom,N/A,N/A,0.78,0.964 Å,1.367 Å,1.3 eV,0.0 eV
+mp-1216363,VCu3(SeS)2,Yes,Cmm2,Cmmm,Cmmm,657.0 eV/atom,N/A,N/A,0.34,0.771 Å,0.825 Å,1.1 eV,0.0 eV
+mp-8393,Tl3SbS3,No,R3m,Pm-3m,R-3mH,240.0 eV/atom,N/A,N/A,0.91,0.755 Å,0.755 Å,1.7 eV,0.0 eV
+mp-7684,Tl3AsSe3,No,R3m,Pm-3m,R-3mH,240.0 eV/atom,N/A,N/A,0.96,0.773 Å,0.773 Å,1.2 eV,0.0 eV
+mp-625136,CsHO,Yes,Cmc2_1,Cmcm,Cmcm,3.0 eV/atom,N/A,N/A,0.72,0.397 Å,0.36 Å,3.4 eV,0.0 eV
+mp-27193,RbIO3,No,R3m,Pm-3m,R-3mH,265.0 eV/atom,N/A,N/A,0.92,0.42 Å,0.42 Å,3.2 eV,0.0 eV
+mp-6980,ScCuS2,No,P3m1,P-6m2,P-6m2,460.0 eV/atom,N/A,N/A,0.52,0.818 Å,0.819 Å,0.9 eV,0.0 eV
+mp-34857,KNO2,No,Cm,C2/m,C12/m1,971.0 eV/atom,N/A,N/A,0.64,0.424 Å,0.427 Å,2.5 eV,0.0 eV
+mp-1018094,BaGaSnH,No,P3m1,P-6m2,P-6m2,101.0 eV/atom,N/A,N/A,0.41,0.485 Å,0.484 Å,0.2 eV,0.0 eV
+mp-570485,SrAlSiH,No,P3m1,P-6m2,P-6m2,56.0 eV/atom,N/A,N/A,0.87,0.534 Å,0.534 Å,0.6 eV,0.0 eV
+mp-1207108,BaAlGeH,No,P3m1,P-6m2,P-6m2,91.0 eV/atom,N/A,N/A,0.97,0.54 Å,0.54 Å,0.9 eV,0.0 eV
+mp-978852,SrGaSnH,Yes,P3m1,P-6m2,P-6m2,106.0 eV/atom,N/A,N/A,0.61,0.521 Å,0.519 Å,0.6 eV,0.0 eV
+mp-571093,BaAlSiH,No,P3m1,P-6m2,P-6m2,88.0 eV/atom,N/A,N/A,0.88,0.508 Å,0.498 Å,0.8 eV,0.0 eV
+mp-9813,WS2,No,R3m,C2/m,R-3mH,"1,049.0 eV/atom",N/A,N/A,0.15,0.921 Å,0.926 Å,1.6 eV,0.0 eV
+mp-23162,ZrCl2,No,R3m,C2/m,R-3mH,371.0 eV/atom,N/A,N/A,0.68,0.986 Å,0.993 Å,0.9 eV,0.0 eV

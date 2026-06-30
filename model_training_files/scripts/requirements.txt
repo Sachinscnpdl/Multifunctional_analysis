@@ -1,0 +1,10 @@
+numpy
+pandas
+joblib
+scikit-learn>=1.8,<1.9
+lightgbm
+xgboost
+catboost
+pymatgen
+matminer
+torch

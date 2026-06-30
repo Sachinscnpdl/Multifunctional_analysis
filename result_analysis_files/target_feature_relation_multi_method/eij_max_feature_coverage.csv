@@ -1,0 +1,369 @@
+feature,feature_group,missing_rate,available_n,n_unique,std,drop_constant,drop_high_missing
+0-norm,general_numeric_descriptor,0.0,3322,6,0.7997627264050364,False,False
+10-norm,general_numeric_descriptor,0.0,3322,367,0.10140653770510558,False,False
+2-norm,general_numeric_descriptor,0.0,3322,307,0.06488411139618377,False,False
+3-norm,general_numeric_descriptor,0.0,3322,361,0.07985551024030828,False,False
+5-norm,general_numeric_descriptor,0.0,3322,372,0.09249324740269703,False,False
+7-norm,general_numeric_descriptor,0.0,3322,372,0.09773751616255281,False,False
+Ac,general_numeric_descriptor,0.0,3322,3,0.010424620335156452,False,False
+Ag,element_fraction,0.0,3322,24,0.06391363590485837,False,False
+Al,element_fraction,0.0,3322,36,0.05448373511041682,False,False
+As,element_fraction,0.0,3322,27,0.05952810822994836,False,False
+Au,element_fraction,0.0,3322,8,0.021978269830938008,False,False
+B,element_fraction,0.0,3322,37,0.055486678721629344,False,False
+Ba,element_fraction,0.0,3322,33,0.043760944894493795,False,False
+Be,element_fraction,0.0,3322,25,0.035461587391618775,False,False
+Bi,element_fraction,0.0,3322,19,0.034383209353874934,False,False
+Br,element_fraction,0.0,3322,32,0.06719286316528476,False,False
+C,element_fraction,0.0,3322,36,0.058141002268442626,False,False
+Ca,element_fraction,0.0,3322,35,0.04516793115706654,False,False
+Cd,element_fraction,0.0,3322,18,0.04319961624477411,False,False
+Ce,element_fraction,0.0,3322,6,0.008334043391562792,False,False
+Cl,element_fraction,0.0,3322,48,0.08822119603463555,False,False
+Co,element_fraction,0.0,3322,24,0.027538352737743278,False,False
+Cr,element_fraction,0.0,3322,23,0.030648301828808625,False,False
+Cs,element_fraction,0.0,3322,28,0.04018905993859931,False,False
+Cu,element_fraction,0.0,3322,32,0.059823364524656406,False,False
+Dy,element_fraction,0.0,3322,10,0.016168340953256442,False,False
+Er,element_fraction,0.0,3322,14,0.018023364791061675,False,False
+Eu,element_fraction,0.0,3322,3,0.006777807653833955,False,False
+F,element_fraction,0.0,3322,65,0.1622097579962854,False,False
+Fe,element_fraction,0.0,3322,33,0.04095631114836985,False,False
+Ga,element_fraction,0.0,3322,33,0.055897492253987525,False,False
+Gd,element_fraction,0.0,3322,2,0.007009414513504371,False,False
+Ge,element_fraction,0.0,3322,36,0.0541576350264798,False,False
+H,element_fraction,0.0,3322,74,0.1402879030664709,False,False
+Hf,element_fraction,0.0,3322,14,0.022693424768192808,False,False
+Hg,element_fraction,0.0,3322,18,0.03989984364406202,False,False
+Ho,element_fraction,0.0,3322,8,0.019415707292257254,False,False
+I,element_fraction,0.0,3322,29,0.08179212344895466,False,False
+In,element_fraction,0.0,3322,19,0.03829063804105116,False,False
+Ir,element_fraction,0.0,3322,7,0.021654380061588645,False,False
+K,element_fraction,0.0,3322,42,0.06483849913877941,False,False
+La,element_fraction,0.0,3322,23,0.02815024138531787,False,False
+Li,element_fraction,0.0,3322,62,0.10909475409717094,False,False
+Lu,element_fraction,0.0,3322,6,0.011926682187984825,False,False
+MagpieData avg_dev AtomicWeight,magpie_element_statistics,0.0,3322,2811,18.188803366178025,False,False
+MagpieData avg_dev Column,magpie_element_statistics,0.0,3322,885,2.0832934146832516,False,False
+MagpieData avg_dev CovalentRadius,magpie_element_statistics,0.0,3322,2110,14.52393391301375,False,False
+MagpieData avg_dev Electronegativity,magpie_element_statistics,0.0,3322,2457,0.28898621265928315,False,False
+MagpieData avg_dev GSbandgap,magpie_element_statistics,0.0,3322,851,1.0441489447867722,False,False
+MagpieData avg_dev GSmagmom,magpie_element_statistics,0.0,3322,193,0.14204691465803954,False,False
+MagpieData avg_dev GSvolume_pa,magpie_element_statistics,0.0,3322,2811,7.262554743144895,False,False
+MagpieData avg_dev MeltingT,magpie_element_statistics,0.0,3322,2810,320.58020776070896,False,False
+MagpieData avg_dev MendeleevNumber,magpie_element_statistics,0.0,3322,2044,11.900784978421743,False,False
+MagpieData avg_dev NUnfilled,magpie_element_statistics,0.0,3322,711,0.6976530910611802,False,False
+MagpieData avg_dev NValence,magpie_element_statistics,0.0,3322,1055,1.9571114879381986,False,False
+MagpieData avg_dev NdUnfilled,magpie_element_statistics,0.0,3322,326,1.0086615021225003,False,False
+MagpieData avg_dev NdValence,magpie_element_statistics,0.0,3322,508,1.6761956962454232,False,False
+MagpieData avg_dev NfUnfilled,magpie_element_statistics,0.0,3322,105,0.5939909602856248,False,False
+MagpieData avg_dev NfValence,magpie_element_statistics,0.0,3322,166,1.7641808771164926,False,False
+MagpieData avg_dev NpUnfilled,magpie_element_statistics,0.0,3322,458,0.3359658778276526,False,False
+MagpieData avg_dev NpValence,magpie_element_statistics,0.0,3322,469,0.49189079362701277,False,False
+MagpieData avg_dev NsUnfilled,magpie_element_statistics,0.0,3322,109,0.19876981455704262,False,False
+MagpieData avg_dev NsValence,magpie_element_statistics,0.0,3322,107,0.20118407892170115,False,False
+MagpieData avg_dev Number,magpie_element_statistics,0.0,3322,1805,6.972443705129124,False,False
+MagpieData avg_dev Row,magpie_element_statistics,0.0,3322,579,0.4162795778638372,False,False
+MagpieData avg_dev SpaceGroupNumber,magpie_element_statistics,0.0,3322,1532,29.272968888345883,False,False
+MagpieData maximum AtomicWeight,magpie_element_statistics,0.0,3322,76,56.02036190286411,False,False
+MagpieData maximum Column,magpie_element_statistics,0.0,3322,13,0.8697016207777035,False,False
+MagpieData maximum CovalentRadius,magpie_element_statistics,0.0,3322,53,36.68464141907954,False,False
+MagpieData maximum Electronegativity,magpie_element_statistics,0.0,3322,25,0.5320323904759718,False,False
+MagpieData maximum GSbandgap,magpie_element_statistics,0.0,3322,16,2.6055973887842367,False,False
+MagpieData maximum GSmagmom,magpie_element_statistics,0.0,3322,8,0.5022836204151931,False,False
+MagpieData maximum GSvolume_pa,magpie_element_statistics,0.0,3322,73,23.572804187210934,False,False
+MagpieData maximum MeltingT,magpie_element_statistics,0.0,3322,78,968.1157405298402,False,False
+MagpieData maximum MendeleevNumber,magpie_element_statistics,0.0,3322,24,3.7168639452087864,False,False
+MagpieData maximum NUnfilled,magpie_element_statistics,0.0,3322,15,2.3014373961991654,False,False
+MagpieData maximum NValence,magpie_element_statistics,0.0,3322,28,6.493515145242112,False,False
+MagpieData maximum NdUnfilled,magpie_element_statistics,0.0,3322,10,3.1658813363791,False,False
+MagpieData maximum NdValence,magpie_element_statistics,0.0,3322,11,4.175495715288012,False,False
+MagpieData maximum NfUnfilled,magpie_element_statistics,0.0,3322,11,1.6794359122722304,False,False
+MagpieData maximum NfValence,magpie_element_statistics,0.0,3322,12,5.280191995518692,False,False
+MagpieData maximum NpUnfilled,magpie_element_statistics,0.0,3322,6,1.2045953346354972,False,False
+MagpieData maximum NpValence,magpie_element_statistics,0.0,3322,7,0.7147535582494077,False,False
+MagpieData maximum NsUnfilled,magpie_element_statistics,0.0,3322,2,0.48805443664129783,False,False
+MagpieData maximum NsValence,magpie_element_statistics,0.0,3322,2,0.01735002823719393,False,False
+MagpieData maximum Number,magpie_element_statistics,0.0,3322,76,21.389323256496787,False,False
+MagpieData maximum Row,magpie_element_statistics,0.0,3322,6,1.100755285656962,False,False
+MagpieData maximum SpaceGroupNumber,magpie_element_statistics,0.0,3322,14,27.409037518774007,False,False
+MagpieData mean AtomicWeight,magpie_element_statistics,0.0,3322,2817,30.651200080740086,False,False
+MagpieData mean Column,magpie_element_statistics,0.0,3322,504,2.6012134576842794,False,False
+MagpieData mean CovalentRadius,magpie_element_statistics,0.0,3322,1827,25.357426079171976,False,False
+MagpieData mean Electronegativity,magpie_element_statistics,0.0,3322,2130,0.4277497636304803,False,False
+MagpieData mean GSbandgap,magpie_element_statistics,0.0,3322,892,1.3930837476507534,False,False
+MagpieData mean GSmagmom,magpie_element_statistics,0.0,3322,179,0.09669718537577165,False,False
+MagpieData mean GSvolume_pa,magpie_element_statistics,0.0,3322,2814,9.128153047839923,False,False
+MagpieData mean MeltingT,magpie_element_statistics,0.0,3322,2814,369.1185151898453,False,False
+MagpieData mean MendeleevNumber,magpie_element_statistics,0.0,3322,1405,12.433614013267075,False,False
+MagpieData mean NUnfilled,magpie_element_statistics,0.0,3322,321,0.9010463039379749,False,False
+MagpieData mean NValence,magpie_element_statistics,0.0,3322,602,3.453676715533364,False,False
+MagpieData mean NdUnfilled,magpie_element_statistics,0.0,3322,207,0.7606705732898248,False,False
+MagpieData mean NdValence,magpie_element_statistics,0.0,3322,342,2.7420382070512392,False,False
+MagpieData mean NfUnfilled,magpie_element_statistics,0.0,3322,83,0.4249011502406534,False,False
+MagpieData mean NfValence,magpie_element_statistics,0.0,3322,128,1.3826879953504323,False,False
+MagpieData mean NpUnfilled,magpie_element_statistics,0.0,3322,269,0.7337011244874853,False,False
+MagpieData mean NpValence,magpie_element_statistics,0.0,3322,300,0.774049867561733,False,False
+MagpieData mean NsUnfilled,magpie_element_statistics,0.0,3322,111,0.19761052016733863,False,False
+MagpieData mean NsValence,magpie_element_statistics,0.0,3322,111,0.1991843502202617,False,False
+MagpieData mean Number,magpie_element_statistics,0.0,3322,1170,12.4333191190622,False,False
+MagpieData mean Row,magpie_element_statistics,0.0,3322,366,0.8791818551430803,False,False
+MagpieData mean SpaceGroupNumber,magpie_element_statistics,0.0,3322,1448,45.04860892441485,False,False
+MagpieData minimum AtomicWeight,magpie_element_statistics,0.0,3322,49,22.65008470931331,False,False
+MagpieData minimum Column,magpie_element_statistics,0.0,3322,17,4.699880499177348,False,False
+MagpieData minimum CovalentRadius,magpie_element_statistics,0.0,3322,24,28.309719770239624,False,False
+MagpieData minimum Electronegativity,magpie_element_statistics,0.0,3322,64,0.47907411024292135,False,False
+MagpieData minimum GSbandgap,magpie_element_statistics,0.0,3322,14,0.43820401653840596,False,False
+MagpieData minimum GSvolume_pa,magpie_element_statistics,0.0,3322,56,5.343788615604024,False,False
+MagpieData minimum MeltingT,magpie_element_statistics,0.0,3322,35,236.126766746277,False,False
+MagpieData minimum MendeleevNumber,magpie_element_statistics,0.0,3322,75,31.312954692586626,False,False
+MagpieData minimum NUnfilled,magpie_element_statistics,0.0,3322,6,0.7954944692018421,False,False
+MagpieData minimum NValence,magpie_element_statistics,0.0,3322,18,3.0309460741298877,False,False
+MagpieData minimum NdValence,magpie_element_statistics,0.0,3322,11,2.0316926428609854,False,False
+MagpieData minimum NfValence,magpie_element_statistics,0.0,3322,2,0.24290039532071514,False,False
+MagpieData minimum NpUnfilled,magpie_element_statistics,0.0,3322,5,0.6648349636000694,False,False
+MagpieData minimum NpValence,magpie_element_statistics,0.0,3322,6,0.7137218603270227,False,False
+MagpieData minimum NsUnfilled,magpie_element_statistics,0.0,3322,2,0.01735002823719393,False,False
+MagpieData minimum NsValence,magpie_element_statistics,0.0,3322,3,0.4939694032875153,False,False
+MagpieData minimum Number,magpie_element_statistics,0.0,3322,49,9.828264175955322,False,False
+MagpieData minimum Row,magpie_element_statistics,0.0,3322,6,0.8804351237097313,False,False
+MagpieData minimum SpaceGroupNumber,magpie_element_statistics,0.0,3322,13,55.941837704500415,False,False
+MagpieData mode AtomicWeight,magpie_element_statistics,0.0,3322,53,30.577225199306064,False,False
+MagpieData mode Column,magpie_element_statistics,0.0,3322,17,5.608921339547349,False,False
+MagpieData mode CovalentRadius,magpie_element_statistics,0.0,3322,36,31.695178168216408,False,False
+MagpieData mode Electronegativity,magpie_element_statistics,0.0,3322,58,0.8704254345472443,False,False
+MagpieData mode GSbandgap,magpie_element_statistics,0.0,3322,15,2.033766628074316,False,False
+MagpieData mode GSmagmom,magpie_element_statistics,0.0,3322,3,4.061490935312531e-07,False,False
+MagpieData mode GSvolume_pa,magpie_element_statistics,0.0,3322,57,9.97398640654703,False,False
+MagpieData mode MeltingT,magpie_element_statistics,0.0,3322,44,308.6482825348148,False,False
+MagpieData mode MendeleevNumber,magpie_element_statistics,0.0,3322,70,25.37388761288874,False,False
+MagpieData mode NUnfilled,magpie_element_statistics,0.0,3322,9,0.7519830742389783,False,False
+MagpieData mode NValence,magpie_element_statistics,0.0,3322,21,4.019516072646643,False,False
+MagpieData mode NdUnfilled,magpie_element_statistics,0.0,3322,4,0.2875894191777998,False,False
+MagpieData mode NdValence,magpie_element_statistics,0.0,3322,11,3.285196501601141,False,False
+MagpieData mode NfValence,magpie_element_statistics,0.0,3322,2,0.8043956563295241,False,False
+MagpieData mode NpUnfilled,magpie_element_statistics,0.0,3322,6,0.9597837642408819,False,False
+MagpieData mode NpValence,magpie_element_statistics,0.0,3322,6,1.753912631480889,False,False
+MagpieData mode NsUnfilled,magpie_element_statistics,0.0,3322,2,0.2742206272042045,False,False
+MagpieData mode NsValence,magpie_element_statistics,0.0,3322,3,0.3823650774298164,False,False
+MagpieData mode Number,magpie_element_statistics,0.0,3322,53,12.580424723843967,False,False
+MagpieData mode Row,magpie_element_statistics,0.0,3322,6,0.9879927994000276,False,False
+MagpieData mode SpaceGroupNumber,magpie_element_statistics,0.0,3322,14,71.9701393266705,False,False
+MagpieData range AtomicWeight,magpie_element_statistics,0.0,3322,785,52.51944177231292,False,False
+MagpieData range Column,magpie_element_statistics,0.0,3322,18,4.747204226526371,False,False
+MagpieData range CovalentRadius,magpie_element_statistics,0.0,3322,161,42.976996826783825,False,False
+MagpieData range Electronegativity,magpie_element_statistics,0.0,3322,324,0.7356254929680652,False,False
+MagpieData range GSbandgap,magpie_element_statistics,0.0,3322,63,2.5493804101808863,False,False
+MagpieData range GSmagmom,magpie_element_statistics,0.0,3322,8,0.5022836204151931,False,False
+MagpieData range GSvolume_pa,magpie_element_statistics,0.0,3322,706,23.211448951171246,False,False
+MagpieData range MeltingT,magpie_element_statistics,0.0,3322,673,995.7100934294946,False,False
+MagpieData range MendeleevNumber,magpie_element_statistics,0.0,3322,97,31.23211429122878,False,False
+MagpieData range NUnfilled,magpie_element_statistics,0.0,3322,17,2.2567726874470675,False,False
+MagpieData range NValence,magpie_element_statistics,0.0,3322,29,6.075958467347792,False,False
+MagpieData range NdUnfilled,magpie_element_statistics,0.0,3322,10,3.1658813363791,False,False
+MagpieData range NdValence,magpie_element_statistics,0.0,3322,11,4.234665522128773,False,False
+MagpieData range NfUnfilled,magpie_element_statistics,0.0,3322,11,1.6794359122722304,False,False
+MagpieData range NfValence,magpie_element_statistics,0.0,3322,12,5.27666371875272,False,False
+MagpieData range NpUnfilled,magpie_element_statistics,0.0,3322,6,1.2056558908484616,False,False
+MagpieData range NpValence,magpie_element_statistics,0.0,3322,7,0.9740161902065758,False,False
+MagpieData range NsUnfilled,magpie_element_statistics,0.0,3322,2,0.4881215705083829,False,False
+MagpieData range NsValence,magpie_element_statistics,0.0,3322,3,0.49403958630479966,False,False
+MagpieData range Number,magpie_element_statistics,0.0,3322,86,20.02543805446639,False,False
+MagpieData range Row,magpie_element_statistics,0.0,3322,7,1.1620522392695614,False,False
+MagpieData range SpaceGroupNumber,magpie_element_statistics,0.0,3322,78,61.456216646295445,False,False
+Mg,element_fraction,0.0,3322,26,0.04307503819803713,False,False
+Mn,element_fraction,0.0,3322,43,0.04076608050644425,False,False
+Mo,element_fraction,0.0,3322,15,0.023065720360852766,False,False
+N,element_fraction,0.0,3322,63,0.1214073726831795,False,False
+Na,element_fraction,0.0,3322,48,0.08074976706424658,False,False
+Nb,element_fraction,0.0,3322,33,0.03212973974191722,False,False
+Nd,element_fraction,0.0,3322,14,0.02204204676865829,False,False
+Ni,element_fraction,0.0,3322,18,0.029721248697903577,False,False
+O,element_fraction,0.0,3322,113,0.2789814086503059,False,False
+Os,element_fraction,0.0,3322,8,0.014142529373989928,False,False
+P,element_fraction,0.0,3322,55,0.08824933034076507,False,False
+Pb,element_fraction,0.0,3322,20,0.03016540521829024,False,False
+Pd,element_fraction,0.0,3322,5,0.016675074500009372,False,False
+Pr,element_fraction,0.0,3322,16,0.023292900723006636,False,False
+Pt,element_fraction,0.0,3322,8,0.02704659460869336,False,False
+Rb,element_fraction,0.0,3322,29,0.048203674861053945,False,False
+Re,element_fraction,0.0,3322,15,0.014039774196263713,False,False
+Rh,element_fraction,0.0,3322,5,0.019025752717140017,False,False
+Ru,element_fraction,0.0,3322,8,0.01681803680119145,False,False
+S,element_fraction,0.0,3322,55,0.16101836147779577,False,False
+Sb,element_fraction,0.0,3322,31,0.055373023585772514,False,False
+Sc,element_fraction,0.0,3322,13,0.025171819533520358,False,False
+Se,element_fraction,0.0,3322,43,0.12735678573142623,False,False
+Si,element_fraction,0.0,3322,52,0.07887232698432144,False,False
+Sm,element_fraction,0.0,3322,13,0.023441789462166348,False,False
+Sn,element_fraction,0.0,3322,27,0.046722313847925113,False,False
+Sr,element_fraction,0.0,3322,34,0.039823276001118194,False,False
+Ta,element_fraction,0.0,3322,22,0.026068801635472368,False,False
+Tb,element_fraction,0.0,3322,10,0.016506838312844115,False,False
+Tc,element_fraction,0.0,3322,2,0.003470005647438786,False,False
+Te,element_fraction,0.0,3322,43,0.09216535152838562,False,False
+Th,general_numeric_descriptor,0.0,3322,5,0.014483499419457136,False,False
+Ti,element_fraction,0.0,3322,28,0.029550963652228736,False,False
+Tl,element_fraction,0.0,3322,18,0.034666680609488396,False,False
+Tm,element_fraction,0.0,3322,13,0.017461758808666003,False,False
+U,general_numeric_descriptor,0.0,3322,5,0.004936481021409591,False,False
+V,element_fraction,0.0,3322,31,0.035583908943421214,False,False
+W,element_fraction,0.0,3322,19,0.026764469294215793,False,False
+Xe,element_fraction,0.0,3322,2,0.00192778091524377,False,False
+Y,element_fraction,0.0,3322,25,0.030410065541554454,False,False
+Zn,element_fraction,0.0,3322,29,0.058224968648587866,False,False
+Zr,element_fraction,0.0,3322,20,0.02978637719318054,False,False
+alkali_frac,domain_formula_descriptor,0.0,3322,80,0.14615395452942173,False,False
+alkaline_frac,domain_formula_descriptor,0.0,3322,58,0.08992222975531623,False,False
+atomic_fraction_entropy,domain_formula_descriptor,0.0,3322,388,0.20315598902531304,False,False
+avg d valence electrons,domain_formula_descriptor,0.0,3322,342,2.7420382070512392,False,False
+avg f valence electrons,domain_formula_descriptor,0.0,3322,128,1.3826879953504323,False,False
+avg ionic char,general_numeric_descriptor,0.0,3322,2713,0.05403782002579468,False,False
+avg p valence electrons,domain_formula_descriptor,0.0,3322,300,0.774049867561733,False,False
+avg s valence electrons,domain_formula_descriptor,0.0,3322,111,0.1991843502202617,False,False
+band center,domain_formula_descriptor,0.0,3322,2816,0.9950226762128975,False,False
+chalcogen_frac,domain_formula_descriptor,0.0,3322,140,0.2567204041410675,False,False
+chalcogen_tm_interaction,chemistry_interaction,0.0,3322,206,0.06699182747820824,False,False
+compound possible,general_numeric_descriptor,0.0,3322,2,0.401766129919882,False,False
+d0_cation_fraction,polar_chemistry_descriptor,0.0,3322,63,0.07685075792676477,False,False
+d0_lone_pair_interaction,chemistry_interaction,0.0,3322,44,0.0159218086135935,False,False
+driver_high_eij_score,physics_driver_score,0.0,3322,344,0.4088831552840826,False,False
+driver_high_eps_ionic_score,physics_driver_score,0.0,3322,342,0.5053280520359617,False,False
+driver_high_polar_bandgap_score,physics_driver_score,0.0,3322,709,2.6519749652670583,False,False
+driver_high_polarization_score,physics_driver_score,0.0,3322,641,1.4074224562867865,False,False
+driver_ionic_softness_score,physics_driver_score,0.0,3322,1519,0.5305737726448516,False,False
+driver_polar_softness_score,physics_driver_score,0.0,3322,1014,0.6082806324893903,False,False
+fluoride_fraction,domain_formula_descriptor,0.0,3322,65,0.1622097579962854,False,False
+fluoride_light_widegap_interaction,chemistry_interaction,0.0,3322,139,0.1266040171937944,False,False
+frac d valence electrons,domain_formula_descriptor,0.0,3322,686,0.21688558460533178,False,False
+frac f valence electrons,domain_formula_descriptor,0.0,3322,246,0.11657213811172012,False,False
+frac p valence electrons,domain_formula_descriptor,0.0,3322,837,0.15530479923929383,False,False
+frac s valence electrons,domain_formula_descriptor,0.0,3322,738,0.11691210372853458,False,False
+group14_frac,domain_formula_descriptor,0.0,3322,70,0.12248134488962956,False,False
+halide_alkali_interaction,chemistry_interaction,0.0,3322,86,0.03086693463182108,False,False
+halide_fraction,domain_formula_descriptor,0.0,3322,88,0.20567635418514643,False,False
+halide_heavy_interaction,chemistry_interaction,0.0,3322,104,0.08011483432256412,False,False
+halogen_frac,domain_formula_descriptor,0.0,3322,88,0.20567635418514643,False,False
+has_alkali,general_numeric_descriptor,0.0,3322,2,0.4894234232084744,False,False
+has_alkaline,general_numeric_descriptor,0.0,3322,2,0.37549350650783836,False,False
+has_chalcogen,domain_formula_descriptor,0.0,3322,2,0.4191332918334248,False,False
+has_d0_cation,polar_chemistry_descriptor,0.0,3322,2,0.3899184992761775,False,False
+has_fluoride,general_numeric_descriptor,0.0,3322,2,0.3062850874631624,False,False
+has_group14,general_numeric_descriptor,0.0,3322,2,0.440703020987241,False,False
+has_halogen,domain_formula_descriptor,0.0,3322,2,0.401766129919882,False,False
+has_heavy_polarizable,polar_chemistry_descriptor,0.0,3322,2,0.48609522350115864,False,False
+has_lanthanide,general_numeric_descriptor,0.0,3322,2,0.25843507790873005,False,False
+has_light_wide_gap_chemistry,general_numeric_descriptor,0.0,3322,2,0.4652501765955973,False,False
+has_lone_pair_cation,polar_chemistry_descriptor,0.0,3322,2,0.43940287070722855,False,False
+has_nitride,general_numeric_descriptor,0.0,3322,2,0.31427559313128756,False,False
+has_oxide,general_numeric_descriptor,0.0,3322,2,0.49570956958833556,False,False
+has_pnictogen,domain_formula_descriptor,0.0,3322,2,0.472702653256043,False,False
+has_selenide,domain_formula_descriptor,0.0,3322,2,0.2691024592107402,False,False
+has_sulfide,general_numeric_descriptor,0.0,3322,2,0.3429066550784854,False,False
+has_telluride,general_numeric_descriptor,0.0,3322,2,0.23509694975525444,False,False
+has_transition,general_numeric_descriptor,0.0,3322,2,0.497162955903081,False,False
+heavy_polarizable_fraction,polar_chemistry_descriptor,0.0,3322,92,0.223669050510975,False,False
+ionic_character_proxy,general_numeric_descriptor,0.0,3322,309,0.2643180678522642,False,False
+is_binary,general_numeric_descriptor,0.0,3322,2,0.33640043051949364,False,False
+is_quaternary_or_more,general_numeric_descriptor,0.0,3322,2,0.4814578650654019,False,False
+is_ternary,general_numeric_descriptor,0.0,3322,2,0.5000708320347615,False,False
+lanthanide_frac,domain_formula_descriptor,0.0,3322,32,0.06329463372214958,False,False
+light_wide_gap_fraction,domain_formula_descriptor,0.0,3322,170,0.33422308013690144,False,False
+log10_predicted_eps_electronic_avg,predicted_dielectric_prior,0.0,3322,2817,0.2641670833871158,False,False
+log10_predicted_eps_ionic_avg,predicted_dielectric_prior,0.0,3322,2816,0.5519733729963041,False,False
+log10_predicted_eps_total_avg,predicted_dielectric_prior,0.0,3322,2817,0.2871306155698815,False,False
+lone_pair_cation_fraction,polar_chemistry_descriptor,0.0,3322,76,0.17835779086411535,False,False
+max ionic char,general_numeric_descriptor,0.0,3322,309,0.26164530187993407,False,False
+max_abs_oxidation_state,domain_formula_descriptor,0.0,3322,7,1.3039797073885715,False,False
+max_atomic_fraction,domain_formula_descriptor,0.0,3322,99,0.10912951434825603,False,False
+max_en,domain_formula_descriptor,0.0,3322,25,0.5320323904759718,False,False
+mean_abs_oxidation_state,domain_formula_descriptor,0.0,3322,133,0.559317651656774,False,False
+mean_en,domain_formula_descriptor,0.0,3322,993,0.3617859943036602,False,False
+min_atomic_fraction,domain_formula_descriptor,0.0,3322,76,0.12108148147445424,False,False
+min_en,domain_formula_descriptor,0.0,3322,62,0.4932126389037511,False,False
+n_unique_elements,domain_formula_descriptor,0.0,3322,6,0.7997627264050364,False,False
+nitride_d0_interaction,chemistry_interaction,0.0,3322,24,0.01340480160703754,False,False
+nitride_fraction,domain_formula_descriptor,0.0,3322,63,0.1214073726831795,False,False
+nitride_lone_pair_interaction,chemistry_interaction,0.0,3322,20,0.006365366602747416,False,False
+nitride_tm_interaction,chemistry_interaction,0.0,3322,52,0.021860750399857784,False,False
+oxide_d0_interaction,chemistry_interaction,0.0,3322,111,0.03346512643270466,False,False
+oxide_fraction,domain_formula_descriptor,0.0,3322,113,0.2789814086503059,False,False
+oxide_lone_pair_interaction,chemistry_interaction,0.0,3322,87,0.032111420838200296,False,False
+oxide_tm_interaction,chemistry_interaction,0.0,3322,180,0.05259189156986045,False,False
+perovskite_like,general_numeric_descriptor,0.0,3322,2,0.4372535863573495,False,False
+pnictogen_frac,domain_formula_descriptor,0.0,3322,93,0.16233198390894002,False,False
+predicted_dielectric_elec_frac,predicted_dielectric_prior,0.0,3322,2817,0.2069810915453614,False,False
+predicted_dielectric_ionic_frac,predicted_dielectric_prior,0.0,3322,2816,0.1736742005784572,False,False
+predicted_dielectric_ionic_to_elec,predicted_dielectric_prior,0.0,3322,2816,1.7540580768656389,False,False
+predicted_eps_electronic_avg,predicted_dielectric_prior,0.0,3322,2817,5.4443373415372305,False,False
+predicted_eps_ionic_avg,predicted_dielectric_prior,0.0,3322,2816,8.592961769418409,False,False
+predicted_eps_total_avg,predicted_dielectric_prior,0.0,3322,2817,12.090806136221707,False,False
+predicted_eps_total_avg_component_sum,predicted_dielectric_prior,0.0,3322,2817,10.717898742927293,False,False
+predicted_eps_total_avg_direct,predicted_dielectric_prior,0.0,3322,2817,13.841309530511815,False,False
+range_abs_oxidation_state,domain_formula_descriptor,0.0,3322,8,1.4442527543809982,False,False
+range_en,domain_formula_descriptor,0.0,3322,326,0.7446167391530905,False,False
+selenide_fraction,domain_formula_descriptor,0.0,3322,43,0.12735678573142623,False,False
+std_abs_oxidation_state,domain_formula_descriptor,0.0,3322,353,0.441158685178908,False,False
+std_en,domain_formula_descriptor,0.0,3322,2180,0.2890577722707902,False,False
+stoich_l2_norm,domain_formula_descriptor,0.0,3322,307,0.06488411139618377,False,False
+sulfide_fraction,domain_formula_descriptor,0.0,3322,55,0.16101836147779577,False,False
+telluride_fraction,domain_formula_descriptor,0.0,3322,43,0.09216535152838562,False,False
+total_atoms_formula,general_numeric_descriptor,0.0,3322,43,5.675763449833477,False,False
+transition metal fraction,domain_formula_descriptor,0.0,3322,80,0.13152470751817233,False,False
+transition_frac,domain_formula_descriptor,0.0,3322,87,0.15404210555036624,False,False
+weighted_mean_en,domain_formula_descriptor,0.0,3322,2164,0.4313528075787079,False,False
+HOMO_energy,domain_formula_descriptor,0.00030102347983142685,3321,80,0.05961777440221116,False,False
+LUMO_energy,domain_formula_descriptor,0.00030102347983142685,3321,99,0.06517276682331964,False,False
+gap_AO,electronic_structure_proxy,0.00030102347983142685,3321,331,0.057129677306093356,False,False
+cv_ionic_radius,domain_formula_descriptor,0.0006020469596628537,3320,1799,0.17193048942359557,False,False
+mean_ionic_radius,domain_formula_descriptor,0.0006020469596628537,3320,977,0.30539086393449677,False,False
+radius_ratio_min_max,general_numeric_descriptor,0.0006020469596628537,3320,495,0.22521370408519795,False,False
+range_ionic_radius,domain_formula_descriptor,0.0006020469596628537,3320,315,0.4201018849416286,False,False
+std_ionic_radius,domain_formula_descriptor,0.0006020469596628537,3320,1661,0.18145835098921295,False,False
+weighted_mean_ionic_radius,domain_formula_descriptor,0.0006020469596628537,3320,1957,0.2904275526038906,False,False
+predicted_ferro_log10_polarization_plus1,predicted_ferroelectric_prior,0.9072847682119205,308,308,0.40796456598982295,False,True
+predicted_ferro_polar_bandgap_eV,predicted_ferroelectric_prior,0.9072847682119205,308,305,1.4708359845551648,False,True
+predicted_ferro_polarization_uC_cm2,predicted_ferroelectric_prior,0.9072847682119205,308,308,36.9578180244456,False,True
+Am,general_numeric_descriptor,0.0,3322,1,0.0,True,False
+Ar,element_fraction,0.0,3322,1,0.0,True,False
+At,general_numeric_descriptor,0.0,3322,1,0.0,True,False
+Bh,general_numeric_descriptor,0.0,3322,1,0.0,True,False
+Bk,general_numeric_descriptor,0.0,3322,1,0.0,True,False
+Cf,general_numeric_descriptor,0.0,3322,1,0.0,True,False
+Cm,general_numeric_descriptor,0.0,3322,1,0.0,True,False
+Cn,general_numeric_descriptor,0.0,3322,1,0.0,True,False
+Db,general_numeric_descriptor,0.0,3322,1,0.0,True,False
+Ds,general_numeric_descriptor,0.0,3322,1,0.0,True,False
+Es,general_numeric_descriptor,0.0,3322,1,0.0,True,False
+Fl,general_numeric_descriptor,0.0,3322,1,0.0,True,False
+Fm,general_numeric_descriptor,0.0,3322,1,0.0,True,False
+Fr,general_numeric_descriptor,0.0,3322,1,0.0,True,False
+He,element_fraction,0.0,3322,1,0.0,True,False
+Hs,general_numeric_descriptor,0.0,3322,1,0.0,True,False
+Kr,element_fraction,0.0,3322,1,0.0,True,False
+Lr,general_numeric_descriptor,0.0,3322,1,0.0,True,False
+Lv,general_numeric_descriptor,0.0,3322,1,0.0,True,False
+MagpieData minimum GSmagmom,magpie_element_statistics,0.0,3322,1,0.0,True,False
+MagpieData minimum NdUnfilled,magpie_element_statistics,0.0,3322,1,0.0,True,False
+MagpieData minimum NfUnfilled,magpie_element_statistics,0.0,3322,1,0.0,True,False
+MagpieData mode NfUnfilled,magpie_element_statistics,0.0,3322,1,0.0,True,False
+Mc,general_numeric_descriptor,0.0,3322,1,0.0,True,False
+Md,general_numeric_descriptor,0.0,3322,1,0.0,True,False
+Mt,general_numeric_descriptor,0.0,3322,1,0.0,True,False
+Ne,element_fraction,0.0,3322,1,0.0,True,False
+Nh,general_numeric_descriptor,0.0,3322,1,0.0,True,False
+No,general_numeric_descriptor,0.0,3322,1,0.0,True,False
+Np,general_numeric_descriptor,0.0,3322,1,0.0,True,False
+Og,general_numeric_descriptor,0.0,3322,1,0.0,True,False
+Pa,general_numeric_descriptor,0.0,3322,1,0.0,True,False
+Pm,general_numeric_descriptor,0.0,3322,1,0.0,True,False
+Po,general_numeric_descriptor,0.0,3322,1,0.0,True,False
+Pu,general_numeric_descriptor,0.0,3322,1,0.0,True,False
+Ra,general_numeric_descriptor,0.0,3322,1,0.0,True,False
+Rf,general_numeric_descriptor,0.0,3322,1,0.0,True,False
+Rg,general_numeric_descriptor,0.0,3322,1,0.0,True,False
+Rn,general_numeric_descriptor,0.0,3322,1,0.0,True,False
+Sg,general_numeric_descriptor,0.0,3322,1,0.0,True,False
+Ts,general_numeric_descriptor,0.0,3322,1,0.0,True,False
+Yb,element_fraction,0.0,3322,1,0.0,True,False
+cohesive energy,domain_formula_descriptor,1.0,0,0,,True,True

@@ -1,0 +1,163 @@
+{
+  "r2_original": 0.8195120288625066,
+  "r2_transformed": 0.8784460454258056,
+  "mae": 0.8787568255339553,
+  "rmse": 2.2268882953412086,
+  "tail_q80_n": 289,
+  "tail_q80_mae": 2.6026737222396825,
+  "tail_q80_rmse": 4.611708596236001,
+  "tail_q80_bias": -1.3149406768774932,
+  "tail_q90_n": 145,
+  "tail_q90_mae": 4.031609386333003,
+  "tail_q90_rmse": 6.328611520526732,
+  "tail_q90_bias": -2.4159795547071843,
+  "tail_q95_n": 73,
+  "tail_q95_mae": 5.685753774633779,
+  "tail_q95_rmse": 8.30967632496888,
+  "tail_q95_bias": -4.329942472992956,
+  "target": "eps_electronic_avg",
+  "prefix": "dielectric_electronic",
+  "n_after_cleaning": 7279,
+  "n_train": 4957,
+  "n_val": 878,
+  "n_test": 1444,
+  "n_features_raw": 681,
+  "n_features_selected_before_reduction": 520,
+  "n_features_final_reduced": 520,
+  "reduction_method_used": "none",
+  "torch_models": 0,
+  "classical_models": [
+    "lgbm_l2",
+    "lgbm_huber",
+    "lgbm_q80",
+    "lgbm_q90",
+    "lgbm_q95",
+    "extra_trees",
+    "extra_trees_deep",
+    "hist_gbr",
+    "xgb_tail",
+    "catboost"
+  ],
+  "ensemble_model_names": [
+    "catboost",
+    "extra_trees",
+    "extra_trees_deep",
+    "hist_gbr",
+    "lgbm_huber",
+    "lgbm_l2",
+    "xgb_tail"
+  ],
+  "ensemble_weights": {
+    "catboost": 0.38159055062184005,
+    "extra_trees": 0.22711032259272576,
+    "extra_trees_deep": -0.04005339487359477,
+    "hist_gbr": -0.24164485214508533,
+    "lgbm_huber": -0.1149233522574995,
+    "lgbm_l2": 0.5492014118100733,
+    "xgb_tail": 0.23586315823763282
+  },
+  "residual_correction_used": false,
+  "piezo_hurdle_meta_features": {
+    "used": false
+  },
+  "piezo_tail_experts": {
+    "used": false
+  },
+  "three_stage_tail_moe": {
+    "used": false,
+    "reason": "removed_in_streamlined_pipeline"
+  },
+  "ordinal_regime_moe": {
+    "used": false
+  },
+  "symmetry_target_priors": {
+    "used": false
+  },
+  "interpretation_bias_priors": {
+    "used": false
+  },
+  "interpretation_bias_weighting": {
+    "used": false
+  },
+  "tail_gate_calibration": {
+    "used": false
+  },
+  "tail_ratio_calibration": {
+    "used": false
+  },
+  "monotone_original_calibration": {
+    "used": false
+  },
+  "model_pruning": {
+    "used": true,
+    "kept": [
+      "catboost",
+      "extra_trees",
+      "extra_trees_deep",
+      "hist_gbr",
+      "lgbm_huber",
+      "lgbm_l2",
+      "xgb_tail"
+    ],
+    "validation": [
+      {
+        "name": "catboost",
+        "mae": 0.05568009930503437,
+        "r2": 0.8662714950525272
+      },
+      {
+        "name": "lgbm_l2",
+        "mae": 0.05705263219159801,
+        "r2": 0.8711816380852984
+      },
+      {
+        "name": "extra_trees",
+        "mae": 0.058736778923759204,
+        "r2": 0.8647456342700692
+      },
+      {
+        "name": "lgbm_huber",
+        "mae": 0.05883714928737964,
+        "r2": 0.8646186072682448
+      },
+      {
+        "name": "extra_trees_deep",
+        "mae": 0.059473554281364124,
+        "r2": 0.8630925311894739
+      },
+      {
+        "name": "xgb_tail",
+        "mae": 0.06112201620887363,
+        "r2": 0.8632051073118563
+      },
+      {
+        "name": "hist_gbr",
+        "mae": 0.0708320869427496,
+        "r2": 0.8323097781212591
+      },
+      {
+        "name": "lgbm_q80",
+        "mae": 0.1312366143175833,
+        "r2": 0.577494001061474
+      },
+      {
+        "name": "lgbm_q90",
+        "mae": 0.17638707378734517,
+        "r2": 0.29349106322446017
+      },
+      {
+        "name": "lgbm_q95",
+        "mae": 0.31241381793478257,
+        "r2": -0.898466544027271
+      }
+    ]
+  },
+  "original_scale_ensemble_selection": {
+    "used": false
+  },
+  "target_transform": "log10",
+  "compression_recommendation": {
+    "used": false,
+    "reason": "disabled_in_streamlined_pipeline"
+  }
+}

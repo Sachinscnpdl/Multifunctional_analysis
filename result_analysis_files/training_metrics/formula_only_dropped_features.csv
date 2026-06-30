@@ -1,0 +1,4 @@
+context,feature,n_before,n_after
+get_numeric_feature_columns,nsites,502,499
+get_numeric_feature_columns,volume,502,499
+get_numeric_feature_columns,density,502,499

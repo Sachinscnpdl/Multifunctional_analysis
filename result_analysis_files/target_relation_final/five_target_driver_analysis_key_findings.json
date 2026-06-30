@@ -1,0 +1,591 @@
+{
+  "analysis": "high-impact summary of FuncGPT robust CySm target-driver analysis",
+  "statistical_guardrails": {
+    "robust_mean": "log1p target values are winsorized at the 5th and 95th percentiles before averaging and inverse transformation",
+    "outlier_detection": "log-space MAD z-score with threshold 3.5",
+    "support_shrinkage": "log robust ratio is shrunk by n/(n+18)",
+    "interpretation_rule": "prefer point groups with support_adjusted_ratio > 1, higher reliability_score, and lower outlier_fraction"
+  },
+  "headline_findings": [
+    "The robust point-group analysis uses log-space winsorized means, MAD-based outlier accounting, and support shrinkage; therefore isolated single-value outliers are not treated as reliable point-group effects.",
+    "The robust skyline figure reports support-adjusted mean ratios: 1\u00d7 is the global robust mean for each property, and values above 1\u00d7 indicate point groups with elevated average magnitude after outlier control.",
+    "The orbit plot should be interpreted as the relation map among targets and CySm, whereas the skyline plot identifies which point groups carry higher robust target magnitudes.",
+    "The summarized JSON is intentionally selective; the detailed JSON stores every point-group, chemical-factor, and relation statistic for traceability."
+  ],
+  "per_target_key_drivers": {
+    "eps_electronic_avg": {
+      "symbol": "$\\epsilon_e$",
+      "full_name": "electronic dielectric",
+      "n": 7331,
+      "global_median": 4.256620896666668,
+      "global_q90": 10.751403363326355,
+      "most_robust_high_mean_point_groups": [
+        {
+          "point_group": "-43m",
+          "n": 284,
+          "support_adjusted_ratio": 1.5887680420366055,
+          "robust_mean": 7.83988101713983,
+          "global_robust_mean": 4.791877479733993,
+          "outlier_fraction": 0.0035211267605633804,
+          "reliability_score": 0.9403973509933775,
+          "ci80_low_ratio": 1.5610933721111302,
+          "ci80_high_ratio": 1.7146625111804232
+        },
+        {
+          "point_group": "m-3",
+          "n": 40,
+          "support_adjusted_ratio": 1.3528985258763147,
+          "robust_mean": 7.427459279941332,
+          "global_robust_mean": 4.791877479733993,
+          "outlier_fraction": 0.05,
+          "reliability_score": 0.6896551724137931,
+          "ci80_low_ratio": 1.4191598252527564,
+          "ci80_high_ratio": 1.6929254742042779
+        },
+        {
+          "point_group": "23",
+          "n": 88,
+          "support_adjusted_ratio": 1.2449075666578902,
+          "robust_mean": 6.2388231456419625,
+          "global_robust_mean": 4.791877479733993,
+          "outlier_fraction": 0.03409090909090909,
+          "reliability_score": 0.8301886792452831,
+          "ci80_low_ratio": 1.2411595683363144,
+          "ci80_high_ratio": 1.36573462166555
+        },
+        {
+          "point_group": "6/mmm",
+          "n": 137,
+          "support_adjusted_ratio": 1.2000575813284222,
+          "robust_mean": 5.8899811326430305,
+          "global_robust_mean": 4.791877479733993,
+          "outlier_fraction": 0.014598540145985401,
+          "reliability_score": 0.8838709677419355,
+          "ci80_low_ratio": 1.1802510884935888,
+          "ci80_high_ratio": 1.2800943682472068
+        },
+        {
+          "point_group": "-42m",
+          "n": 289,
+          "support_adjusted_ratio": 1.1915397523852425,
+          "robust_mean": 5.772375375082632,
+          "global_robust_mean": 4.791877479733993,
+          "outlier_fraction": 0.02422145328719723,
+          "reliability_score": 0.9413680781758957,
+          "ci80_low_ratio": 1.1697775137648847,
+          "ci80_high_ratio": 1.240493380526726
+        }
+      ],
+      "top_chemical_drivers_from_high_tail": [
+        {
+          "factor": "lone-pair cation",
+          "n": 1191,
+          "high_count": 252,
+          "enrichment": 2.1132746278286056,
+          "median": 5.413690943333335
+        },
+        {
+          "factor": "pnictide",
+          "n": 2255,
+          "high_count": 385,
+          "enrichment": 1.7052236326177976,
+          "median": 5.080313373333333
+        },
+        {
+          "factor": "non-oxide chalcogenide",
+          "n": 1765,
+          "high_count": 259,
+          "enrichment": 1.4656228049185263,
+          "median": 6.040098543333333
+        },
+        {
+          "factor": "nitride + $d^0$",
+          "n": 165,
+          "high_count": 23,
+          "enrichment": 1.3922302039468253,
+          "median": 6.8779419766666665
+        },
+        {
+          "factor": "heavy polarizable",
+          "n": 3131,
+          "high_count": 426,
+          "enrichment": 1.3589193761601703,
+          "median": 4.953243893333334
+        }
+      ]
+    },
+    "eps_ionic_avg": {
+      "symbol": "$\\epsilon_i$",
+      "full_name": "ionic dielectric",
+      "n": 7332,
+      "global_median": 6.467801548333333,
+      "global_q90": 23.0126783906667,
+      "most_robust_high_mean_point_groups": [
+        {
+          "point_group": "4mm",
+          "n": 84,
+          "support_adjusted_ratio": 1.4280998440163153,
+          "robust_mean": 10.992125461134034,
+          "global_robust_mean": 7.131166127186352,
+          "outlier_fraction": 0.011904761904761904,
+          "reliability_score": 0.8235294117647058,
+          "ci80_low_ratio": 1.4131821636196515,
+          "ci80_high_ratio": 1.6812956844212223
+        },
+        {
+          "point_group": "4/mmm",
+          "n": 509,
+          "support_adjusted_ratio": 1.3008933510155727,
+          "robust_mean": 9.363586550451101,
+          "global_robust_mean": 7.131166127186352,
+          "outlier_fraction": 0.01768172888015717,
+          "reliability_score": 0.9658444022770398,
+          "ci80_low_ratio": 1.2769238637623894,
+          "ci80_high_ratio": 1.3502007573176555
+        },
+        {
+          "point_group": "m-3m",
+          "n": 497,
+          "support_adjusted_ratio": 1.2633627960812286,
+          "robust_mean": 9.085853098837141,
+          "global_robust_mean": 7.131166127186352,
+          "outlier_fraction": 0.022132796780684104,
+          "reliability_score": 0.9650485436893204,
+          "ci80_low_ratio": 1.2398773784081127,
+          "ci80_high_ratio": 1.309277117029175
+        },
+        {
+          "point_group": "1",
+          "n": 237,
+          "support_adjusted_ratio": 1.1368112936045245,
+          "robust_mean": 8.186126103261934,
+          "global_robust_mean": 7.131166127186352,
+          "outlier_fraction": 0.012658227848101266,
+          "reliability_score": 0.9294117647058824,
+          "ci80_low_ratio": 1.099501296900387,
+          "ci80_high_ratio": 1.198505433353289
+        },
+        {
+          "point_group": "-3m",
+          "n": 551,
+          "support_adjusted_ratio": 1.1317874925186275,
+          "robust_mean": 8.103671522854224,
+          "global_robust_mean": 7.131166127186352,
+          "outlier_fraction": 0.030852994555353903,
+          "reliability_score": 0.968365553602812,
+          "ci80_low_ratio": 1.1117869335923907,
+          "ci80_high_ratio": 1.1615047343902174
+        }
+      ],
+      "top_chemical_drivers_from_high_tail": [
+        {
+          "factor": "oxide + $d^0$",
+          "n": 788,
+          "high_count": 255,
+          "enrichment": 3.2325135893995767,
+          "median": 13.419822455000002
+        },
+        {
+          "factor": "nitride + $d^0$",
+          "n": 165,
+          "high_count": 47,
+          "enrichment": 2.845380232846173,
+          "median": 12.737827790000004
+        },
+        {
+          "factor": "$d^0$ cation",
+          "n": 1272,
+          "high_count": 324,
+          "enrichment": 2.544393604441931,
+          "median": 10.537126909999998
+        },
+        {
+          "factor": "lone-pair cation",
+          "n": 1191,
+          "high_count": 274,
+          "enrichment": 2.298080288814611,
+          "median": 10.812941840000002
+        },
+        {
+          "factor": "oxide + lone pair",
+          "n": 473,
+          "high_count": 108,
+          "enrichment": 2.2808094889712023,
+          "median": 11.359297246666667
+        }
+      ]
+    },
+    "e_ij_max": {
+      "symbol": "$e_{ij}^{\\max}$",
+      "full_name": "piezoelectric response",
+      "n": 3322,
+      "global_median": 0.394052584873076,
+      "global_q90": 1.7875611211450595,
+      "most_robust_high_mean_point_groups": [
+        {
+          "point_group": "1",
+          "n": 237,
+          "support_adjusted_ratio": 1.918666950796684,
+          "robust_mean": 1.1440718577843694,
+          "global_robust_mean": 0.5674924236934781,
+          "outlier_fraction": 0.02531645569620253,
+          "reliability_score": 0.9294117647058824,
+          "ci80_low_ratio": 1.965493509237661,
+          "ci80_high_ratio": 2.0678301153277934
+        },
+        {
+          "point_group": "4mm",
+          "n": 84,
+          "support_adjusted_ratio": 1.4750593980033375,
+          "robust_mean": 0.9097939468077101,
+          "global_robust_mean": 0.5674924236934781,
+          "outlier_fraction": 0.023809523809523808,
+          "reliability_score": 0.8235294117647058,
+          "ci80_low_ratio": 1.5312048723369063,
+          "ci80_high_ratio": 1.6785436826964832
+        },
+        {
+          "point_group": "m",
+          "n": 260,
+          "support_adjusted_ratio": 1.4091335017397504,
+          "robust_mean": 0.8188875707608463,
+          "global_robust_mean": 0.5674924236934781,
+          "outlier_fraction": 0.03076923076923077,
+          "reliability_score": 0.935251798561151,
+          "ci80_low_ratio": 1.4160527698199716,
+          "ci80_high_ratio": 1.4704456779083521
+        },
+        {
+          "point_group": "4",
+          "n": 21,
+          "support_adjusted_ratio": 1.3823407062212762,
+          "robust_mean": 1.035386244420822,
+          "global_robust_mean": 0.5674924236934781,
+          "outlier_fraction": 0.047619047619047616,
+          "reliability_score": 0.5384615384615384,
+          "ci80_low_ratio": 1.681155164423606,
+          "ci80_high_ratio": 1.9800531451006913
+        },
+        {
+          "point_group": "mm2",
+          "n": 641,
+          "support_adjusted_ratio": 1.3720686740632249,
+          "robust_mean": 0.7855857282186165,
+          "global_robust_mean": 0.5674924236934781,
+          "outlier_fraction": 0.0327613104524181,
+          "reliability_score": 0.9726858877086495,
+          "ci80_low_ratio": 1.3665921708716096,
+          "ci80_high_ratio": 1.4022585797730933
+        }
+      ],
+      "top_chemical_drivers_from_high_tail": [
+        {
+          "factor": "oxide + $d^0$",
+          "n": 455,
+          "high_count": 150,
+          "enrichment": 3.288783288783289,
+          "median": 0.923045047142631
+        },
+        {
+          "factor": "nitride + $d^0$",
+          "n": 60,
+          "high_count": 18,
+          "enrichment": 2.992792792792793,
+          "median": 1.0025826224666106
+        },
+        {
+          "factor": "$d^0$ cation",
+          "n": 621,
+          "high_count": 167,
+          "enrichment": 2.682750383233475,
+          "median": 0.687162713918617
+        },
+        {
+          "factor": "oxide + lone pair",
+          "n": 212,
+          "high_count": 50,
+          "enrichment": 2.3528245226358435,
+          "median": 0.7279974147768971
+        },
+        {
+          "factor": "lone-pair cation",
+          "n": 481,
+          "high_count": 72,
+          "enrichment": 1.4932853851772772,
+          "median": 0.50614
+        }
+      ]
+    },
+    "polarization_uC_cm2": {
+      "symbol": "$P$",
+      "full_name": "polarization",
+      "n": 386,
+      "global_median": 22.700000000000003,
+      "global_q90": 98.44999999999999,
+      "most_robust_high_mean_point_groups": [
+        {
+          "point_group": "mm2",
+          "n": 187,
+          "support_adjusted_ratio": 1.3845247274377743,
+          "robust_mean": 28.09135421555502,
+          "global_robust_mean": 19.663952700276127,
+          "outlier_fraction": 0.0,
+          "reliability_score": 0.9121951219512195,
+          "ci80_low_ratio": 1.3196235094246904,
+          "ci80_high_ratio": 1.5465133245416736
+        },
+        {
+          "point_group": "3m",
+          "n": 26,
+          "support_adjusted_ratio": 1.3259975761454033,
+          "robust_mean": 31.69938421887656,
+          "global_robust_mean": 19.663952700276127,
+          "outlier_fraction": 0.0,
+          "reliability_score": 0.5909090909090909,
+          "ci80_low_ratio": 1.3318295981672137,
+          "ci80_high_ratio": 1.9512429531105222
+        }
+      ],
+      "top_chemical_drivers_from_high_tail": [
+        {
+          "factor": "nitride + $d^0$",
+          "n": 13,
+          "high_count": 9,
+          "enrichment": 6.85207100591716,
+          "median": 118.9
+        },
+        {
+          "factor": "nitride",
+          "n": 51,
+          "high_count": 31,
+          "enrichment": 6.016088486676722,
+          "median": 112.5
+        },
+        {
+          "factor": "light wide-gap chemistry",
+          "n": 33,
+          "high_count": 8,
+          "enrichment": 2.3993783993783997,
+          "median": 42.4
+        },
+        {
+          "factor": "pnictide",
+          "n": 162,
+          "high_count": 33,
+          "enrichment": 2.016144349477683,
+          "median": 23.950000000000003
+        },
+        {
+          "factor": "$d^0$ cation",
+          "n": 76,
+          "high_count": 9,
+          "enrichment": 1.1720647773279351,
+          "median": 25.35
+        }
+      ]
+    },
+    "polar_bandgap_eV": {
+      "symbol": "$E_g^p$",
+      "full_name": "polar band gap",
+      "n": 517,
+      "global_median": 2.5,
+      "global_q90": 4.9,
+      "most_robust_high_mean_point_groups": [
+        {
+          "point_group": "6",
+          "n": 22,
+          "support_adjusted_ratio": 1.1469255952348578,
+          "robust_mean": 3.0497172331068585,
+          "global_robust_mean": 2.3769151257334094,
+          "outlier_fraction": 0.0,
+          "reliability_score": 0.55,
+          "ci80_low_ratio": 1.2346896322744008,
+          "ci80_high_ratio": 1.3333187842510932
+        },
+        {
+          "point_group": "2",
+          "n": 61,
+          "support_adjusted_ratio": 1.1036325099434925,
+          "robust_mean": 2.7006909725543444,
+          "global_robust_mean": 2.3769151257334094,
+          "outlier_fraction": 0.0,
+          "reliability_score": 0.7721518987341772,
+          "ci80_low_ratio": 1.0944208234609905,
+          "ci80_high_ratio": 1.1796090317121468
+        },
+        {
+          "point_group": "1",
+          "n": 15,
+          "support_adjusted_ratio": 1.0766595769192262,
+          "robust_mean": 2.7963155098072328,
+          "global_robust_mean": 2.3769151257334094,
+          "outlier_fraction": 0.0,
+          "reliability_score": 0.45454545454545453,
+          "ci80_low_ratio": 1.0689216242775408,
+          "ci80_high_ratio": 1.2947893884456882
+        },
+        {
+          "point_group": "3",
+          "n": 15,
+          "support_adjusted_ratio": 1.0437978140461386,
+          "robust_mean": 2.6119792165497566,
+          "global_robust_mean": 2.3769151257334094,
+          "outlier_fraction": 0.0,
+          "reliability_score": 0.45454545454545453,
+          "ci80_low_ratio": 1.037759002309479,
+          "ci80_high_ratio": 1.1636317853381668
+        },
+        {
+          "point_group": "mm2",
+          "n": 231,
+          "support_adjusted_ratio": 1.0376093243697997,
+          "robust_mean": 2.473414670105343,
+          "global_robust_mean": 2.3769151257334094,
+          "outlier_fraction": 0.0,
+          "reliability_score": 0.927710843373494,
+          "ci80_low_ratio": 1.0162092417051347,
+          "ci80_high_ratio": 1.0655734125967051
+        }
+      ],
+      "top_chemical_drivers_from_high_tail": [
+        {
+          "factor": "light wide-gap chemistry",
+          "n": 37,
+          "high_count": 25,
+          "enrichment": 6.4689689689689684,
+          "median": 5.2
+        },
+        {
+          "factor": "fluoride",
+          "n": 37,
+          "high_count": 16,
+          "enrichment": 4.14014014014014,
+          "median": 4.7
+        },
+        {
+          "factor": "halide",
+          "n": 120,
+          "high_count": 20,
+          "enrichment": 1.595679012345679,
+          "median": 3.1
+        },
+        {
+          "factor": "halide + heavy",
+          "n": 68,
+          "high_count": 10,
+          "enrichment": 1.4079520697167756,
+          "median": 3.1
+        },
+        {
+          "factor": "oxide",
+          "n": 260,
+          "high_count": 35,
+          "enrichment": 1.2888176638176638,
+          "median": 3.2
+        }
+      ]
+    }
+  },
+  "strongest_relation_edges_for_context": [
+    {
+      "source": "eps_electronic_avg",
+      "target": "polar_bandgap_eV",
+      "edge_type": "numeric-numeric",
+      "metric_for_magnitude": "distance_correlation",
+      "strength": 0.6611031071865487,
+      "spearman_rho": -0.7919302770986325,
+      "spearman_p": 1.5969551471135994e-67,
+      "pearson_r": -0.31702019161120054,
+      "pearson_p": 1.2819326631464402e-08,
+      "n": 308
+    },
+    {
+      "source": "eps_ionic_avg",
+      "target": "e_ij_max",
+      "edge_type": "numeric-numeric",
+      "metric_for_magnitude": "distance_correlation",
+      "strength": 0.5991064357609208,
+      "spearman_rho": 0.524681769907167,
+      "spearman_p": 1.9624828916951567e-234,
+      "pearson_r": 0.5875088601383495,
+      "pearson_p": 1.4098566059275175e-307,
+      "n": 3322
+    },
+    {
+      "source": "eps_electronic_avg",
+      "target": "e_ij_max",
+      "edge_type": "numeric-numeric",
+      "metric_for_magnitude": "distance_correlation",
+      "strength": 0.404729328776785,
+      "spearman_rho": 0.1383992594525883,
+      "spearman_p": 1.1242405844025842e-15,
+      "pearson_r": 0.5187014162427616,
+      "pearson_p": 3.009234553949312e-228,
+      "n": 3322
+    },
+    {
+      "source": "e_ij_max",
+      "target": "polarization_uC_cm2",
+      "edge_type": "numeric-numeric",
+      "metric_for_magnitude": "distance_correlation",
+      "strength": 0.23995602522973355,
+      "spearman_rho": 0.32191515994427367,
+      "spearman_p": 3.25400786728801e-07,
+      "pearson_r": 0.12207739930990101,
+      "pearson_p": 0.05844016185706257,
+      "n": 241
+    },
+    {
+      "source": "CySm",
+      "target": "polarization_uC_cm2",
+      "edge_type": "CySm-linked",
+      "metric_for_magnitude": "eta_squared_log1p",
+      "strength": 0.20912386264195293,
+      "spearman_rho": null,
+      "spearman_p": null,
+      "pearson_r": null,
+      "pearson_p": null,
+      "n": 386
+    },
+    {
+      "source": "eps_ionic_avg",
+      "target": "polar_bandgap_eV",
+      "edge_type": "numeric-numeric",
+      "metric_for_magnitude": "distance_correlation",
+      "strength": 0.17100043186027938,
+      "spearman_rho": -0.1847804994989494,
+      "spearman_p": 0.0011228066334087639,
+      "pearson_r": -0.10091889337257226,
+      "pearson_p": 0.0769881539312284,
+      "n": 308
+    },
+    {
+      "source": "polarization_uC_cm2",
+      "target": "polar_bandgap_eV",
+      "edge_type": "numeric-numeric",
+      "metric_for_magnitude": "distance_correlation",
+      "strength": 0.1673767232643249,
+      "spearman_rho": 0.14128472508550538,
+      "spearman_p": 0.005423120285764429,
+      "pearson_r": 0.1534102077404081,
+      "pearson_p": 0.002509726642332253,
+      "n": 386
+    },
+    {
+      "source": "eps_ionic_avg",
+      "target": "polarization_uC_cm2",
+      "edge_type": "numeric-numeric",
+      "metric_for_magnitude": "distance_correlation",
+      "strength": 0.1664843220947751,
+      "spearman_rho": -0.12114786142776944,
+      "spearman_p": 0.06039965931251637,
+      "pearson_r": -0.08977096697599372,
+      "pearson_p": 0.1647777444509082,
+      "n": 241
+    }
+  ],
+  "recommended_publication_figures": {
+    "figure_1": "publication_figure_1_relation_orbit.png",
+    "figure_2": "publication_figure_2_robust_response_skyline_connected_refined.png"
+  }
+}

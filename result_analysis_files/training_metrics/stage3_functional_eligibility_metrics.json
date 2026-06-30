@@ -1,0 +1,6 @@
+{
+  "subset_accuracy_full_table": 0.8104176584827669,
+  "hamming_loss_full_table": 0.12653986533971118,
+  "micro_f1_full_table": 0.7683522345279036,
+  "macro_f1_full_table": 0.756496673410995
+}
